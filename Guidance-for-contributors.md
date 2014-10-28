@@ -1,0 +1,43 @@
+### What is git? ###
+* Learn Git. Most of us used to work with SVN, while GIT is a '''very''' different beast. Google for Git's documentation.
+* If you don't know something use GitHUB help link. GitHUB is awesome.
+
+### The Workflow ###
+1. [Fork the project] (https://help.github.com/articles/fork-a-repo/)
+
+2. Clone the code from the newly created fork: ```git clone <XXXX>```
+
+3. Create a new branch for your bugfix, feature, or whatever. Everything is branch: ```git branch topic/bugfix_123``` ( Alternatively, you may fork the main tree and work there. This is really up to user.)
+
+4. Switch your workspace to a newly created branch: ```git checkout topic/bugfix_123```
+
+5. Edit code: ```vim XXXXX.c```
+
+6. Commit your changes: ``` git commit .```
+
+7. Push the code to the '''upstream''' topic/bugfix_123 branch: ```git push origin topic/bugfix_123 ```
+If the default upstream for the branch is not defined, you may use add <code> -u </code> flag to the push command. The flag sets default upstream for the branch.
+
+8. [Open pull request] (https://help.github.com/articles/using-pull-requests/)
+The UCX developers should review, comment and give :+1: on the code. Once you have a consensus, ask (re-assign the ticket) the '''maintainer''' (ucx github user) to merge your changes.
+
+9. Delete the branch: ```git push origin :topic/bugfix_123```
+
+More details here:
+* http://scottchacon.com/2011/08/31/github-flow.html 
+* https://github.com/blog/1124-how-we-use-pull-requests-to-build-github 
+
+
+
+## Guidelines ##
+
+1. Please follow the [code style](https://github.com/openucx/ucx/blob/master/doc/CodeStyle)
+
+1. Everything should be submitted as a pull request [PR] from a to branch.  
+   NO DIRECT PUSH TO MASTER!
+
+1. If you need to fix your PR, there are 2 options: amend (replace) your commit, or add new commit with fixes.  
+  * Before anyone has posted comments on the PR, it's allowed to amend.  
+    Example: Fixing bugs found in automatic tests.
+  * If some comments have been posted, the fixes should be in a new commit.  
+    Reason: Replacing the commit discards the comments.
