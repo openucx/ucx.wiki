@@ -1,9 +1,7 @@
 When:  
-Core discussions - August 11-12, 2015  
-Optional free discussions - August 13, 2015  
+Core discussions - August 11-13, 2015  
 
-
-Where: University of Knoxville TN
+Where: University of Knoxville TN, ICL Lab.
 
 Why: Agenda
 
