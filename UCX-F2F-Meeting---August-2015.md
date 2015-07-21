@@ -20,6 +20,7 @@ Why: Agenda
 - [Checkpoint/restart](../Checkpoint-and-restart-design)
 - Bootstrap
 - Pending queue
+- Reducing progress overhead
 
 Attendees: 
 * Pavel Shamis (ORNL)
