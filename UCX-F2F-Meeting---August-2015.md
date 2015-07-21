@@ -19,6 +19,7 @@ Why: Agenda
 - Support for NVRAM
 - [Checkpoint/restart](../Checkpoint-and-restart-design)
 - Bootstrap
+- Pending queue
 
 Attendees: 
 * Pavel Shamis (ORNL)
