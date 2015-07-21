@@ -1,9 +1,14 @@
-When:  
+# UCX face to face meeting, August 2015
+
+## When
 Core discussions - August 11-13, 2015  
 
-Where: University of Knoxville TN, ICL Lab.
+## Where
+University of Knoxville TN, ICL Lab.
+Philander P. Claxton Education Bldg., room 233
+Parking accommodations will be provided, the closest available visitor parking is on White Avenue (see the following map, select "visitor" in the parking section: http://www.utk.edu/maps/
 
-Why: Agenda
+## Why: Agenda
 
 - UCX Specification - my hope is that by August we may have a good idea about most of APIs (UCS/UCT/UCP) so we can convert the doxygen  to a specification document.
 - Discussion about preliminary integration experience - OpenSHMEM, OpenMPI, ParSec
@@ -20,7 +25,7 @@ Why: Agenda
 - Pending queue
 - Reducing progress overhead
 
-Attendees: 
+## Attendees: 
 * Pavel Shamis (ORNL)
 * Oscar Hernandez (ORNL)
 * Aurelien Bouteiller (UTK)
