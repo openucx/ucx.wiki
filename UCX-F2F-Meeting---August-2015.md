@@ -6,7 +6,7 @@ Core discussions - August 11-13, 2015
 ## Where
 University of Knoxville TN, ICL Lab.  
 Philander P. Claxton Education Bldg., room 233  
-Parking accommodations will be provided, the closest available visitor parking is on White Avenue (see the following map, select "visitor" in the parking section: http://www.utk.edu/maps/
+Parking accommodations will be provided, the closest available visitor parking is on White Avenue (see the following map, select "visitor" in the parking section: http://www.utk.edu/maps/ ). Park in this parking, we will have exit passes for you at the meeting. 
 
 ## Why: Agenda
 
