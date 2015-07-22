@@ -8,7 +8,7 @@ University of Knoxville TN, ICL Lab.
 Philander P. Claxton Education Bldg., room 233  
 Knoxville, TN  
 
-Parking accommodations will be provided, the closest available visitor parking is G15 on White Avenue (see the following map, select "visitor" in the parking section: http://www.utk.edu/maps/ ). Park in this parking, we will have exit passes for you at the meeting. Then go to Philander P Claxton: https://www.google.com/maps/dir/35.9594064,-83.9301944/1122+Volunteer+Blvd+SW,+Knoxville,+TN+37916,+USA/@35.9560398,-83.9328302,17z/data=!4m9!4m8!1m0!1m5!1m1!1s0x885c17e128a3ca2f:0xd93535d13ad9804f!2m2!1d-83.9281841!2d35.9547603!3e2
+Parking accommodations will be provided, the closest available visitor parking is G15 on White Avenue (see the following map, select "visitor" in the parking section: http://www.utk.edu/maps/ ). Park in this parking, we will have exit passes for you at the meeting. Then go to [Philander P Claxton](https://www.google.com/maps/dir/35.9594064,-83.9301944/1122+Volunteer+Blvd+SW,+Knoxville,+TN+37916,+USA/@35.9560398,-83.9328302,17z/data=!4m9!4m8!1m0!1m5!1m1!1s0x885c17e128a3ca2f:0xd93535d13ad9804f!2m2!1d-83.9281841!2d35.9547603!3e2).
 
 
 ## Why: Agenda
