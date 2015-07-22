@@ -38,6 +38,7 @@ Parking accommodations will be provided, the closest available visitor parking i
 * George Bosilca (UTK)
 * Manjunath Gorentla (ORNL)
 * Amith Mamidala (IBM)
+* Sameer (IBM)
 * Matthew Baker (ORNL)
 * Stephen Richmond (UTK)
 * Richard Graham (Mellanox)
