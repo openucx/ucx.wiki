@@ -17,6 +17,7 @@ Then go to [Philander P Claxton](https://www.google.com/maps/dir/35.9594064,-83.
 
 Day 1 - Integration with advanced/emerging technologies
 - Presenting current UCX API (UCT,UCP) and discussing design decisions
+- Presenting PAMI
 - Discussion about preliminary integration experience - OpenSHMEM, ParSec
 - Memory types, "routing" and GPU memory
 - UCP generic active messages - do we need it? What is a good API?
