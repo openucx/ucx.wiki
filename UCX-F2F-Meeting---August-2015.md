@@ -13,20 +13,26 @@ Parking accommodations will be provided, the closest available visitor parking i
 
 ## Why: Agenda
 
-- UCX Specification - my hope is that by August we may have a good idea about most of APIs (UCS/UCT/UCP) so we can convert the doxygen  to a specification document.
+Day 1 - Integration with advanced/emerging technologies
 - Discussion about preliminary integration experience - OpenSHMEM, OpenMPI, ParSec
-- Thread safety
-- Multi-transport/multi-rail
-- Memory types, "routing" and GPU memory
-- Rendezvous protocols
 - UCP active messages
-- Collective APIs
 - I/O
+- Memory types, "routing" and GPU memory
 - Support for NVRAM
 - [Checkpoint/restart](../Checkpoint-and-restart-design)
-- Bootstrap
+
+Day 2 - Solving well-known problems in a better way
+- Thread safety
 - Pending queue
+- Multi-transport/multi-rail
+- Bootstrap
 - Reducing progress overhead
+
+Day 3
+- Rendezvous protocols
+- Collective APIs
+- Summary and work plan for upcoming year
+
 
 ## Attendees: 
 * Pavel Shamis (ORNL)
