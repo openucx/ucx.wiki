@@ -14,19 +14,21 @@ Parking accommodations will be provided, the closest available visitor parking i
 ## Why: Agenda
 
 Day 1 - Integration with advanced/emerging technologies
-- Discussion about preliminary integration experience - OpenSHMEM, OpenMPI, ParSec
-- UCP active messages
-- I/O
+- Presenting current UCX API (UCT,UCP) and discussing design decisions
+- Discussion about preliminary integration experience - OpenSHMEM, ParSec
 - Memory types, "routing" and GPU memory
+- UCP generic active messages - do we need it? What is a good API?
+- I/O - what APIs are required
 - Support for NVRAM
 - [Checkpoint/restart](../Checkpoint-and-restart-design)
 
 Day 2 - Solving well-known problems in a better way
-- Thread safety
-- Pending queue
+- Define thread safety model
+- Review some alternatives for pending queue mechanics
 - Multi-transport/multi-rail
 - Bootstrap
-- Reducing progress overhead
+- Asynchronous progress and timers
+- Reducing progress overhead - avoid polling on unnecessary things
 
 Day 3
 - Rendezvous protocols
