@@ -12,10 +12,10 @@ Parking accommodations will be provided, the closest available visitor parking i
 Park in this parking, we will have exit passes for you at the meeting.  
 Then go to [Philander P Claxton](https://www.google.com/maps/dir/35.9594064,-83.9301944/1122+Volunteer+Blvd+SW,+Knoxville,+TN+37916,+USA/@35.9560398,-83.9328302,17z/data=!4m9!4m8!1m0!1m5!1m1!1s0x885c17e128a3ca2f:0xd93535d13ad9804f!2m2!1d-83.9281841!2d35.9547603!3e2).
 
-
 ## Why: Agenda
 
-Day 1 - Integration with advanced/emerging technologies
+Day 1 - Integration with advanced/emerging technologies.  
+09:00 AM  
 - Presenting current UCX API (UCT,UCP) and discussing design decisions
 - Presenting PAMI
 - Discussion about preliminary integration experience - OpenSHMEM, ParSec
@@ -25,7 +25,8 @@ Day 1 - Integration with advanced/emerging technologies
 - Support for NVRAM
 - [Checkpoint/restart](../Checkpoint-and-restart-design)
 
-Day 2 - Solving well-known problems in a better way
+Day 2 - Solving well-known problems in a better way  
+09:00 AM  
 - Define thread safety model
 - Review some alternatives for pending queue mechanics
 - Multi-transport/multi-rail
@@ -33,7 +34,8 @@ Day 2 - Solving well-known problems in a better way
 - Asynchronous progress and timers
 - Reducing progress overhead - avoid polling on unnecessary things
 
-Day 3
+Day 3  
+09:00 AM  
 - Rendezvous protocols
 - Collective APIs
 - Summary and work plan for upcoming year
