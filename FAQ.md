@@ -35,8 +35,8 @@ Instead, GASNET can leverage UCX framework for fast end efficient implementation
 ## What is the relation between UCX and network drivers ?
 UCX framework does not provide drivers, instead it relies on the drivers provided by vendors. Currently we use: OFA VERBs, Cray's UGNI, NVIDIA CUDA.
 
-## What is the relation between UCX and OFA Verbs or Libfabircs ?
-UCX, is a middleware communication layer that relies on vendors provided user level drivers including OFA Verbs or Libfabrics (or any other drivers provided by another communities or vendors) to implement high-level protocols which can be used to close functionality gaps between various vendors drivers including various libfabrics providers: coordination across various drivers, multi-rail capabilities, software based RMA, AMOs, Tag-matching for transports and drivers that do not support such capabilities natively.
+## What is the relation between UCX and OFA Verbs or Libfabrics ?
+UCX, is a middleware communication layer that relies on vendors provided user level drivers including OFA Verbs or libfabrics (or any other drivers provided by another communities or vendors) to implement high-level protocols which can be used to close functionality gaps between various vendors drivers including various libfabrics providers: coordination across various drivers, multi-rail capabilities, software based RMA, AMOs, tag-matching for transports and drivers that do not support such capabilities natively.
 
 ## Is UCX a user level driver ?  
 No. Typically,  Drivers  aim to expose fine-grain access to the network architecture specific features.
