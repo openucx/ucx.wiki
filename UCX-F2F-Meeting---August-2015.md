@@ -59,7 +59,7 @@ Day 3
 * Alina Sklarevich (Mellanox)
 * Placeholder (ORNL)
 * Placeholder (ANL)
-* Placeholder
-* Placeholder
+* Placeholder (LLNL)
+* Placeholder (LLNL)
 * Placeholder 
 * Placeholder 
