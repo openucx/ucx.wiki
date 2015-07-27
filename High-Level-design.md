@@ -44,6 +44,11 @@ Collection of generic services, data structures, debug aids, etc.
     <td>Software protocol</td>
   </tr>
   <tr>
+    <td>Pending queue</td>
+    <td>High level</td>
+    <td>Stateful</td>
+  </tr>
+  <tr>
     <td>Multi-transport/channel/rail</td>
     <td>High level</td>
     <td>OOB optimization</td>
