@@ -1,9 +1,9 @@
-# UCT
-A low level transport API.
+A low level transport API, which provides access to the simple and commonly supported hardware capabilities. 
 
 ### Transport
 The library will contain an abstraction layer called "transport" or "tl". It enables the support of different types of hardware with single API.
 There are multiple functions in the API, for each type of operation and data layout.
+Not all capabilities have to be supported, and such support is exposed through attributes.
 
 ### Communication primitives
 * Remote memory access:
@@ -15,48 +15,26 @@ There are multiple functions in the API, for each type of operation and data lay
   * swap
   * compare-and-swap
   * 32/64 bit arguments
-* Active message
+* active message
+* flush/fence
 
 ### Context and communication objects
-* All objects are allocated by the library and API returns a handle
-* Global context - `uct_context_h` 
-    * "application context"
-    * initializes communication resources
-    * holds all protection domains used fo memory registrations
-    * can add extra space to the structure for user data
-* Resource - `uct_resource_desc_t`
-    * Describes a communication resource
-    * A specific transport running on a specific device
-    * Has distinctive properties such as bandwidth, latency, message rate
-* Interface - `uct_iface_h`
-    * "communication context"
-    * uses specific resource (transport and device)
-    * network resources
-    * all network operations are per context, including quiet
-    * can progress independently
-    * has unique network address
-    * remote endpoints must connect to it independently
-    * dispatches active message
-* Protection domain - `uct_pd_h`
-    * every interface runs on specific protection domain
-    * multiple interfaces can shared a protection domain
-    * memory registration happens withing a specific protection domain
-* Endpoint - `uct_ep_h`
-    * has specific destination
-    * examples:
+* *uct_pd_h* - Memory domain object. Supports memory registrations and allocation for the use of underlying transports. 
+* *uct_pd_resource_desc_t*, *uct_tl_resource_desc_t* - Structs which hold information about resources available to the current process. Has distinctive properties such as bandwidth, latency, message rate, cpu locality.
+* *uct_worker_h* - Groups communication resources and holds a progress engine. When explicitly progressing UCT, need to pass the worker object.
+* *uct_iface_h* - Communication resource on a specific device with a specific transport, on a given worker. It has unique network address and can (potentially) be connected to. Also, it holds a table of active messages.
+* *uct_ep_h* - A connection to remote peed. There are 2 ways to create it: either create an endpoint which is connected to remote interface (by its address), or create an endpoint and later connect it to a remote endpoint (p2p mode). A transport should support at least one of these method, and indicate this in capability bits.  
+   examples:
         * RC: a qp
         * UD: address handle, reliability state
         * DC: address handle
         * Shared memory: Mapped segment
     * performs RMA to any virtual addresses which was registered within the protection domain on which the remote interface is running.
-    * multiple interfaces can connect to the same interface, each one with different endpoint.
-    * when endpoint is created, it's still unconnected
-    * an endpoint can connect to a remote address - either to endpoint address or network address (both are blobs)
 
 ### Ordering semantics
 * based on endpoint/transport configuration and capabilities. 
 * ordering property is exposed to the upper layer.
-* a *fence* operation to insert order enforcement
+* a *fence* operation can be used to insert order enforcement
 
 ### Completion Semantics
 There are 2 types of completion a "local completion" and a "remote completion".
@@ -73,39 +51,35 @@ The exact semantics of remote completion depend on the transport and exposed as 
 
 ### Operation handle allocation
 
-Communication API will look like this:
+Communication API which may not local-complete immediately will look like this:
 
-`ucs_status_t uct_OPERATION(... , uct_req_h *req_p, uct_completion_cb_t cb)`
+`ucs_status_t uct_OPERATION(... , uct_completion_t *comp)`
 
 For example:
 ```
-ucs_status_t uct_ep_put_short(uct_ep_h ep, void *buffer, unsigned length,
-                              uint64_t remote_addr, uct_rkey_t rkey,
-                              uct_req_h *req_p, uct_completion_cb_t cb)
+ucs_status_t uct_ep_put_zcopy(uct_ep_h ep, const void *buffer, size_t length,
+                              uct_mem_h memh, uint64_t remote_addr,
+                              uct_rkey_t rkey, uct_completion_t *comp)
 ```
 
-* **req_p** - Pointer to a request handle. If non-NULL, the function is allowed to
- use "explicit non-blocking".
-* **cb** - Pointer to callback function which will be called upon local completion. Ignored if NULL, in that case need to use test/wait to get local completion.
+* **comp** - Pointer to callback function which will be called upon local completion. Ignored if NULL, in that case need to use flush to wait for local completion.
 * Possible return values:
    * *UCS_OK* - Operation is completed locally and buffer can be reused. No request handle is returned and callback parameter is ignored.
-   * *UCS_INPROGRESS* - The operation has started, will complete in the future. If req_p != NULL, request handle is saved in *req_p. If cb != NULL, the callback will be called when local completion is known. In that case, the handle will be released after the callback is called. 
+   * *UCS_INPROGRESS* - The operation has started, will complete in the future. If comp != NULL, the callback will be called when local completion is known.
+   * *UCS_ERR_NO_RESOURCE* - The operation cannot be initiated right now, but could be later. It is recommended to retry later after calling uct_worker_progress().
 
-* Request (handle) is released by the library after callback is called, or test/wait returns success.
- 
 Usage example:
-
 ```
-p_request *req;
-rc=api_call(..., &req);
-if (0 != rc) {
-	if (rc > 0) {
-		api_wait(&req)
-	} else {
-		return rc;
-	}
+status = api_call(..., &my_handle->comp);
+if (likely(status == UCS_OK)) {
+    /* done */
+} else if (status == UCS_INPROGRESS) {
+    /* started */
+} else if (status == UCS_ERR_NO_RESOURCE) {
+    /* cannot be started now */
+} else {
+    /* error */
 }
-/* message was sent */
 ```
 
 During initialization, user will state how much room to reserve in request structure. When high-level uses tl, it adds the size of its own private data to the required size. eventually tl would manage the request descriptors.
