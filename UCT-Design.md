@@ -62,7 +62,7 @@ ucs_status_t uct_ep_put_zcopy(uct_ep_h ep, const void *buffer, size_t length,
                               uct_rkey_t rkey, uct_completion_t *comp)
 ```
 
-* **comp** - Pointer to callback function which will be called upon local completion. Ignored if NULL, in that case need to use flush to wait for local completion.
+* **comp** - Pointer to callback structure, allocated by the user, which will be used to signal local completion. The user should initialize the struct with a counter and a callback. UCT decrements the counter in case of a completion, and calls the callback whenever it reaches 0. The same pointer can be passed to multiple communication functions. If NULL, it is ignored, and in that case need to use flush to wait for local completion.
 * Possible return values:
    * *UCS_OK* - Operation is completed locally and buffer can be reused. No request handle is returned and callback parameter is ignored.
    * *UCS_INPROGRESS* - The operation has started, will complete in the future. If comp != NULL, the callback will be called when local completion is known.
@@ -82,24 +82,18 @@ if (likely(status == UCS_OK)) {
 }
 ```
 
-During initialization, user will state how much room to reserve in request structure. When high-level uses tl, it adds the size of its own private data to the required size. eventually tl would manage the request descriptors.
-
-*Optimization requirement*  
-Transport layer would have am_send() which sends from already-existing buffer which was been filled by the user/high level. Then the upper layer can pack the constant-size header directly to the network buffer.
-
 *Ordering*  
 Callback is triggered by lowest level interface. transport may be not-locally-ordered (which means completion for X does not imply local completion for 0..X-1). Therefore the high-level/user might want to put a callback for every fragment. In addition there would be a separate fence operation.
 
 ### Active messages
 
-* User would specify whether his callback is thread safe or not. If not, the transport would have to call it only during API's call, and not from progress thread, if such exists.
-* Transport says how many "tag bits" it supports. It can be 0, which means the transport does not support distinct callbacks, but only one. This would be the case for transports which do not want/support of passing tag in addition to AM data.
-* Either return handle to reply operation, or call send API explicitly (but don't trigger progress). Need a mechanism which is efficient enough to implement higher level protocols without locks.
-* Not allowed to do long computation/call progress. must avoid recursion. Size is limited. The callback is allowed to keep the data and release it later (e.g unexpected tags)
+* User would specify whether his callback is thread safe or not. If not, the transport would have to call it only during API's progress call, and not from progress thread, if such exists.
+* The callback may call any communication function, but not progress. Recursion is avoided because the callback has to take care of putting the desired operation on a pending queue, in case it cannot be initiated (returns UCS_ERR_NO_RESOURCE).
+* The callback is allowed to keep the data passed to it, and release it later (example usage unexpected tags), by returning UCS_INPROGRESS.
 
 ### Progress Semantics
-* There will be explicit progress function.
-* RMA and AMO operations does not require explicit call to progress. If the transport does not support HW RMA/AMO, it should use progress thread to emulate it in SW.
+* There is an explicit progress function for worker.
+* RMA and AMO operations do not require explicit call to progress on destination side. If the transport does not support HW RMA/AMO, it should use progress thread to emulate it in SW.
 
 ### Thread safety
 * All API functions should be thread safe
@@ -118,13 +112,13 @@ Callback is triggered by lowest level interface. transport may be not-locally-or
         * Option2: add runtime check for every lock/atomic
 
 ### Memory handling
-* Protection domain will have mmap/munmap-like support. Maybe need to add priority to define order of allocation/registration of same memory with multiple transports.
-* The output from mmap() will be a local memory key - `uct_lkey_t`.
-* In order to allow remote access to a memory region, the user has to get a packed rkey and send it over using and out-of-band mechanism. The packet rkey buffer is obtained by providing the lkey.
+* Memory domain has support for alloc/free and register/unregister.
+* Registered memory is represented by `uct_mem_h`
+* In order to allow remote access to a memory region, the user has to get a packed rkey and send it over using and out-of-band mechanism. The packed rkey buffer is obtained by providing the memory handle.
 * The side which performs the RMA unpacks the buffer, and gets an `rkey_bundle_t`, which contains the rkey as `uct_rkey_t`, and an opaque pointer used to track it resource usage.
 * The rkey can be used directly for RMA. 
-* A protection domain may choose to cache registrations, to lower their overhead, or take advantage of on-demand-paging mechanisms.
-* There will be function which can figure out correct order to register memory with multiple transports.
+* A memory domain may choose to cache registrations, to lower their overhead, or take advantage of on-demand-paging mechanisms.
+* In UCP, there will be function which can figure out correct order to register memory with multiple transports.
 
 ### Data specifications
 1. short - inline:
@@ -133,13 +127,11 @@ Callback is triggered by lowest level interface. transport may be not-locally-or
     * transport must guarantee a minimal size of \<CONSTANT\> bytes, defined in compile time. About 40 bytes.
     * not supported by get()
 * bcopy:
-    * buffer, length
-    * data is copied-out to a bounce buffer
-    * size limit is defined by bounce buffer size
-* stream:
-    * user provides a functions which packs data directly to network buffer. for get(), it unpacks.
+    * "pack" callback, context argument, length
+    * memcpy() can be passed as the pack callback
+    * size limit is defined by bounce buffer size and exposed in transport attributes.
 * zcopy:
-    * buffer, length, local key (`uct_lkey_t`)
+    * buffer, length, memory handle
     * data must be sent as zero copy.
     * local key must be valid
 * single-dimension scatter/gather - iovec (can be either local or remote)
@@ -154,11 +146,10 @@ Callback is triggered by lowest level interface. transport may be not-locally-or
     * `create_ep(iface) -> uct_ep_t` - local operation
     * `connect_ep_to_ep(uct_ep_t, remote_iface_addr, remote_ep_addr)` - both sides have to call it - most likely local operation.
     * `connect_ep_to_iface(uct_ep_t, remote_iface_addr)` - optional by transport capabilities - one sided - it's enough one side would call it.
-    * Transport exposes what it supports by setting function pointers to non-NULL
-    * UD would start first with connect_ep_to_iface(), which may "miss" the other side of connection, and would be "upgraded" to connect_ep_to_ep() which uses remote_index.
-    * DC would ideally use only connect_to_iface() and maybe also be upgraded by UD.
-    * upper layer does not really has to know who is the sender. Only for tag matching, and in that case we already pack sender rank number.
-* It's possible to create multiple endpoints on same network context, and connect them to multiple endpoints of same destination network context. each local endpoint will have unique "index"/"tag" which is part of the address. this information would be exchanged as part of remote_ep_addr_blob.
+    * Transport exposes what it supports by setting capability flags
+    * DC would use only connect_to_iface()
+    * active message callback does not really has to know who is the sender. Only for tag matching, and in that case we already pack sender rank number.
+* It's possible to create multiple endpoints on same network context, and connect them to multiple endpoints of same destination network context. each local endpoint may have unique "index"/"tag" which is part of the address. this information would be exchanged as part of remote_ep_addr_blob.
 
 ### RTE
 * will not be part of the API. a user may use RTE to provide UCT the address blobs to connect to.
