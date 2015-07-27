@@ -1,6 +1,3 @@
-# UCP
-
-
 ### Context and objects
 * *ucp_context_h* - The global application context. This is the first object that the user creates in order to use ucp layer. Internally, it contains references to uct resources that would be used later. When creating this object, user may specify the set of required features (e.g RMA, AMO, Tag matching) which allows further optimizations.
 * *ucp_worker_h* - Communication context with dedicated resources. Typically, either one, or one-per-thread would be created. 
