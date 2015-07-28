@@ -61,5 +61,4 @@ Day 3
 * Placeholder (ANL)
 * Placeholder (LLNL)
 * Placeholder (LLNL)
-* Placeholder 
-* Placeholder 
+* Nicholas Park (DOD)
