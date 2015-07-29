@@ -28,6 +28,7 @@ Day 1 - Integration with advanced/emerging technologies.
 Day 2 - Solving well-known problems in a better way  
 09:00 AM  
 - Define thread safety model
+- Shared memory on different platforms
 - Review some alternatives for pending queue mechanics
 - Multi-transport/multi-rail
 - Bootstrap
