@@ -49,7 +49,7 @@ Day 3
 * Yossi Itigin (Mellanox)
 * Sameh Sharkawi (IBM)
 * Graham Lopez (ORNL)
-* Sreeram Potluri (was Donald Becker) (NVIDIA)
+* Sreeram Potluri (NVIDIA)
 * George Bosilca (UTK)
 * Manjunath Gorentla (ORNL)
 * Amith Mamidala (IBM)
