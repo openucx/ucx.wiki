@@ -60,6 +60,6 @@ Day 3
 * Alina Sklarevich (Mellanox)
 * Lena Oden (ANL)
 * Edgar Leon (LLNL)
-* Nicholas Park (DOD)
-* Placeholder (LLNL)
+* Kento Sato (LLNL)
+* Nicholas Park (DoD)
 * Placeholder (ORNL)
