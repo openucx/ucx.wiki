@@ -64,4 +64,5 @@ Day 3
 * Kento Sato (LLNL)
 * Nicholas Park (DoD)
 * Ron Brightwell (Sandia)
+* Hasan Abbasi (ORNL)
 * Placeholder (ORNL)
