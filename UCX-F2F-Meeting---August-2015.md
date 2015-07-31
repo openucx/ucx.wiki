@@ -18,6 +18,7 @@ Day 1 - Integration with advanced/emerging technologies.
 09:00 AM  
 - Presenting current UCX API (UCT,UCP) and discussing design decisions
 - Presenting PAMI
+- Presenting Portals
 - Discussion about preliminary integration experience - OpenSHMEM, ParSec
 - Memory types, "routing" and GPU memory
 - UCP generic active messages - do we need it? What is a good API?
@@ -62,4 +63,5 @@ Day 3
 * Edgar Leon (LLNL)
 * Kento Sato (LLNL)
 * Nicholas Park (DoD)
+* Ron Brightwell (Sandia)
 * Placeholder (ORNL)
