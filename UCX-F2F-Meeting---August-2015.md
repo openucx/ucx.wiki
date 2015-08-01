@@ -20,7 +20,6 @@ Day 1 - Integration with advanced/emerging technologies.
 - Presenting PAMI
 - Presenting Portals
 - Discussion about preliminary integration experience - OpenSHMEM, ParSec
-- Memory types, "routing" and GPU memory
 - UCP generic active messages - do we need it? What is a good API?
 - I/O - what APIs are required
 - Support for NVRAM
@@ -29,6 +28,7 @@ Day 1 - Integration with advanced/emerging technologies.
 Day 2 - Solving well-known problems in a better way  
 09:00 AM  
 - Define thread safety model
+- Memory types, "routing" and GPU memory
 - Shared memory on different platforms
 - Review some alternatives for pending queue mechanics
 - Multi-transport/multi-rail
