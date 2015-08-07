@@ -18,7 +18,6 @@ Day 1 - Integration with advanced/emerging technologies.
 09:00 AM  
 - Presenting current UCX API (UCT,UCP) and discussing design decisions
 - Presenting PAMI
-- Presenting Portals
 - Discussion about preliminary integration experience - OpenSHMEM, ParSec
 - UCP generic active messages - do we need it? What is a good API?
 - I/O - what APIs are required
@@ -27,6 +26,7 @@ Day 1 - Integration with advanced/emerging technologies.
 
 Day 2 - Solving well-known problems in a better way  
 09:00 AM  
+- Presenting Portals
 - Define thread safety model
 - Memory types, "routing" and GPU memory
 - Shared memory on different platforms
