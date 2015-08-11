@@ -75,3 +75,12 @@ Day 3
 
 * Statist aggregation interface for PEs
 * Ordering semantics
+* UCP/UCT Do we want to share the context for memory caches or not ? Shell it happen automatically or we may provide knob to user
+* Endpoint:
+* Requirement - very fast endpoint creation and destroy.
+* Endpoint scalability (memory footprint)
+* MPI-4 Endpoints ? What to do about this ?
+* Constant key (predefined set of keys stored in a predefined location)
+* bcopy - better name ?
+* pending queue ?
+* do we need blocking interface in UCP ? 
