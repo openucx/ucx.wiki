@@ -21,6 +21,7 @@ Day 1 - Integration with advanced/emerging technologies.
 - Presenting PAMI
 - Discussion about preliminary integration experience - OpenSHMEM, ParSec
 - Registration cache structure
+- MPICH nemesis integration 
 - UCP generic active messages - do we need it? What is a good API?
 - I/O - what APIs are required
 - Support for NVRAM
