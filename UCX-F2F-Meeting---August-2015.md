@@ -85,3 +85,6 @@ Day 3
 * pending queue ?
 * do we need blocking interface in UCP ? 
 * datatypes ?
+
+## Endpoint
+* UCP endpoint structure has to be compressed … and a lot. Trying to come up with a solution that can fit into 64bit. tbd 
