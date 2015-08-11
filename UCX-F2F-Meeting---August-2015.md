@@ -70,3 +70,7 @@ Day 3
 * Ron Brightwell (Sandia)
 * Hasan Abbasi (ORNL)
 * Placeholder (ORNL)
+
+## Notes
+
+* Statist aggregation interface for PEs
