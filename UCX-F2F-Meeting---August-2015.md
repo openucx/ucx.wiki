@@ -74,3 +74,4 @@ Day 3
 ## Notes
 
 * Statist aggregation interface for PEs
+* Ordering semantics
