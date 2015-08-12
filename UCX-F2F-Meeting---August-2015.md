@@ -60,7 +60,6 @@ Laundry list
 * Sameer (IBM)
 * Matthew Baker (ORNL)
 * Stephen Richmond (UTK)
-* Richard Graham (Mellanox)
 * Alina Sklarevich (Mellanox)
 * Lena Oden (ANL)
 * Edgar Leon (LLNL)
@@ -68,7 +67,7 @@ Laundry list
 * Nicholas Park (DoD)
 * Ron Brightwell (Sandia)
 * Hasan Abbasi (ORNL)
-* Placeholder (ORNL)
+* Neena (ORNL)
 
 ## Notes
 
