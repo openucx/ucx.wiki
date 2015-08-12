@@ -19,26 +19,18 @@ Day 1 - Integration with advanced/emerging technologies.
 09:00 AM  
 - Presenting current UCX API (UCT,UCP) and discussing design decisions
 - Presenting PAMI
-- Discussion about preliminary integration experience - OpenSHMEM, ParSec
-- Registration cache structure
-- MPICH nemesis integration 
-- XPMEM, KNEM, CMA
-- UCP generic active messages - do we need it? What is a good API?
-- I/O - what APIs are required
-- Support for NVRAM
-- [Checkpoint/restart](../Checkpoint-and-restart-design)
+- Endpoint scalability - reducing memory usage
+- Pending queue implementation
+- Multi-rail
 
 Day 2 - Solving well-known problems in a better way  
 09:00 AM  
 - Presenting Portals
 - Define thread safety model
-- Memory types, "routing" and GPU memory
-- Shared memory on different platforms
-- Review some alternatives for pending queue mechanics
-- Multi-transport/multi-rail
-- Bootstrap
 - Asynchronous progress and timers
-- Reducing progress overhead - avoid polling on unnecessary things
+- Memory types, "routing" and GPU memory
+- Integration with Parsec, IO, MPICH
+- UCP Active messages
 
 Day 3  
 09:00 AM  
@@ -46,6 +38,13 @@ Day 3
 - Collective APIs
 - Summary and work plan for upcoming year
 
+Laundry list
+- Shared memory on different platforms
+- Reducing progress overhead - avoid polling on unnecessary things
+- Registration cache structure
+- XPMEM, KNEM, CMA
+- Support for NVRAM
+- [Checkpoint/restart](../Checkpoint-and-restart-design)
 
 ## Attendees: 
 * Pavel Shamis (ORNL)
