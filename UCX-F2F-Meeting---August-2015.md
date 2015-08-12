@@ -44,6 +44,8 @@ Laundry list
 - Registration cache structure
 - XPMEM, KNEM, CMA
 - Support for NVRAM
+- UCP blocking/nonblocking
+- Spec
 - [Checkpoint/restart](../Checkpoint-and-restart-design)
 
 ## Attendees: 
