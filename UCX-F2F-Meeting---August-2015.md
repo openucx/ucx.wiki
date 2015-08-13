@@ -35,17 +35,16 @@ Day 3
 09:00 AM  
 - UCP blocking/nonblocking
 - UCP Active messages
+- Support for NVRAM
+- Spec - doxygen
 - Registration cache structure
+- Reducing progress overhead - avoid polling on unnecessary things
+- Summary and work plan for upcoming year
 
 Laundry list
 - Rendezvous protocols
 - Collective APIs
-- Summary and work plan for upcoming year
 - Shared memory on different platforms
-- Reducing progress overhead - avoid polling on unnecessary things
-- XPMEM, KNEM, CMA
-- Support for NVRAM
-- Spec
 - [Checkpoint/restart](../Checkpoint-and-restart-design)
 
 ## Attendees: 
