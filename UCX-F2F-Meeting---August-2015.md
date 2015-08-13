@@ -37,12 +37,12 @@ Day 3
 - UCP Active messages
 - Support for NVRAM
 - Spec - doxygen
+- Shared memory on different platforms
 - Summary and work plan for upcoming year
 
 Laundry list
 - Rendezvous protocols
 - Collective APIs
-- Shared memory on different platforms
 - [Checkpoint/restart](../Checkpoint-and-restart-design)
 - Registration cache structure
 - Reducing progress overhead - avoid polling on unnecessary things
