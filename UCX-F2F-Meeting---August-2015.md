@@ -39,12 +39,11 @@ Day 3
 - Spec - doxygen
 - Shared memory on different platforms
 - Summary and work plan for upcoming year
+- Registration cache structure
 
 Laundry list
-- Rendezvous protocols
 - Collective APIs
 - [Checkpoint/restart](../Checkpoint-and-restart-design)
-- Registration cache structure
 - Reducing progress overhead - avoid polling on unnecessary things
 
 ## Attendees: 
