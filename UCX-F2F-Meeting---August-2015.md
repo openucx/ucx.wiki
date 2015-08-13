@@ -30,21 +30,21 @@ Day 2 - Solving well-known problems in a better way
 - Asynchronous progress and timers
 - Memory types, "routing" and GPU memory
 - Integration with Parsec, IO, MPICH
-- UCP Active messages
 
 Day 3  
 09:00 AM  
+- UCP blocking/nonblocking
+- UCP Active messages
+- Registration cache structure
+
+Laundry list
 - Rendezvous protocols
 - Collective APIs
 - Summary and work plan for upcoming year
-
-Laundry list
 - Shared memory on different platforms
 - Reducing progress overhead - avoid polling on unnecessary things
-- Registration cache structure
 - XPMEM, KNEM, CMA
 - Support for NVRAM
-- UCP blocking/nonblocking
 - Spec
 - [Checkpoint/restart](../Checkpoint-and-restart-design)
 
