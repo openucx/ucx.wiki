@@ -1,3 +1,9 @@
+
+Problems:
+* Need protocol sync before destroying RC QP
+* Fail if there were errors during test
+* Post receives only if there is active message handler (improve time with valgrind)
+
 WIP:
 
 * ~~Tag matching API for UCP~~
@@ -57,7 +63,7 @@ Tests:
 * Bidirectional tests
 * Performance tests with multiple nodes (e.g pairs, all2all)
 * Performance test should take expected performance from resource capabilities.
-* Count warnings during gtest, and fail the test if they happen
+* ~~Count warnings during gtest, and fail the test if they happen~~
 * Print warning from perftest if not running with optimal performance:
   * not in release mode
 * ~~RTE support in gtest - maybe not needed; uGNI supports loopback.~~
