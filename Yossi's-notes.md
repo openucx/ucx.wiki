@@ -4,6 +4,14 @@ Problems:
 * Fail if there were errors during test
 * Post receives only if there is active message handler (improve time with valgrind)
 
+UD:
+
+* Common progress for verbs/accell
+* Base AV
+* Scheduling
+* Reliability
+* Ring of control SKBs
+
 WIP:
 
 * ~~Tag matching API for UCP~~
