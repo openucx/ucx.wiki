@@ -11,6 +11,7 @@ UD:
 * Scheduling
 * Reliability
 * Ring of control SKBs
+* More efficient TX moderation
 
 WIP:
 
