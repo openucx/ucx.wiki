@@ -87,6 +87,7 @@ RC:
 * Handle SRQ watermark event.
 * Remove RC EP's from the hash table when they are removed (refcount)
 * Get rid of RC iface counters. instead have an array will all ep's which have pending sends. This should make flush operation faster.
+* Avoid RX descriptor allocation when calling AM callback and it returns UCS_OK
 * ~~Update callbacks API~~
 * ~~Statistics for RC.~~
 * ~~Configure all RC QP parameters.~~
