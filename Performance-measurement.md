@@ -80,8 +80,8 @@ When using mpi as the launcher to run ucx_perftest, please make sure that your u
 
 
 ``` shell
-$salloc -N2 --ntasks-per-node=1 mpirun --display-map ucx_perftest -d mlx5_1:1 \
-                                       -x rc_mlx5 -c 12 -t put_lat
+$salloc -N2 --ntasks-per-node=1 mpirun --bind-to core --display-map ucx_perftest -d mlx5_1:1 \
+                                       -x rc_mlx5 -t put_lat
 salloc: Granted job allocation 6991
 salloc: Waiting for resource configuration
 salloc: Nodes clx-orion-[001-002] are ready for job
