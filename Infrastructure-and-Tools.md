@@ -10,6 +10,7 @@
 
 * [[Async]]
 * [[Configuration parsing]]
+* [[Memory hooks]]
 * Data structures:
     * Double linked list
     * Single linked queue
