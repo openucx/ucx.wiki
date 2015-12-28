@@ -36,10 +36,13 @@ We use the following algorithm to install the memory hooks:
   1. If even that didn't work, notify the user we can't install memory events.
   1. If one of the methods was successful, modify the relocation tables to point to our versions of `malloc_trim`, `malloc_stats`, `mallinfo`, and so on.
 
+### Thread safety
+
+Memeory events and API calls are thread safe.
+
 ### Configuration
 
 libucm has a simple standalone configuration manager, with following settings:
-
 
 <table>
 <tr><td>name</td><td>default</td><td>meaning</td></tr>
@@ -49,6 +52,10 @@ libucm has a simple standalone configuration manager, with following settings:
 <tr><td>UCX_MEM_MALLOC_HOOKS</td><td>yes</td><td>Enable/disable using the legacy malloc hooks</td></tr>
 <tr><td>UCX_MEM_RELOC_HOOKS</td><td>yes</td><td>Enable/disable modifying relocation tables</td></tr>
 </table>
+
+### Logging
+
+libucm has a standalone logger which support minimal set of formatting specifiers, and is malloc-safe.
 
 ---
 \* We also install relocation table hook for `dlopen()` to install all existing relocation patches to objects loaded in the future.
