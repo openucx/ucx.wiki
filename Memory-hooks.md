@@ -23,7 +23,7 @@ An event handler may modify the parameters, set the result, or do nothing and co
 We use the following algorithm to install the memory hooks:
 
 1. Install hooks for `mmap`/`munmap`/`mremap`/`shmat`/`shmdt`/`sbrk`
-  1. libucm contains symbols with these names. If libucm is loaded before any other implementation of those functions (for example, by using LD_PRELOAD), nothing else should be done here. This is detected by calling hte functions and checking if the events work.  
+  1. libucm contains symbols with these names. If libucm is loaded before any other implementation of those functions (for example, by using LD_PRELOAD), nothing else should be done here. This is detected by calling the functions and checking if the events work.  
   1. If this didn't work, modify the relocation tables or all currently loaded objects (and objects that will be loaded in the future*) to point to our implementation of these functions.  
   1. TBD modify the loaded code of glibc to call our hooks (IBM's method)
   1. Test events again. If this failed, notify the user we can't install memory events.  
