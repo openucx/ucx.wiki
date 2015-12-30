@@ -38,7 +38,7 @@ We use the following algorithm to install the memory hooks:
 
 ### Thread safety
 
-Memeory events and API calls are thread safe.
+Memory events and API calls are thread safe.
 
 ### Configuration
 
