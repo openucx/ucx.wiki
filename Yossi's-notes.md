@@ -22,6 +22,17 @@ Problems:
 * ~~Fail if there were warnings during test~~
 * ~~Post receives only if there is active message handler (improve time with valgrind) - can't be done because we have control messages~~
 
+Zero copy E2E:
+
+* ~~memory hooks~~
+* ~~page table~~
+* organize files in uct/base
+* rename pd to md
+* registration cache
+* expose memory registration performance
+* zero copy protocols
+* rndv protocols
+
 UD:
 
 * Base AV
