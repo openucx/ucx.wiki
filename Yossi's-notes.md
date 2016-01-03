@@ -1,5 +1,6 @@
 Design improvements:
 
+* add protection flags to mem_reg/mem_dereg, so we would be able to send from read-only memory
 * uct_completion_t should be returned from UCT and not passed to UCT, same way we are doing for UCP. Because the user would have to allocate it in advance anyway.
 * modify am callback signature to accept only the data, and obtain the descriptor by calling another function
 * refactor MM PD
@@ -18,6 +19,7 @@ Problems:
   - local variable names structure
   - number for each rule
   - add checkpatch.pl
+  - space lines
 * ~~Need protocol sync before destroying RC QP - solved by ignoring errors~~
 * ~~Fail if there were warnings during test~~
 * ~~Post receives only if there is active message handler (improve time with valgrind) - can't be done because we have control messages~~
