@@ -13,6 +13,10 @@ Design improvements:
 * ~~const correctness~~
 * ~~Move 'perf' library under 'tools'~~
 
+UCM:
+* Support mprotect()
+* Save the mmap-ed pointers in page table structure, rather than in a list
+
 Problems:
 * Update CodeStyle with:
   - include file order
