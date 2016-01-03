@@ -13,6 +13,11 @@ Design improvements:
 * ~~Move 'perf' library under 'tools'~~
 
 Problems:
+* Update CodeStyle with:
+  - include file order
+  - local variable names structure
+  - number for each rule
+  - add checkpatch.pl
 * ~~Need protocol sync before destroying RC QP - solved by ignoring errors~~
 * ~~Fail if there were warnings during test~~
 * ~~Post receives only if there is active message handler (improve time with valgrind) - can't be done because we have control messages~~
