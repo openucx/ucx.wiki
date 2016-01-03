@@ -1,17 +1,17 @@
 
 Problems:
-* Need protocol sync before destroying RC QP
-* Fail if there were errors during test
-* Post receives only if there is active message handler (improve time with valgrind)
+* ~~Need protocol sync before destroying RC QP - solved by ignoring errors~~
+* ~~Fail if there were warnings during test~~
+* ~~Post receives only if there is active message handler (improve time with valgrind) - can't be done because we have control messages~~
 
 UD:
 
-* Common progress for verbs/accell
 * Base AV
-* Scheduling
-* Reliability
-* Ring of control SKBs
 * More efficient TX moderation
+* ~~Common progress for verbs/accell~~
+* ~~Scheduling~~
+* ~~Reliability~~
+* ~~Ring of control SKBs~~
 
 WIP:
 
@@ -55,9 +55,9 @@ Usability/debug improvements:
 
 * In debug mode - check that EP is connected before sending
 * Log by categories/objects
-* All configuration variables should begin with UCX_
 * Support custom env prefix
 * Dump statistics to shared memory / unix socket.
+* ~~All configuration variables should begin with UCX_~~
 * ~~Check for constant_tsc bit, and take CPU frequency from sysfs instead of procinfo.~~
 * ~~Add doxygen~~
 * ~~In ucx_perftest, use PMI/librte instead of MPI~~
@@ -87,7 +87,7 @@ RC:
 * Handle SRQ watermark event.
 * Remove RC EP's from the hash table when they are removed (refcount)
 * Get rid of RC iface counters. instead have an array will all ep's which have pending sends. This should make flush operation faster.
-* Avoid RX descriptor allocation when calling AM callback and it returns UCS_OK
+* ~~Avoid RX descriptor allocation when calling AM callback and it returns UCS_OK~~
 * ~~Update callbacks API~~
 * ~~Statistics for RC.~~
 * ~~Configure all RC QP parameters.~~
@@ -110,6 +110,6 @@ RC:
 
 Autoconf:
 
-* -libverbs is added to LIBS (global)
-* -libcm is added to LIBS
+* ~~-libverbs is added to LIBS (global)~~
+* ~~-libcm is added to LIBS~~
 * HAVE_TL_xx in automake can be on, even if HAVE_IB is off
