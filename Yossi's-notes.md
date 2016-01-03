@@ -1,3 +1,16 @@
+Design improvements:
+
+* uct_completion_t should be returned from UCT and not passed to UCT, same way we are doing for UCP. Because the user would have to allocate it in advance anyway.
+* modify am callback signature to accept only the data, and obtain the descriptor by calling another function
+* refactor MM PD
+* remove sockaddr structs
+* RTE API - ucp_ep_create(worker, cb, arg) -> the callback will retrieve the address on-demand.
+* event-based API
+* Extract more IB common code
+* Move 'stats' library under 'tools'
+* ~~Inconsistency with atomic/get bcopy API: in case the transport completes the operation immediately (e.g mmap), it should still call the callback. which means callbacks are called from communication functions, which means communication functions cannot be called from callbacks..~~
+* ~~const correctness~~
+* ~~Move 'perf' library under 'tools'~~
 
 Problems:
 * ~~Need protocol sync before destroying RC QP - solved by ignoring errors~~
@@ -42,14 +55,6 @@ IB features:
 * ~~LMC~~
 * ~~Non-default P_Key index~~
 * ~~SL~~
-
-Design improvements:
-
-* Extract more IB common code
-* Move 'stats' library under 'tools'
-* ~~Inconsistency with atomic/get bcopy API: in case the transport completes the operation immediately (e.g mmap), it should still call the callback. which means callbacks are called from communication functions, which means communication functions cannot be called from callbacks..~~
-* ~~const correctness~~
-* ~~Move 'perf' library under 'tools'~~
 
 Usability/debug improvements:
 
@@ -110,6 +115,6 @@ RC:
 
 Autoconf:
 
+* HAVE_TL_xx in automake can be on, even if HAVE_IB is off
 * ~~-libverbs is added to LIBS (global)~~
 * ~~-libcm is added to LIBS~~
-* HAVE_TL_xx in automake can be on, even if HAVE_IB is off
