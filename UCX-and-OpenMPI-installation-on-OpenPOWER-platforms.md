@@ -34,4 +34,4 @@ Note: The current version of OpenMPI has bug in it that does not allow to build 
 
 # Running OpenMPI with UCX
 Example of the command line (for InfiniBand RC + shared memory):  
-`mpirun -np 2 --mca pml -x UCX_TLS="rc,sm" ./app`  
+`mpirun -np 2 --mca pml ucx -x UCX_TLS="rc,sm" ./app`  
