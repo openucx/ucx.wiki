@@ -26,7 +26,7 @@ The installation on OpenPOWER is not that much different compared x86. The only 
 3. Configure with UCX:  
 `mkdir build && cd build`  
 `../configure --prefix /your_install_path/ --with-ucx=/path_to_ucx_installation`  
-Note: The current version of OpenMPI has bug in it that does not allow to build "production" build. In order to workaround the issue you can add `--enable-debug`.
+~~Note: The current version of OpenMPI has bug in it that does not allow to build "production" build. In order to workaround the issue you can add `--enable-debug`.~~
 4. Make:  
 `make`  
 5. Install:  
