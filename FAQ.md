@@ -50,8 +50,8 @@ UCX does not depend on an external runtime environment.
 
 `ucx_perftest` (UCX based application/benchmark) can be linked with an external runtime environment that can be used for remote `ucx_perftest` launch, but this an optional configuration which is only used for environments that do not provide direct access to compute nodes. By default this option is disabled. 
 
-## How to install UCX and OpenMPI on OpenPower platform ?
-See [[How to install UCX and OpenMPI on OpenPower|https://github.com/openucx/ucx/wiki/UCX-and-OpenMPI-installation-on-OpenPOWER-platforms]]
+## How to install UCX and OpenMPI ?
+See [[How to install UCX and OpenMPI|https://github.com/openucx/ucx/wiki/OpenMPI-and-OpenSHMEM-installation-with-UCX]]
 ## How can I contribute ?   
 1. Fork
 2. Fix bug or implement a new feature
