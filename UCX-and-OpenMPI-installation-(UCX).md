@@ -1,5 +1,5 @@
 # UCX installation
-The installation on OpenPOWER is not that much different compared x86. The only tricky step is #3.  
+Requirements: Autoconf 2.63 and above.  
 
 1. Get latest version of the UCX code  
 `git clone https://github.com/openucx/ucx.git ucx_master`  
