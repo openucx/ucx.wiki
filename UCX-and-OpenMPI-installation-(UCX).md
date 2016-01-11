@@ -5,7 +5,8 @@ The installation on OpenPOWER is not that much different compared x86. The only 
 `git clone https://github.com/openucx/ucx.git ucx_master`  
 2. Prepare autogen  
 `./autogen.sh`  
-3. On Ubuntu platform the config.guess file is a bit outdated and does not have support for power. In order to resolve the issue you have to download an updated config.guess. From the root of the project:  
+3. This step is only required for OpenPOWER platforms (Power 8).  
+On Ubuntu platform the config.guess file is a bit outdated and does not have support for power. In order to resolve the issue you have to download an updated config.guess. From the root of the project:  
 `wget https://github.com/shamisp/ucx/raw/topic/power8-config/config.guess`  
 4. Configure:  
 `mkdir build && cd build`  
@@ -26,7 +27,6 @@ The installation on OpenPOWER is not that much different compared x86. The only 
 3. Configure with UCX:  
 `mkdir build && cd build`  
 `../configure --prefix /your_install_path/ --with-ucx=/path_to_ucx_installation`  
-~~Note: The current version of OpenMPI has bug in it that does not allow to build "production" build. In order to workaround the issue you can add `--enable-debug`.~~
 4. Make:  
 `make`  
 5. Install:  
