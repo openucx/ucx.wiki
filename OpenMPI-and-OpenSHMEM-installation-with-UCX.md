@@ -43,17 +43,30 @@ Requirements: Autoconf 2.63 and above.
 # OpenMPI and OpenSHMEM installation  
 
 1. Get latest-and-gratest OpenMPI version:  
-`git clone https://github.com/open-mpi/ompi.git`  
-2. Autogen it:  
-`./autogen.pl`  
+  ```
+  $ git clone https://github.com/open-mpi/ompi.git
+  ```
+
+2. Autogen:  
+  ```
+  $ ./autogen.pl
+  ```
+
 3. Configure with UCX:  
-`mkdir build && cd build`  
-`../configure --prefix /your_install_path/ --with-ucx=/path_to_ucx_installation`  
-4. Make:  
-`make`  
-5. Install:  
-`make install`  
+  ```
+  $ mkdir build
+  $ cd build
+  ../configure --prefix=/your_install_path/ --with-ucx=/path_to_ucx_installation
+  ```
+
+4. Build: 
+  ```
+  $ make
+  $ make install
+  ```
 
 # Running OpenMPI with UCX
 Example of the command line (for InfiniBand RC + shared memory):  
-`mpirun -np 2 --mca pml ucx -x UCX_TLS="rc,sm" ./app`  
+```
+$ mpirun -np 2 -mca pml ucx -x UCX_TLS=rc,sm ./app
+```
