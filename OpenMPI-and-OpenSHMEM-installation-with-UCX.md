@@ -49,6 +49,7 @@ Requirements: Autoconf 2.63 and above.
 
 2. Autogen:  
   ```
+  $ cd ompi
   $ ./autogen.pl
   ```
 
