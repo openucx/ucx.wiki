@@ -2,21 +2,43 @@
 Requirements: Autoconf 2.63 and above.  
 
 1. Get latest version of the UCX code  
-`git clone https://github.com/openucx/ucx.git ucx_master`  
-2. Prepare autogen  
-`./autogen.sh`  
-3. This step is only required for OpenPOWER platforms (Power 8).  
-On Ubuntu platform the config.guess file is a bit outdated and does not have support for power. In order to resolve the issue you have to download an updated config.guess. From the root of the project:  
-`wget https://github.com/shamisp/ucx/raw/topic/power8-config/config.guess`  
+  ```
+  $ git clone https://github.com/openucx/ucx.git ucx
+  $ cd ucx
+  ```
+
+2. Run autogen:
+  ```
+  $ ./autogen.sh
+  ```
+
+3. This step is only required for OpenPOWER platforms - Power 8 
+  On Ubuntu platform the config.guess file is a bit outdated and does not have support for power. In order to resolve the issue you have to download an updated config.guess. From the root of the project:  
+  ```
+  $ wget https://github.com/shamisp/ucx/raw/topic/power8-config/config.guess
+  ```
+
 4. Configure:  
-`mkdir build && cd build`  
-`../configure --prefix /your_install_path/`  
-5. Make:  
-`make`  
-6. Install:  
-`make install`  
-7. Running unit tests (gtest). This only work if gtest was installed and detected on your platform:  
-`make -C test/gtest test`  
+  ```
+  $ mkdir build
+  $ cd build
+  $ ../configure --prefix=/your_install_path
+  ```  
+  _Note_: For best performance configuration, use `../contrib/configure-release`.  
+  This will strip all debugging and profiling code.
+
+5. Build and install:  
+  ```
+  $ make
+  $ make install # optional
+  ```
+
+7. Running unit tests (using [google test](https://github.com/google/googletest)).  
+  This only work if gtest was installed and detected on your platform, and `--enable-gtest` was passed to `configure`:  
+  ```
+  $ make -C test/gtest test`  
+  ```
+
 
 # OpenMPI and OpenSHMEM installation  
 
