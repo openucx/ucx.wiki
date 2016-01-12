@@ -4,6 +4,7 @@
 * [[Print UCX info]]
 * [[Malloc hooks]]
 * [[Performance measurement]]
+* [[Testing]]
 
 ## Infrastructure library (UCS)
 
@@ -25,7 +26,6 @@
     * [[Logging]]
     * Assertions (compile-time and run-time)
     * Tracking memory used by different components
-* [Google test](https://code.google.com/p/googletest/) helpers
 * [[Statistics]]
 * Fast time measurement
     * Read CPU timer
