@@ -36,7 +36,7 @@ Requirements: Autoconf 2.63 and above.
 7. Running unit tests (using [google test](https://github.com/google/googletest)).  
   This only work if gtest was installed and detected on your platform, and `--enable-gtest` was passed to `configure`:  
   ```
-  $ make -C test/gtest test`  
+  $ make -C test/gtest test
   ```
 
 
