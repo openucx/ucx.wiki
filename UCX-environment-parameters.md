@@ -10,6 +10,6 @@ UCX_SHM_DEVICES for specifying the shared memory devices. For example: sysv / kn
 UCX_ACC_DEVICES for specifying the acceleration devices. For example: gpu0  
 
 The following command line will use the rc_x and mm UCTs and their corresponding devices will be mlx5_0:1 and sysv.  
-`mpirun -mca pml ucx -x UCX_TLS=rc_x,mm -x UCX_NET_DEVICES=mlx5_0:1 -x UCX_SHM_DEVICES=sysv`
+`mpirun -mca pml ucx -x UCX_TLS=rc_x,mm -x UCX_NET_DEVICES=mlx5_0:1 -x UCX_SHM_DEVICES=sysv ...`
 
 This way, for instance, making the choice for the HCA to use doesn't affect the devices used for the shared memory UCTs.
