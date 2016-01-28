@@ -13,3 +13,14 @@ The following command line will use the rc_x and mm UCTs and their corresponding
 `mpirun -mca pml ucx -x UCX_TLS=rc_x,mm -x UCX_NET_DEVICES=mlx5_0:1 -x UCX_SHM_DEVICES=sysv ...`
 
 This way, for instance, making the choice for the HCA to use doesn't affect the devices used for the shared memory UCTs.
+
+If one or more of these environment parameters aren't used in the command line, their default values will be used.   
+The current defaults are 'all', which means to use all the available active ports.  
+To check the default value of these (as well as all other) environment parameters, please run the following:  
+`./bin/ucx_info -f`
+
+For these specific ones:  
+`./bin/ucx_info -f | grep DEVICES`  
+`UCX_NET_DEVICES=all  `  
+`UCX_SHM_DEVICES=all  `  
+`UCX_ACC_DEVICES=all  `  
