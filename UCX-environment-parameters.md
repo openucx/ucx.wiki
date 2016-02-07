@@ -5,7 +5,7 @@ UCX_NET_DEVICES
 UCX_SHM_DEVICES  
 UCX_ACC_DEVICES
 
-UCX_NET_DEVICES for specifying the network devices. For example: mlx5_1:1: / mlx5_1:1 / GEMINI:0   
+UCX_NET_DEVICES for specifying the network devices. For example: mlx5_1:1: / mlx5_1:1 / GEMINI   
 UCX_SHM_DEVICES for specifying the shared memory devices. For example: sysv / knem   
 UCX_ACC_DEVICES for specifying the acceleration devices. For example: gpu0  
 
