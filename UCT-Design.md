@@ -107,7 +107,7 @@ Callback is triggered by lowest level interface. transport may be not-locally-or
     * Some data structures will have also thread-safe-version
     * During compile time, if it's not "fine-grained", the thread-safe-version will be downgraded to non-thread-safe.
     * When using data structure, the developer may use thread-safe version as part of fine-grained-locking version.
-    * In order to decide in runtime (ala MPI_Thread_init):
+    * In order to decide in runtime (ala MPI_Init_thread):
         * Option1: load alternative library versions (e.g -mt)
         * Option2: add runtime check for every lock/atomic
 
