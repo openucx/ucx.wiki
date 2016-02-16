@@ -23,7 +23,7 @@ Not all capabilities have to be supported, and such support is exposed through a
 * *uct_pd_resource_desc_t*, *uct_tl_resource_desc_t* - Structs which hold information about resources available to the current process. Has distinctive properties such as bandwidth, latency, message rate, cpu locality.
 * *uct_worker_h* - Groups communication resources and holds a progress engine. When explicitly progressing UCT, need to pass the worker object.
 * *uct_iface_h* - Communication resource on a specific device with a specific transport, on a given worker. It has unique network address and can (potentially) be connected to. Also, it holds a table of active messages.
-* *uct_ep_h* - A connection to remote peed. There are 2 ways to create it: either create an endpoint which is connected to remote interface (by its address), or create an endpoint and later connect it to a remote endpoint (p2p mode). A transport should support at least one of these method, and indicate this in capability bits.  
+* *uct_ep_h* - A connection to remote peer. There are 2 ways to create it: either create an endpoint which is connected to remote interface (by its address), or create an endpoint and later connect it to a remote endpoint (p2p mode). A transport should support at least one of these method, and indicate this in capability bits.  
    examples:
         * RC: a qp
         * UD: address handle, reliability state
