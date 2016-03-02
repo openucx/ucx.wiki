@@ -30,7 +30,7 @@ Requirements: Autoconf 2.63 and above.
 5. Build and install:  
   ```
   $ make
-  $ make install # optional
+  $ make install
   ```
 
 7. Running unit tests (using [google test](https://github.com/google/googletest)).  
