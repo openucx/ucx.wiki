@@ -6,6 +6,8 @@
 
 [[High Level Design]]
 
+[[Detailed Design]]
+
 [[Infrastructure and Tools]]
 
 [[Weekly conference calls]]
