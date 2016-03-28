@@ -45,4 +45,4 @@ When a connection establishment is in progress, an endpoint may actually be a *s
  1. If both sides are connected now, switch stub endpoints to the "real" transport.
 
 **Wireup ACK received**
- 1. If both sides are connected now, switch stub endpoints to the "real" transport.
+ If both sides are connected now, switch stub endpoints to the "real" transport.
