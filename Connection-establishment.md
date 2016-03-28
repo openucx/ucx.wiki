@@ -29,7 +29,7 @@ When a connection establishment is in progress, an endpoint may actually be a *s
  1. Send our worker uuid in the protocol header (e.g rendezvous request header)
  1. If we have not tried to connect to remote side yet, also send a wireup *REQUEST*  
 
-**Wireup request received**
+**Wireup REQUEST received**
  1. If endpoint not exists - create it (in case remote side want us to create endpoint for replies)
  1. If endpoint exists but transports were not selected (in case it's a stub) - select transports and create local UCT endpoints.
  1. In case there are local stub endpoints:  
@@ -39,7 +39,10 @@ When a connection establishment is in progress, an endpoint may actually be a *s
  1. Connect local transport to remote addresses
  1. Send wireup *REPLY* with local addresses
 
-**Wireup reply received**
+**Wireup REPLY received**
  1. Connect local endpoints to remote addresses
  1. Send wireup *ACK* to let remote side know it can start communications on p2p transports.
- 1. If both sides are connected now, switch stub endpoints to the "real" transport
+ 1. If both sides are connected now, switch stub endpoints to the "real" transport.
+
+**Wireup ACK received**
+ 1. If both sides are connected now, switch stub endpoints to the "real" transport.
