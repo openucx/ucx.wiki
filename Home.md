@@ -2,8 +2,6 @@
 
 [[FAQ]]
 
-[[UCX BLOG]] (all latest updates)
-
 [[Guidance for contributors]]
 
 [[High Level Design]]
