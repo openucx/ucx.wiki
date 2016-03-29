@@ -8,3 +8,4 @@ Organizations that have access to this github repository:
 * **IBM**
 * **Pathscale Compiler**
 * **SGI**
+* **ARM**
