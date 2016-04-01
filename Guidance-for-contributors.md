@@ -62,7 +62,7 @@ List of maintainers:
 * `shamisp` - Pavel Shamis, ARM
 * `yosefe` - Yossi Itigin, Mellanox
 * `alex-mikheev` - Alex Mikheev, Mellanox
-* `alinask` - Alina Sklarevitch, Mellanox
+* `alinask` - Alina Sklarevich, Mellanox
 * `hppritcha` - Howard Pritchard, LANL
 * `MattBBaker` - Mathew Baker, ORNL
 
