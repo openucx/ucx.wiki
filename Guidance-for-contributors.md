@@ -66,6 +66,6 @@ Primary maintainers per component:
 * UCP: `yosefe`, `shamisp`. 
   *Note* Changes in UCP require an approval from at least 2 organizations.
 * UCS: `yosefe`, `shamisp`
-* UCT/IB: `yosefe`, `alex-mikheev`
-* UCT/MM: `alinask`, `shamisp`, `manjugv`
-* UCT/UGNI: `hppritcha`, `manjugv`, `MattBBaker`
+* UCT/ib: `yosefe`, `alex-mikheev`
+* UCT/shm: `alinask`, `shamisp`, `manjugv`
+* UCT/uGNI: `hppritcha`, `manjugv`, `MattBBaker`
