@@ -1,7 +1,3 @@
-### What is git? ###
-* Learn Git. Most of us used to work with SVN, while GIT is a *very* different beast. Google for Git's documentation.
-* If you don't know something use GitHub help link. GitHub is awesome.
-
 ### The Workflow ###
 1. [Fork the project] (https://help.github.com/articles/fork-a-repo/)
 
@@ -26,7 +22,6 @@ The UCX developers should review, comment and give :+1: on the code. Once you ha
 More details here:
 * http://scottchacon.com/2011/08/31/github-flow.html 
 * https://github.com/blog/1124-how-we-use-pull-requests-to-build-github 
-
 
 
 ## General guidelines ##
@@ -63,13 +58,14 @@ List of maintainers:
 * `yosefe` - Yossi Itigin, Mellanox
 * `alex-mikheev` - Alex Mikheev, Mellanox
 * `alinask` - Alina Sklarevich, Mellanox
-* `hppritcha` - Howard Pritchard, LANL
+* `manjugv` - Manjunath Gorentla Venkata, ORNL
 * `MattBBaker` - Mathew Baker, ORNL
+* `hppritcha` - Howard Pritchard, LANL
 
 Primary maintainers per component:
 * UCP: `yosefe`, `shamisp`. 
-  UCP changes require an approval from at least 2 organizations.
+  *Note* Changes in UCP require an approval from at least 2 organizations.
 * UCS: `yosefe`, `shamisp`
 * UCT/IB: `yosefe`, `alex-mikheev`
-* UCT/MM: `alinask`, `shamisp`
-* UCT/UGNI: `hppritcha`, `MattBBaker`
+* UCT/MM: `alinask`, `shamisp`, `manjugv`
+* UCT/UGNI: `hppritcha`, `manjugv`, `MattBBaker`
