@@ -44,7 +44,7 @@ More details here:
 
 ## Code reviews ##
 
-1. One or more of UCX maintainer has to approve (:+1:) the PR in order to merge it.
+1. One or more of UCX maintainers has to approve (:+1:) the PR in order to merge it.
 
 1. Before requesting a review, please make sure the automatic tests pass.
 
@@ -59,15 +59,16 @@ However a final approval should be given by the maintainers.
 Also, changes which affect API (especially UCP API) should be coordinated with UCX users.
 
 List of maintainers:
-* shamisp - Pavel Shamis, ARM
-* yosefe - Yossi Itigin, Mellanox
-* alex-mikheev - Alex Mikheev, Mellanox
-* alinask - Alina Sklarevitch, Mellanox
-* hppritcha - Howard Pritchard, LANL
-* MattBBaker - Mathew Baker, ORNL
+* `shamisp` - Pavel Shamis, ARM
+* `yosefe` - Yossi Itigin, Mellanox
+* `alex-mikheev` - Alex Mikheev, Mellanox
+* `alinask` - Alina Sklarevitch, Mellanox
+* `hppritcha` - Howard Pritchard, LANL
+* `MattBBaker` - Mathew Baker, ORNL
 
-* UCP: shamisp, yosefe
-* UCS: shamisp, yosefe
-* UCT/IB: yosefe, alex-mikheev
-* UCT/MM: shamisp, alinask
-* UCT/UGNI: hppritcha, MattBBaker
+Main maintainers per component:
+* UCP: `yosefe`, `shamisp`
+* UCS: `yosefe`, `shamisp`
+* UCT/IB: `yosefe`, `alex-mikheev`
+* UCT/MM: `alinask`, `shamisp`
+* UCT/UGNI: `hppritcha`, `MattBBaker`
