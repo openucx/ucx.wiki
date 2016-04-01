@@ -66,7 +66,7 @@ List of maintainers:
 * `hppritcha` - Howard Pritchard, LANL
 * `MattBBaker` - Mathew Baker, ORNL
 
-Main maintainers per component:
+Primary maintainers per component:
 * UCP: `yosefe`, `shamisp`
 * UCS: `yosefe`, `shamisp`
 * UCT/IB: `yosefe`, `alex-mikheev`
