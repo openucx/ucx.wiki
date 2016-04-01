@@ -67,7 +67,8 @@ List of maintainers:
 * `MattBBaker` - Mathew Baker, ORNL
 
 Primary maintainers per component:
-* UCP: `yosefe`, `shamisp`
+* UCP: `yosefe`, `shamisp`. 
+  UCP changes require an approval from at least 2 organizations.
 * UCS: `yosefe`, `shamisp`
 * UCT/IB: `yosefe`, `alex-mikheev`
 * UCT/MM: `alinask`, `shamisp`
