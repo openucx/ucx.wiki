@@ -64,7 +64,7 @@ List of maintainers:
 
 Primary maintainers per component:
 * UCP: `yosefe`, `shamisp`.  
-  *Note* Changes in UCP require an approval from at least 2 organizations.
+  *Note* changes in UCP require an approval from at least 2 organizations.
 * UCS, UCT: `yosefe`, `shamisp`
 * UCT/ib: `yosefe`, `alex-mikheev`
 * UCT/shm: `alinask`, `shamisp`, `manjugv`
