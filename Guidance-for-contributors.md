@@ -63,9 +63,9 @@ List of maintainers:
 * `hppritcha` - Howard Pritchard, LANL
 
 Primary maintainers per component:
-* UCP: `yosefe`, `shamisp`. 
+* UCP: `yosefe`, `shamisp`.  
   *Note* Changes in UCP require an approval from at least 2 organizations.
-* UCS: `yosefe`, `shamisp`
+* UCS, UCT: `yosefe`, `shamisp`
 * UCT/ib: `yosefe`, `alex-mikheev`
 * UCT/shm: `alinask`, `shamisp`, `manjugv`
 * UCT/uGNI: `hppritcha`, `manjugv`, `MattBBaker`
