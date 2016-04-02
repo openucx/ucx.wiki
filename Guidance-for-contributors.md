@@ -1,3 +1,5 @@
+UCX uses Git for source code management, Jenkins for continuous integration, and Google’s C++ test framework  for unit testing.
+
 ### The Workflow ###
 1. [Fork the project] (https://help.github.com/articles/fork-a-repo/)
 
