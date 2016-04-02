@@ -12,8 +12,9 @@ UCX uses Git for source code management, Jenkins for continuous integration, and
 
 6. Push the changes in your branch (topic/bugfix_123) to your copy gituser/ucx : ```git push origin topic/bugfix_123 ```. If the default upstream for the branch is not defined, add <code> -u </code> flag to the push command. The flag sets default upstream for the branch.
 
-7. Submit your change to the openucx/ucx by [opening a pull request] (https://help.github.com/articles/using-pull-requests/)
-The UCX developers should review, comment and give :+1: on the code. Once you have a consensus, ask (re-assign the ticket) the '''maintainer''' (ucx github user) to merge your changes.
+7. Submit your change to the openucx/ucx by [opening a pull request] (https://help.github.com/articles/using-pull-requests/). After submitting the PR, the code is reviewed by the reviewers/maintainers. Once the 
+reviewers and authors reach an agreement, the author requests the maintainer to 
+merge the changes.
 
 8. Delete the branch: ```git push origin :topic/bugfix_123```
 
