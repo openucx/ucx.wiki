@@ -1,6 +1,6 @@
 UCX uses Git for source code management, Jenkins for continuous integration, and Google’s C++ test framework  for unit testing.
 
-### The Workflow ###
+### Git Workflow to Submit a Feature or Bug Fix ###
 1. [Fork the project] (https://help.github.com/articles/fork-a-repo/) from openucx/ucx to create your copy gituser/ucx
 
 2. Clone the code from gituser/ucx: ```git clone <XXXX>```
