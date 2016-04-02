@@ -1,21 +1,21 @@
 UCX uses Git for source code management, Jenkins for continuous integration, and Google’s C++ test framework  for unit testing.
 
 ### The Workflow ###
-1. [Fork the project] (https://help.github.com/articles/fork-a-repo/) from openucx/ucx to create your copy <gituser>/ucx
+1. [Fork the project] (https://help.github.com/articles/fork-a-repo/) from openucx/ucx to create your copy gituser/ucx
 
-2. Clone the code from <gituser>/ucx: ```git clone <XXXX>```
+2. Clone the code from gituser/ucx: ```git clone <XXXX>```
 
 3. Create a new branch for your bugfix, feature, or enhancement: ```git branch topic/bugfix_123```
 4. Switch your workspace to a newly created branch: ```git checkout topic/bugfix_123```
 
 5. Commit your changes: ``` git commit .```
 
-7. Push the changes in your branch topic/bugfix_123 branch to your copy <gituser>/ucx : ```git push origin topic/bugfix_123 ```. If the default upstream for the branch is not defined, you may use add <code> -u </code> flag to the push command. The flag sets default upstream for the branch.
+6. Push the changes in your branch topic/bugfix_123 branch to your copy gituser/ucx : ```git push origin topic/bugfix_123 ```. If the default upstream for the branch is not defined, you may use add <code> -u </code> flag to the push command. The flag sets default upstream for the branch.
 
-8. Submit your change to the openucx/ucx by [opening a pull request] (https://help.github.com/articles/using-pull-requests/)
+7. Submit your change to the openucx/ucx by [opening a pull request] (https://help.github.com/articles/using-pull-requests/)
 The UCX developers should review, comment and give :+1: on the code. Once you have a consensus, ask (re-assign the ticket) the '''maintainer''' (ucx github user) to merge your changes.
 
-9. Delete the branch: ```git push origin :topic/bugfix_123```
+8. Delete the branch: ```git push origin :topic/bugfix_123```
 
 More details here:
 * http://scottchacon.com/2011/08/31/github-flow.html 
