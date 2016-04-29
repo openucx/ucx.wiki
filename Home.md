@@ -15,3 +15,5 @@
 [[Work Plan|https://github.com/openucx/ucx/milestones]]
 
 [[Organizations|Participating-organizations]]
+
+[[UCP API documentation|http://www.openucx.org/wp-content/uploads/2015/11/ucx.pdf]]
