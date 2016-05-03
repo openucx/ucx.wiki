@@ -1,19 +1,27 @@
-## Welcome to the UCX wiki!
+## UCX Quick start:
 
-[[FAQ]]
+* Compiling UCX:
+  ```
+% ./autogen.sh
+% ./contrib/configure-release --prefix=$PWD/install
+% make -j8 install
+```
 
-[[Guidance for contributors]]
+* Running performance tests:  
+  [[Performance measurement]]
 
-[[High Level Design]]
+* UCX examples:  
+  https://github.com/openucx/ucx/tree/master/test/examples
+  
+* API documentation:
+  <TODO>
 
-[[Detailed Design]]
+* [[High Level Design]]
 
-[[Infrastructure and Tools]]
+* [[FAQ]]
 
-[[Weekly conference calls]]
+* [[Guidance for contributors]]
 
-[[Work Plan|https://github.com/openucx/ucx/milestones]]
+* [[Weekly conference calls]]
 
-[[Organizations|Participating-organizations]]
-
-[[UCP API documentation|http://www.openucx.org/wp-content/uploads/2015/11/ucx.pdf]]
+* [[Organizations|Participating-organizations]]
