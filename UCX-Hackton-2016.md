@@ -26,3 +26,12 @@ List of proposed topics:
 - Choosing best protocol in UCP - how to use transport performance traits
 - A comparison of UCX and libfabrics in terms of functionality and abstraction level.
 - ucp_progress (calling in other functions, multiple entrance, etc.)  
+
+Schedule:  (Work in progress)
+
+| Date  | Time   | Topic                         |  Speaker         |
+|-------|--------|-------------------------------|------------------|
+| Apr-9 | 9:30   | Opening Talk                  |  Pavel Shamis    |
+|       | 9:45   | Enlightening talk             |  Gilad Shainer   |
+|       | 10:30  | UCX Introduction - part 1     |  Yossi Itigin    |
+|       | 11:30  | Lunch Break                   |                  |
