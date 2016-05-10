@@ -1,4 +1,4 @@
-# UCX International Hackton 2016 
+# UCX Hackton 2016 
 
 ## Registration 
 TBD
