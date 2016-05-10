@@ -31,7 +31,8 @@ Schedule:  (Work in progress)
 
 | Date  | Time   | Topic                         |  Speaker         |
 |-------|--------|-------------------------------|------------------|
-| Apr-9 | 9:30   | Opening Talk                  |  Pavel Shamis    |
+| Apr-9 | 9:00   | Registration                  |  ARM Visitor Office    |
+|       | 9:30   | Opening Talk                  |  Pavel Shamis    |
 |       | 9:45   | Enlightening talk             |  Gilad Shainer   |
 |       | 10:30  | UCX Introduction - Architecture Overview     |  Pavel Shamis    |
 |       | 11:15  | Break                   |                  |
