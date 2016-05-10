@@ -1,7 +1,7 @@
 # UCX Hackton 2016 
 
 ## Registration 
-TBD
+(Registration)[http://goo.gl/forms/4m9hxWmbex]
 ## Dates 
 August 9-12
 ## Location 
