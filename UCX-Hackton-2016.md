@@ -33,5 +33,6 @@ Schedule:  (Work in progress)
 |-------|--------|-------------------------------|------------------|
 | Apr-9 | 9:30   | Opening Talk                  |  Pavel Shamis    |
 |       | 9:45   | Enlightening talk             |  Gilad Shainer   |
-|       | 10:30  | UCX Introduction - part 1     |  Yossi Itigin    |
-|       | 11:30  | Lunch Break                   |                  |
+|       | 10:30  | UCX Introduction - Architecture Overview     |  Pavel Shamis    |
+|       | 11:15  | Break                   |                  |
+|       | 11:25  | UCX Introduction - UCP     |  Yossi Itigin    |
