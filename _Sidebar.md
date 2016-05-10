@@ -2,6 +2,6 @@
 [[FAQ]]  
 [[Weekly conference calls]]  
 [[Guidance for contributors]]  
-[[UCX F2F 2016]]  
+[[UCX International Hackton 2016]]  
 [[Pasha's notes]]  
 [[Yossi's notes]]  
