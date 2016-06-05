@@ -14,18 +14,23 @@ We are planning to have the annual UCX meeting in spring of 2016.
 This page will track topics on the agenda and details of the meeting (TBD).
 
 List of proposed topics:
-- Finalize UCP API
-- UCP active messages
-- Non-contiguous data types
-- Ordering semantics
-- Error handling and fault tolerance
-- Multi-transport, multi-rail
-- Interrupt driven progress
-- Tag matching over loose ordered transports
-- GPU integration
-- Choosing best protocol in UCP - how to use transport performance traits
-- A comparison of UCX and libfabrics in terms of functionality and abstraction level.
-- ucp_progress (calling in other functions, multiple entrance, etc.)  
+- UCP API aspects:
+   - Non-contiguous data types - 2h
+   - UCP active messages - 2h
+   - Client/server connection establishment - 1h
+   - Error handling and fault tolerance - 1h
+   - Finalize UCP API - 1h
+
+- UCP internals:
+  - Ordering with tag matching over loose ordered transport(s) - 1h
+  - Multi-transport, multi-rail - 1h
+  - Interrupt driven progress - 1h
+  - ucp_progress (calling in other functions, multiple entrance, etc.) - 1h
+
+- GPU integration - 3h
+  
+- Results and conclusions
+  - A comparison of UCX and libfabrics in terms of functionality and abstraction level - 1h
 
 Schedule:  (Work in progress)
 
