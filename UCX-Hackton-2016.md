@@ -15,17 +15,17 @@ This page will track topics on the agenda and details of the meeting (TBD).
 
 List of proposed topics:
 - UCP API aspects:
-   - Non-contiguous data types - 2h
-   - UCP active messages - 2h
-   - Client/server connection establishment - 1h
-   - Error handling and fault tolerance - 1h
-   - Finalize UCP API - 1h
+   - Non-contiguous data types - 2h (moderate priority)
+   - UCP active messages - 2h (moderate priority)
+   - Client/server connection establishment - 1h (moderate priority)
+   - Error handling and fault tolerance - 1h (moderate priority)
+   - Finalize UCP API - 2h (high priority, one of the last topic to finalize the meeting)
 
 - UCP internals:
-  - Ordering with tag matching over loose ordered transport(s) - 1h
-  - Multi-transport, multi-rail - 1h
-  - Interrupt driven progress - 1h
-  - ucp_progress (calling in other functions, multiple entrance, etc.) - 1h
+  - Ordering with tag matching over loose ordered transport(s) - 1h (high priorioty)
+  - Multi-transport, multi-rail - 1h (high priority)
+  - Interrupt driven progress - 1h (moderate priority)
+  - ucp_progress (calling in other functions, multiple entrance, etc.) - 1h (high priority)
 
 - GPU integration - 3h
   
