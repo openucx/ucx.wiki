@@ -14,6 +14,10 @@ We are planning to have the annual UCX meeting in spring of 2016.
 This page will track topics on the agenda and details of the meeting (TBD).
 
 List of proposed topics:
+- Invited talks
+   - 2 confirmed talks ~45 each one. Should go as the first talk of the day.
+- Intro to UCX
+   - Project overview (4h, must of on the first day)
 - UCP API aspects:
    - Non-contiguous data types - 2h (moderate priority)
    - UCP active messages - 2h (moderate priority)
