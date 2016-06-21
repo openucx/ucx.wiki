@@ -40,7 +40,7 @@ Schedule:  (Work in progress)
 
 | Date  | Time   | Topic                         |  Speaker         |
 |-------|--------|-------------------------------|------------------|
-| Apr-9 | 9:00   | Registration                  |  ARM Visitor Office    |
+| Aug-9 | 9:00   | Registration                  |  ARM Visitor Office    |
 |       | 9:30   | Opening Talk                  |  Pavel Shamis    |
 |       | 9:45   | Enlightening talk             |  Gilad Shainer   |
 |       | 10:30  | UCX Introduction - Architecture Overview     |  Pavel Shamis    |
@@ -53,3 +53,34 @@ Schedule:  (Work in progress)
 |       | 3:00   | UCP Internals - Ordering with tag matching over loose ordered transport(s)|  TBD  |
 |       | 4:00   | UCP Internals - ucp_progress (calling in other functions, multiple entrance, etc...) |  TBD  | 
 |       | 5:00   | Break for the day          |                   |
+|Aug-10 | 9:00   | Coffee                     |                   |
+|       | 9:20   | Highlights from prior day- intro theme of the day |  Pavel Shamis | 
+|       | 9:30   | Invited Talk - Supporting GPU Acceleration in UCX |               |
+|       | 10:15  | Break                      |                   |
+|       | 10:30  | UCP Internals - Interrupt driven progress   |     |
+|       | 11:30  | UCP Internals - Multi transport, multi rail |     |
+|       | 12:30  | Lunch                      |                   |
+|       | 1:30   | GPU Integration            |  TBD              |
+|       | 3:30   | Break                      |                   |
+|       | 4:00   | GPU Integration - continued |  TBD             |
+|       | 5:00   | Break                      |                   |                    
+|       | 6:00   | Social gather event        | location TBD      |
+|Aug-11 | 9:00   | Coffee                     |                   |
+|       | 9:20   | Highlights from prior day- intro theme of day | Pavel Shamis |
+|       | 9:30   | Invited Talk               |                   |
+|       | 10:15  | Break                      |                   |
+|       | 10:30  | UCP API - Non contiguous data types | TBD |
+|       | 12:30  | Lunch                      |                   |
+|       | 1:30   | UCP API -  UCP Active messages  |                   |
+|       | 3:30   | Break |   |
+|       | 4:00   | UCP API - Client / Server connection establishment | TBD |
+|       | 5:00   | UCP API - Error handling and fault tolerance       | TBD |
+|       | 6:00   | Break for the day          |                   |
+|Aug-12 | 9:00   | Coffee |   |
+|       | 9:20   | Highlights from prior day - intro theme of day | Pavel Shamis |
+|       | 9:30   | Invited Talk               |                   |      
+|       | 10:15  | Break  |   |
+|       | 10:30  | Finalize UCP API            | TBD              |
+|       | 11:30  | A comparison of UCX and libfabrics in terms of functionality and abstraction level | TBD |
+|       | 12:30  | Lunch  |   |
+|       | 1:30   | Results and conclusions  | TBD |
