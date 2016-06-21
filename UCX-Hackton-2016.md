@@ -50,7 +50,7 @@ Schedule:  (Work in progress)
 |       | 1:00   | UCX Introduction - UCT     |  TBD             |
 |       | 1:45   | UCX Introduction - UCS     |  TBD             |
 |       | 2:30   | Break                      |                  |
-|       | 3:00   | UCP Internals - Ordering with tag matching over loose ordered transport(s)|  TBD  |
+|       | 3:00   | UCP Internals - Ordering with tag matching over loose ordered transport(s)|  TBD  | Parallel session: OpenUCX members meeting (bylaws...) 2h|
 |       | 4:00   | UCP Internals - ucp_progress (calling in other functions, multiple entrance, etc...) |  TBD  | 
 |       | 5:00   | Break for the day          |                   |
 |Aug-10 | 9:00   | Coffee                     |                   |
