@@ -55,7 +55,7 @@ Schedule:  (Work in progress)
 |       | 5:00   | Break for the day          |                   |
 |Aug-10 | 9:00   | Coffee                     |                   |
 |       | 9:20   | Highlights from prior day- intro theme of the day |  Pavel Shamis | 
-|       | 9:30   | Invited Talk - Supporting GPU Acceleration in UCX |               |
+|       | 9:30   | Invited Talk - Supporting GPU Acceleration in UCX |  Nvidia       |
 |       | 10:15  | Break                      |                   |
 |       | 10:30  | UCP Internals - Interrupt driven progress   |     |
 |       | 11:30  | UCP Internals - Multi transport, multi rail |     |
