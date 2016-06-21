@@ -46,3 +46,10 @@ Schedule:  (Work in progress)
 |       | 10:30  | UCX Introduction - Architecture Overview     |  Pavel Shamis    |
 |       | 11:15  | Break                   |                  |
 |       | 11:25  | UCX Introduction - UCP     |  Yossi Itigin    |
+|       | 12:15  | Lunch                      |                  |
+|       | 1:00   | UCX Introduction - UCT     |  TBD             |
+|       | 1:45   | UCX Introduction - UCS     |  TBD             |
+|       | 2:30   | Break                      |                  |
+|       | 3:00   | UCP Internals - Ordering with tag matching over loose ordered transport(s)|  TBD  |
+|       | 4:00   | UCP Internals - ucp_progress (calling in other functions, multiple entrance, etc...) |  TBD  | 
+|       | 5:00   | Break for the day          |                   |
