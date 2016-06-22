@@ -36,7 +36,9 @@ List of proposed topics:
 - Results and conclusions
   - A comparison of UCX and libfabrics in terms of functionality and abstraction level - 1h
 
-## Schedule (Work in progress)
+## Schedule 
+
+Work in progress
 
 | Date  | Time   | Topic                         |  Speaker         |
 |-------|--------|-------------------------------|------------------|
@@ -50,8 +52,9 @@ List of proposed topics:
 |       | 1:00   | UCX Introduction - UCT     |  TBD             |
 |       | 1:45   | UCX Introduction - UCS     |  TBD             |
 |       | 2:30   | Break                      |                  |
-|       | 3:00   | UCP Internals - Ordering with tag matching over loose ordered transport(s)|  TBD  | Parallel session: OpenUCX members meeting (bylaws...) 2h|
+|       | 3:00   | UCP Internals - Ordering with tag matching over loose ordered transport(s)|  TBD  |
 |       | 4:00   | UCP Internals - ucp_progress (calling in other functions, multiple entrance, etc...) |  TBD  | 
+|       | 3:00   | Parallel session 3-5pm: OpenUCX members meeting (bylaws...) | TBD |
 |       | 5:00   | Break for the day          |                   |
 |Aug-10 | 9:00   | Coffee                     |                   |
 |       | 9:20   | Highlights from prior day- intro theme of the day |  Pavel Shamis | 
