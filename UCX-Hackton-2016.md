@@ -36,7 +36,7 @@ List of proposed topics:
 - Results and conclusions
   - A comparison of UCX and libfabrics in terms of functionality and abstraction level - 1h
 
-Schedule:  (Work in progress)
+## Schedule (Work in progress)
 
 | Date  | Time   | Topic                         |  Speaker         |
 |-------|--------|-------------------------------|------------------|
