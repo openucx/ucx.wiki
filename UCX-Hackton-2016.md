@@ -44,7 +44,7 @@ Work in progress
 |-------|--------|-------------------------------|------------------|
 | Aug-9 | 9:00   | Registration                  |  ARM Visitor Office    |
 |       | 9:30   | Opening Talk                  |  Pavel Shamis    |
-|       | 9:45   | Enlightening talk             |  Gilad Shainer   |
+|       | 9:45   | Enlightening talk             |  TBD   |
 |       | 10:30  | UCX Introduction - Architecture Overview     |  Pavel Shamis    |
 |       | 11:15  | Break                   |                  |
 |       | 11:25  | UCX Introduction - UCP     |  Yossi Itigin    |
@@ -70,7 +70,7 @@ Work in progress
 |       | 6:00   | Social gather event        | location TBD      |
 |Aug-11 | 9:00   | Coffee                     |                   |
 |       | 9:20   | Highlights from prior day- intro theme of day | Pavel Shamis |
-|       | 9:30   | Invited Talk               |                   |
+|       | 9:30   | Invited Talk               | Barney Maccabe (ORNL) |
 |       | 10:15  | Break                      |                   |
 |       | 10:30  | UCP API - Non contiguous data types | TBD |
 |       | 12:30  | Lunch                      |                   |
@@ -81,7 +81,7 @@ Work in progress
 |       | 6:00   | Break for the day          |                   |
 |Aug-12 | 9:00   | Coffee |   |
 |       | 9:20   | Highlights from prior day - intro theme of day | Pavel Shamis |
-|       | 9:30   | Invited Talk               |                   |      
+|       | 9:30   | Invited Talk               |  Gilad Shainer (Mellanox) |      
 |       | 10:15  | Break  |   |
 |       | 10:30  | Finalize UCP API            | TBD              |
 |       | 11:30  | A comparison of UCX and libfabrics in terms of functionality and abstraction level | TBD |
