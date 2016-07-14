@@ -58,7 +58,7 @@ Work in progress
 |       | 5:00   | Break for the day          |                   |
 |Aug-10 | 9:00   | Coffee                     |                   |
 |       | 9:20   | Highlights from prior day- intro theme of the day |  Pavel Shamis | 
-|       | 9:30   | Invited Talk - Supporting GPU Acceleration in UCX |  Nvidia       |
+|       | 9:30   | Invited Talk: "Supporting GPU Acceleration in UCX" |  Nvidia       |
 |       | 10:15  | Break                      |                   |
 |       | 10:30  | UCP Internals - Interrupt driven progress   |     |
 |       | 11:30  | UCP Internals - Multi transport, multi rail |     |
@@ -81,7 +81,7 @@ Work in progress
 |       | 6:00   | Break for the day          |                   |
 |Aug-12 | 9:00   | Coffee |   |
 |       | 9:20   | Highlights from prior day - intro theme of day | Pavel Shamis |
-|       | 9:30   | Invited Talk               |  Gilad Shainer (Mellanox) |      
+|       | 9:30   | Invite talk: "Offload vs Onload"               |  Gilad Shainer (Mellanox) |      
 |       | 10:15  | Break  |   |
 |       | 10:30  | Finalize UCP API            | TBD              |
 |       | 11:30  | A comparison of UCX and libfabrics in terms of functionality and abstraction level | TBD |
