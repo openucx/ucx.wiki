@@ -44,7 +44,7 @@ Work in progress
 |-------|--------|-------------------------------|------------------|
 | Aug-9 | 9:00   | Registration                  |  ARM Visitor Office    |
 |       | 9:30   | Opening Talk                  |  Pavel Shamis    |
-|       | 9:45   | Enlightening talk             |  TBD   |
+|       | 9:45   | Enlightening talk             |  Steve Poole   |
 |       | 10:30  | UCX Introduction - Architecture Overview     |  Pavel Shamis    |
 |       | 11:15  | Break                   |                  |
 |       | 11:25  | UCX Introduction - UCP     |  Yossi Itigin    |
