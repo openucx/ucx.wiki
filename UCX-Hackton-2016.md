@@ -44,7 +44,7 @@ Work in progress
 |-------|--------|-------------------------------|------------------|
 | Aug-9 | 9:00   | Registration                  |  ARM Visitor Office    |
 |       | 9:30   | Opening Talk                  |  Pavel Shamis    |
-|       | 9:45   | Invited Talk                  |  Steve Poole   |
+|       | 9:45   | **"USG Research Program Overview"**                  |  Steve Poole   |
 |       | 10:30  | UCX Introduction - Architecture Overview     |  Pavel Shamis    |
 |       | 11:15  | Break                   |                  |
 |       | 11:25  | UCX Introduction - UCP     |  Yossi Itigin    |
