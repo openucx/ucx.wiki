@@ -40,7 +40,8 @@ List of proposed topics:
 
 Additional topics:
 - Thread safety - Xin
-- Case study: OpenSHMEM over UCX with uGNI - Matt
+- Case study: OpenSHMEM over UCX with uGNI - Matthew Baker
+- OpenMPI integration with UCX
 - Groups
 
 | Date  | Time   | Topic                         |  Speaker         |
@@ -57,7 +58,7 @@ Additional topics:
 |       | 2:30   | Break                      |                  |
 |       | 3:00   | **"UCX support in MPICH"** <br> This talk will give a short introduction into the new CH4 layer in MPICH and the UCX implementation.             | Kenneth Raffenetti and Lena Oden |
 |       | 3:30   | UCP Internals - Ordering with tag matching over loose ordered transport(s)|  Pavel Shamis |
-|       | 4:30   | UCP Internals - ucp_progress (calling in other functions, multiple entrance, etc...) |  Lena | 
+|       | 4:30   | UCP Internals - ucp_progress (calling in other functions, multiple entrance, etc...) |  Lena Oden | 
 |       | 5:30   | Break for the day          |                   |
 |Aug-10 | 9:00   | Coffee                     |                   |
 |       | 9:20   | Highlights from prior day- intro theme of the day |  Pavel Shamis | 
@@ -76,7 +77,7 @@ Additional topics:
 |       | 9:20   | Highlights from prior day- intro theme of day | Pavel Shamis |
 |       | 9:30   | **"A System Software Approach for Enabling Integrated HPC and Big Data Applications"** <br> The notion that one operating system or a single unified software stack will support the emerging and future needs of the HPC and Big Data application communities is unrealistic. There are many technical and non-technical reasons why functional partitioning through specialized software stacks will continue to persist.  Rather than pursuing a single software stack that satisfies a diverse and competing set of requirements, approaches that enable the use and integration of multiple software stacks should be pursued. This talk describes the challenges that motivate the need to support multiple concurrent software stacks for enabling application composition, more complex application workflows, and a potentially richer set of usage models for extreme-scale HPC systems.  We describe the operating system infrastructure for supporting multiple concurrent software stacks that is being developed in the Hobbes OS project and discuss issues, challenges, and potential approaches for enabling integrated HPC and Big Data applications on extreme-scale computing systems.| Barney Maccabe, Oak Ridge National Laboratory (in collaboration with Ron Brightwell & Kevin Pedretti, Sandia National Laboratories and David Bernholdt, Oak Ridge National Laboratory) |
 |       | 10:15  | Break                      |                   |
-|       | 10:30  | UCP API - Non contiguous data types | Rich |
+|       | 10:30  | UCP API - Non contiguous data types | Richard Graham |
 |       | 12:30  | Lunch                      |                   |
 |       | 1:30   | UCP API -  UCP Active messages  |          UTK         |
 |       | 3:30   | Break |   |
