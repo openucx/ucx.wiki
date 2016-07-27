@@ -38,7 +38,10 @@ List of proposed topics:
 
 ## Schedule 
 
-Work in progress
+Additional topics:
+- Thread safety - Xin
+- Case study: OpenSHMEM over UCX with uGNI - Matt
+- Groups
 
 | Date  | Time   | Topic                         |  Speaker         |
 |-------|--------|-------------------------------|------------------|
