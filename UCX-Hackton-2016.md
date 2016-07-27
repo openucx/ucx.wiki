@@ -52,7 +52,7 @@ Work in progress
 |       | 1:00   | UCX Introduction - UCT     |  TBD             |
 |       | 1:45   | UCX Introduction - UCS     |  TBD             |
 |       | 2:30   | Break                      |                  |
-|       | 3:00   | ** "UCX support in MPICH" ** <br> This talk will give a short introduction into the new CH4 layer in MPICH and the UCX implementation.             | Kenneth Raffenetti and Lena Oden |
+|       | 3:00   | **"UCX support in MPICH"** <br> This talk will give a short introduction into the new CH4 layer in MPICH and the UCX implementation.             | Kenneth Raffenetti and Lena Oden |
 |       | 3:30   | UCP Internals - Ordering with tag matching over loose ordered transport(s)|  TBD  |
 |       | 4:30   | UCP Internals - ucp_progress (calling in other functions, multiple entrance, etc...) |  TBD  | 
 |       | 5:30   | Break for the day          |                   |
@@ -86,6 +86,6 @@ Work in progress
 |       | 10:15  | Break  |   |
 |       | 10:30  | Finalize UCP API            | TBD              |
 |       | 11:30  | A comparison of UCX and libfabrics in terms of functionality and abstraction level | TBD |
-|       | 10:30  | Parallel session - UCX board meeting |         |
+|       | 10:30  | **Parallel session** - UCX board meeting |         |
 |       | 12:30  | Lunch  |   |
 |       | 1:30   | Results and conclusions  | TBD |
