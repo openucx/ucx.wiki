@@ -39,7 +39,7 @@ List of proposed topics:
 ## Schedule 
 
 Additional topics:
-- Thread safety - Xin
+- Thread safety - Xin Zhao
 - Case study: OpenSHMEM over UCX with uGNI - Matthew Baker
 - OpenMPI integration with UCX
 - Groups
