@@ -55,7 +55,8 @@ Additional topics:
 |       | 1:45   | UCX Introduction - UCS     |  Yossi Itigin    |
 |       | 2:30   | Break                      |                  |
 |       | 3:00   | **"UCX support in MPICH"** <br> This talk will give a short introduction into the new CH4 layer in MPICH and the UCX implementation.             | Kenneth Raffenetti and Lena Oden |
-|       | 3:30   | UCP Internals - Ordering with tag matching over loose ordered transport(s)|  Pavel Shamis |
+|       | 3:30   | Case study: OpenSHMEM over UCX with uGNI | Matthew Baker |
+|       | 4:00   | OpenMPI integration with   |   TBD             |
 |       | 4:30   | UCP Internals - ucp_progress (calling in other functions, multiple entrance, etc...) |  Lena Oden | 
 |       | 5:30   | Break for the day          |                   |
 |Aug-10 | 9:00   | Coffee                     |                   |
@@ -66,9 +67,10 @@ Additional topics:
 |       | 11:30  | UCP Internals - Multi transport, multi rail |  Yossi Itigin |
 |       | 12:30  | Lunch                      |                   |
 |       | 1:30   | **"UCX over Infiniband: Performance analysis and sources of overhead "** <br>This talk gives a deep analysis of UCP and UCT performance differences and analysis their sources. We identify some overheads that can be avoided to reach a better performance         | Lena Oden, Nikela Papodopulus |
-|       | 2:00   | GPU Integration            |  AMD/Nvidia |
+|       | 2:00   | Thread Safety              |  Xin Zhao         |
+|       | 3:00   | GPU Integration            |  AMD/Nvidia       |
 |       | 4:00   | Break                      |                   |
-|       | 4:30   | GPU Integration - continued |  AMD/Nvidia             |
+|       | 4:30   | GPU Integration - continued |  AMD/Nvidia      |
 |       | 5:30   | Break                      |                   |                    
 |       | 6:30   | Social gather event        | location TBD      |
 |Aug-11 | 9:00   | Coffee                     |                   |
