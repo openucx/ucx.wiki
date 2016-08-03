@@ -24,3 +24,12 @@ Running on regular IB machine
 ```
 make -C test/gtest test
 ```
+
+== topics to discuss 
+* ucs_ names in UCP space ucs_status_t, ucs_config_print_flags_t
+* ucp_worker_proto_print - bad name
+* ucp_ep_fence ? 
+* ucp_atomic_swap64/cswap  - should be replaced with non-blocking
+* remove blocking put/get
+
+
