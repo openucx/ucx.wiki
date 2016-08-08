@@ -56,7 +56,7 @@ Additional topics:
 |       | 2:30   | Break                      |                  |
 |       | 3:00   | **"UCX support in MPICH"** <br> This talk will give a short introduction into the new CH4 layer in MPICH and the UCX implementation.             | Kenneth Raffenetti and Lena Oden |
 |       | 3:30   | Case study: OpenSHMEM over UCX with uGNI | Matthew Baker |
-|       | 4:00   | OpenMPI integration with   |   TBD             |
+|       | 4:00   | OpenMPI integration with UCX   |   TBD             |
 |       | 4:30   | UCP Internals - ucp_progress (calling in other functions, multiple entrance, etc...) |  Lena Oden | 
 |       | 5:30   | Break for the day          |                   |
 |Aug-10 | 9:00   | Coffee                     |                   |
