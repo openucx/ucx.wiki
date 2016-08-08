@@ -8,8 +8,8 @@ August 9-12
 * Google maps: [click here](https://www.google.com/maps/dir/''/1,+5707+Southwest+Pkwy+%23100,+Austin,+TX+78735/@30.2439864,-97.9160052,12z/data=!3m1!4b1!4m8!4m7!1m0!1m5!1m1!1s0x865b4b21baad8fdb:0xf33412a5988c5900!2m2!1d-97.845965!2d30.244005)
 * Main Entrance: ![](https://media.glassdoor.com/o/d0/58/2f/dd/our-new-austin-office.jpg)
 * Parking Arrangements:
- a. You can park on the street
- b. Covered parking on the left (please make sure that the spot is not registered):
+ a) You can park on the street
+ b) Covered parking on the left (please make sure that the spot is not registered):
 ![](https://lh3.googleusercontent.com/2soTTXN_C4X4B-1HsCZ41oo2g2MCTk45q01GUheHVs6Yhm78bag_0sEcmrWuSVHv7vwvyRSw2NCQ0QiDMZ3S9rqAEmRKGvGi7OlvDT38RYPMBajEDK4ifcMrgrkPxUBVHOoNA3Xxk8gyLn079zZv2QPA76G5RbG_f3L86xj6N0Rym_1MPoSuUkwIT-3XJcRWyVel7u8C1-Ppk0Vvve7UfwFStSxm5dra46HwsPN8MyXPODmdHrpCtQPGDZe08oHnek9tZ2QFTW0HsSeYFByCa-WXbV4uldb0E6NAQkplURkvg6lDfu9OMOwfFCP_Lzyq8DuH0yatKon2_IhHRRcOZlFDKKo27jRGi3r-I0tU2TxS5NVHu7Xk5SAd4lIj-LfsLqb8FiLvyuc3ed3LGtipKqOIcDoedJ06Rq728-Nq9JyZP-MuE0Kk_txxuQtSHKfKfAzSy0GpM5a1CL5_IMkvvx0ahYqGbwf4m2yRvVJSiiF_KuMARel7eXd3vpThYrzwYwppOTQF8pDiHdTtLqzF6YLUMBF9PQ9KnhgqPaEe6Gml3UDpdUzR0-hJ_RclrxbpeWixuYFrbVZ2MwHEYH2iddHbBIkmJIY=w1024-h768-no)
 
 
