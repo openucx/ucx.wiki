@@ -67,16 +67,16 @@ Additional topics:
 |       | 5:30   | Break for the day          |                   |
 |Aug-10 | 9:00   | Coffee                     |                   |
 |       | 9:20   | Highlights from prior day- intro theme of the day |  Pavel Shamis | 
-|       | 9:30   | **"Supporting GPU Acceleration in Network"** <br> NVIDIA GPUs have been evolving and improving as accelerated computing units over the last 10 years, leading to their adoption in areas as diverse as robotics, autonomous driving, medical imaging, seismic analysis, machine learning and supercomputers. The explosion of innovation in deep learning on these GPUs in the last 3 years is now driving their adoption even faster. It is clear now that Exascale will happen through accelerated computing, and is much less than another 10 years away. It is essential and urgent that together we deliver a well-designed distributed system that enables well-orchestrated interaction between asynchronous compute tasks on the GPU, and data movement operations across the memories of multi-node systems. In this way we permit the strong scaling across these machines necessary to reach the goal of Exascale|  Nvidia       |
+|       | 9:30   | **"Supporting GPU Acceleration in Network"** <br> NVIDIA GPUs have been evolving and improving as accelerated computing units over the last 10 years, leading to their adoption in areas as diverse as robotics, autonomous driving, medical imaging, seismic analysis, machine learning and supercomputers. The explosion of innovation in deep learning on these GPUs in the last 3 years is now driving their adoption even faster. It is clear now that Exascale will happen through accelerated computing, and is much less than another 10 years away. It is essential and urgent that together we deliver a well-designed distributed system that enables well-orchestrated interaction between asynchronous compute tasks on the GPU, and data movement operations across the memories of multi-node systems. In this way we permit the strong scaling across these machines necessary to reach the goal of Exascale|  Sylvain Jeaugey    |
 |       | 10:15  | Break                      |                   |
 |       | 10:30  | UCP Internals - Interrupt driven progress   |  Alex Margolin |
 |       | 11:30  | UCP Internals - Multi transport, multi rail |  Yossi Itigin |
 |       | 12:30  | Lunch                      |                   |
 |       | 1:30   | **"UCX over Infiniband: Performance analysis and sources of overhead "** <br>This talk gives a deep analysis of UCP and UCT performance differences and analysis their sources. We identify some overheads that can be avoided to reach a better performance         | Lena Oden, Nikela Papodopulus |
 |       | 2:00   | Thread Safety              |  Xin Zhao         |
-|       | 3:00   | GPU Integration            |  AMD/Nvidia       |
+|       | 3:00   | GPU Integration            |  Serguei Sagalovitch, Sylvain Jeaugey       |
 |       | 4:00   | Break                      |                   |
-|       | 4:30   | GPU Integration - continued |  AMD/Nvidia      |
+|       | 4:30   | GPU Integration - continued |  Serguei Sagalovitch, Sylvain Jeaugey       |
 |       | 5:30   | Break                      |                   |                    
 |       | 6:30   | Social gather event at Doc's backyard bar and Grill - 3 miles from ARM's office. Google map directions from ARM's office [link here](https://www.google.com/maps/dir/ARM,+Inc.,+Southwest+Parkway,+Austin,+TX/doc's+backyard+bar+and+grill+sunset+valley/@30.2381086,-97.8394954,15z/data=!3m2!4b1!5s0x865b4b120521dcbf:0x3333a57054826d30!4m14!4m13!1m5!1m1!1s0x865b4b21baad8fdb:0xf33412a5988c5900!2m2!1d-97.8456484!2d30.2433238!1m5!1m1!1s0x865b4b0e0c3f17c3:0x9874dfc546229011!2m2!1d-97.817736!2d30.230655!3e0)        | Doc's Backyard Bar & Grill, 5207 Brodie Lane, Sunset Valley      |
 |Aug-11 | 9:00   | Coffee                     |                   |
