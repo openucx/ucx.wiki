@@ -85,11 +85,11 @@ Additional topics:
 |       | 10:15  | Break                      |                   |
 |       | 10:30  | UCP API - Non contiguous data types | Richard Graham |
 |       | 12:30  | Lunch                      |                   |
-|       | 1:30   | UCP API -  UCP Active messages  |          UTK         |
+|       | 1:30   | UCP API -  UCP Active messages  |          Aurelien Bouteller         |
 |       | 2:30   | Tag matching in UCT |          Yossi Itigin |
 |       | 3:30   | Break |   |
 |       | 4:00   | UCP API - Client / Server connection establishment | Alex Margolin |
-|       | 5:00   | UCP API - Error handling and fault tolerance       | UTK |
+|       | 5:00   | UCP API - Error handling and fault tolerance       | Aurelien Bouteiller |
 |       | 6:00   | Break for the day          |                   |
 |Aug-12 | 9:00   | Coffee |   |
 |       | 9:20   | Highlights from prior day - intro theme of day | Pavel Shamis |
