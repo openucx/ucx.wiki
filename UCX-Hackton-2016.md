@@ -98,5 +98,4 @@ Additional topics:
 |       | 10:30  | Finalize UCP API            | Pavel Shamis |
 |       | 11:30  | A comparison of UCX and libfabrics in terms of functionality and abstraction level | Howard Pritchard |
 |       | 10:30  | **Parallel session** - UCX board meeting |         |
-|       | 12:30  | Lunch  |   |
 |       | 1:30   | Results and conclusions  | Yossi Itigin |
