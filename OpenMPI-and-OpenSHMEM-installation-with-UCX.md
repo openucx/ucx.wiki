@@ -69,5 +69,5 @@ Requirements: Autoconf 2.63 and above.
 # Running OpenMPI with UCX
 Example of the command line (for InfiniBand RC + shared memory):  
 ```
-$ mpirun -np 2 -mca pml ucx -x UCX_TLS=rc,sm ./app
+$ mpirun -np 2 -mca pml ucx -x UCX_NET_DEVICES=mlx5_0:1 -x UCX_TLS=rc,sm ./app
 ```
