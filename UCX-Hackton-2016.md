@@ -56,7 +56,7 @@ Additional topics:
 |       | 10:30  | UCX Introduction - Architecture Overview     |  Pavel Shamis    |
 |       | 11:15  | Break                   |                  |
 |       | 11:25  | UCX Introduction - UCP     | Pavel Shamis |
-|       | 12:15  | Lunch                      |                  |
+|       | 12:15  | Lunch (provided)                     |                  |
 |       | 1:00   | UCX Introduction - UCT     |  Yossi Itigin    |
 |       | 1:45   | UCX Introduction - UCS     |  Yossi Itigin    |
 |       | 2:30   | Break                      |                  |
@@ -71,7 +71,7 @@ Additional topics:
 |       | 10:15  | Break                      |                   |
 |       | 10:30  | UCP Internals - Interrupt driven progress   |  Alex Margolin |
 |       | 11:30  | UCP Internals - Multi transport, multi rail |  Yossi Itigin |
-|       | 12:30  | Lunch                      |                   |
+|       | 12:30  | Lunch (provided)                    |                   |
 |       | 1:30   | **"UCX over Infiniband: Performance analysis and sources of overhead "** <br>This talk gives a deep analysis of UCP and UCT performance differences and analysis their sources. We identify some overheads that can be avoided to reach a better performance         | Lena Oden, Nikela Papodopulus |
 |       | 2:00   | Thread Safety              |  Xin Zhao         |
 |       | 3:00   | GPU Integration            |  Serguei Sagalovitch, Sylvain Jeaugey       |
@@ -84,7 +84,7 @@ Additional topics:
 |       | 9:30   | **"A System Software Approach for Enabling Integrated HPC and Big Data Applications"** <br> The notion that one operating system or a single unified software stack will support the emerging and future needs of the HPC and Big Data application communities is unrealistic. There are many technical and non-technical reasons why functional partitioning through specialized software stacks will continue to persist.  Rather than pursuing a single software stack that satisfies a diverse and competing set of requirements, approaches that enable the use and integration of multiple software stacks should be pursued. This talk describes the challenges that motivate the need to support multiple concurrent software stacks for enabling application composition, more complex application workflows, and a potentially richer set of usage models for extreme-scale HPC systems.  We describe the operating system infrastructure for supporting multiple concurrent software stacks that is being developed in the Hobbes OS project and discuss issues, challenges, and potential approaches for enabling integrated HPC and Big Data applications on extreme-scale computing systems.| Barney Maccabe, Oak Ridge National Laboratory (in collaboration with Ron Brightwell & Kevin Pedretti, Sandia National Laboratories and David Bernholdt, Oak Ridge National Laboratory) |
 |       | 10:15  | Break                      |                   |
 |       | 10:30  | UCP API - Non contiguous data types | Richard Graham |
-|       | 12:30  | Lunch                      |                   |
+|       | 12:30  | Lunch (provided)                     |                   |
 |       | 1:30   | UCP API -  UCP Active messages  |          Aurelien Bouteller         |
 |       | 2:30   | Tag matching in UCT |          Yossi Itigin |
 |       | 3:30   | Break |   |
