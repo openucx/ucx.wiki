@@ -1,5 +1,4 @@
-## Summary
-https://github.com/openucx/ucx/wiki/UCX-Hackton-2016
+[Summary slides](https://github.com/openucx/ucx/wiki/UCX-Hackton-2016)
 
 ## Registration 
 [Registration for the event](http://goo.gl/forms/4m9hxWmbex)
