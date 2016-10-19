@@ -27,6 +27,12 @@ More details here:
 
 1. Please follow the [code style](https://github.com/openucx/ucx/blob/master/doc/CodeStyle) and [logging style](https://github.com/openucx/ucx/blob/master/doc/LoggingStyle)
 
+1. Please format the commit message as follows:  
+  `MODULE/UNIT1/UNIT2/..: Summary`  
+ for example:  
+  `UCT/SHM: Fix shared memory deadlock.`
+  
+
 1. Everything should be submitted as a pull request ("PR") from a branch.  
    NO DIRECT PUSH TO MASTER!
 
