@@ -27,6 +27,7 @@
     * [[Logging]]
     * Assertions (compile-time and run-time)
     * Tracking memory used by different components
+    * [[Profiling]]
 * [[Statistics]]
 * Fast time measurement
     * Read CPU timer
