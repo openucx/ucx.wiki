@@ -1,5 +1,29 @@
 UCX uses Git for source code management, Jenkins for continuous integration, and Google’s C++ test framework  for unit testing.
 
+## General guidelines ##
+
+1. Follow the [code style](https://github.com/openucx/ucx/blob/master/doc/CodeStyle) and [logging style](https://github.com/openucx/ucx/blob/master/doc/LoggingStyle)
+
+1. Format the commit message as follows:  
+  `MODULE/UNIT1/UNIT2/..: Summary`  
+ for example:  
+  `UCT/SHM: Fix shared memory deadlock.`
+
+1. Everything should be submitted as a pull request ("PR") from a branch.  
+   NO DIRECT PUSH TO MASTER!
+
+1. No PRs over 500 lines of added code.  
+   3rd party code can be larger, but has to be in a separate PR
+
+1. API changes have to be in a separate PR, which includes only the minimal set of changes required for making the code compile and tests pass. The implementation of new functionality should be a stub.  
+API changes have to be approved by `bbenton`.
+
+1. If you need to fix your PR, there are 2 options: amend (replace) your commit, or add new commit with fixes.  
+  * Before anyone has posted comments on the PR, it's allowed to amend.  
+    Example: Fixing bugs found in automatic tests.
+  * If some comments have been posted, the fixes should be in a new commit.  
+    Reason: Replacing the commit discards the comments.
+
 ### Git Workflow to Submit a Feature or Bug Fix ###
 1. [Fork the project] (https://help.github.com/articles/fork-a-repo/) from openucx/ucx to create your copy gituser/ucx
 
@@ -23,25 +47,6 @@ More details here:
 * https://github.com/blog/1124-how-we-use-pull-requests-to-build-github 
 
 
-## General guidelines ##
-
-1. Please follow the [code style](https://github.com/openucx/ucx/blob/master/doc/CodeStyle) and [logging style](https://github.com/openucx/ucx/blob/master/doc/LoggingStyle)
-
-1. Please format the commit message as follows:  
-  `MODULE/UNIT1/UNIT2/..: Summary`  
- for example:  
-  `UCT/SHM: Fix shared memory deadlock.`
-  
-
-1. Everything should be submitted as a pull request ("PR") from a branch.  
-   NO DIRECT PUSH TO MASTER!
-
-1. If you need to fix your PR, there are 2 options: amend (replace) your commit, or add new commit with fixes.  
-  * Before anyone has posted comments on the PR, it's allowed to amend.  
-    Example: Fixing bugs found in automatic tests.
-  * If some comments have been posted, the fixes should be in a new commit.  
-    Reason: Replacing the commit discards the comments.
-
 ## Code reviews ##
 
 1. One or more of UCX maintainers has to approve (:+1:) the PR in order to merge it.
@@ -61,6 +66,7 @@ Also, changes which affect API (especially UCP API) should be coordinated with U
 List of maintainers:
 * `shamisp` - Pavel Shamis, ARM
 * `yosefe` - Yossi Itigin, Mellanox
+* `bbenton` - Brian Benton, AMD (API gatekeeper)
 * `alex-mikheev` - Alex Mikheev, Mellanox
 * `alinask` - Alina Sklarevich, Mellanox
 * `manjugv` - Manjunath Gorentla Venkata, ORNL
@@ -69,7 +75,8 @@ List of maintainers:
 
 Primary maintainers per component:
 * UCP: `yosefe`, `shamisp`.  
-  *Note* changes in UCP require an approval from at least 2 organizations.
+  *Note* changes in UCP require an approval from both maintainers.  
+  *Note* API changes require an approval from `bbenton`
 * UCS, UCT: `yosefe`, `shamisp`
 * UCT/ib: `yosefe`, `alex-mikheev`
 * UCT/shm: `alinask`, `shamisp`, `manjugv`
