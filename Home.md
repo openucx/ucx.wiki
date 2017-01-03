@@ -23,5 +23,6 @@
 
 ##### Organization
    [[Guidance for contributors]]  
+   [[UCX Testing Procedure]]
    [[Weekly conference calls]]  
    [[Organizations|Participating-organizations]]  
