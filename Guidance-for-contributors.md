@@ -51,7 +51,8 @@ More details here:
 
 1. One or more of UCX maintainers has to approve (:+1:) the PR in order to merge it.
 
-1. Before requesting a review, please make sure the automatic tests pass.
+1. Before requesting a review, please make sure the automatic tests pass.  
+   See the [[UCX Testing Procedure]]
 
 1. PRs which are waiting for review should be marked with the label "Ready for review". It's also advisable to tag the relevant reviewer.
 
