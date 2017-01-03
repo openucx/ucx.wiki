@@ -8,8 +8,8 @@ In order to make UCX stable and resilient to potential bugs, please read the fol
      * If you fixed a bug, please make sure that corner cases are covered and that running the test in a loop also passes.
      * If you added a new feature, besides adding a gtest for it, please test it on the largest scale you can. Testing a new feature on a low number of processes is usually not enough to conclude that it works properly.
            * For example, if you added a new feature to the shared memory transport, please run a test that would use all the cores on your host and make sure that the transport remains intact. Check all the available devices of the transport, the environment parameters that may be relevant and running a data-check test is always a good idea.
-When testing, please use MPI or another library that uses UCX.
-Here is an example of testing UCX on a single host with the IMB benchmark:
+When testing, please use MPI or another library that uses UCX.   
+Here is an example of testing UCX on a single host with the IMB benchmark:   
 `mpirun –H host1 -np 16 -mca pml ucx -x UCX_TLS=mm -x UCX_SHM_DEVICES=sysv --bind-to core --map-by core --display-map IMB-MPI1`   
 
            * If your new feature was added to the UCP layer, please be sure to test all the transports/devices/link layers that were affected.
