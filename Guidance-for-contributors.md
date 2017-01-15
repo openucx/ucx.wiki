@@ -22,7 +22,7 @@ API changes have to be approved by `bbenton`.
   * Before anyone has posted comments on the PR, it's allowed to amend.  
     Example: Fixing bugs found in automatic tests.
   * If some comments have been posted, the fixes should be in a new commit.  
-    Reason: Replacing the commit discards the comments.
+    Reason: Tracking fixes of code review.
 
 ### Git Workflow to Submit a Feature or Bug Fix ###
 1. [Fork the project] (https://help.github.com/articles/fork-a-repo/) from openucx/ucx to create your copy gituser/ucx
