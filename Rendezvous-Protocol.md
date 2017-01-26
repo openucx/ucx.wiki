@@ -4,7 +4,7 @@ In case Rendezvous is possible with a get_zcopy operarion by the receive side, i
 
 If the UCX_RNDV_THRESH value is set to 'auto', UCX will calculate the threshold (i.e. message size from which to start using the rendezvous protocol) on its own.
 UCX does this by finding the message size at which AM/RMA rndv's latency is worse than the eager_zcopy
-latency by a small percentage (that is set by the user). Eventhough the latency will be a bit worse, the memory usage should be lower in case of Rendezvous since the unexpected buffer won't be filled with incoming message that didn't have a match yet.
+latency by a small percentage (that is set by the user). Eventhough the latency will be a bit worse, the memory usage should be lower in case of Rendezvous since the unexpected queue won't be filled with incoming messages that didn't have a match yet.
 
 * The latency function for eager_zcopy is:
 ```
