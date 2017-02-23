@@ -67,7 +67,7 @@ Also, changes which affect API (especially UCP API) should be coordinated with U
 List of maintainers:
 * `shamisp` - Pavel Shamis, ARM
 * `yosefe` - Yossi Itigin, Mellanox
-* `bbenton` - Brian Benton, AMD (API gatekeeper)
+* `bbenton` - Brad Benton, AMD (API gatekeeper)
 * `alex-mikheev` - Alex Mikheev, Mellanox
 * `alinask` - Alina Sklarevich, Mellanox
 * `manjugv` - Manjunath Gorentla Venkata, ORNL
