@@ -34,6 +34,6 @@ Notes: Mellanox is running on 128 node cluster. ORNL couple of hundred nodes (de
 7. What combinations of user level libraries will be tested ?
 OpenMPI, MPICH, OSHMEM, ORNL SHMEM
 
-8. Feature and API checklist
-[] #1331 UCP wait interface.
+8. Feature and API checklist  
+- [ ] #1331 UCP wait interface.
 
