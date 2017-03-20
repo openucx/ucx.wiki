@@ -77,3 +77,7 @@ $ mpirun -np 2 -mca pml ucx -x UCX_NET_DEVICES=mlx5_0:1 -x UCX_TLS=rc,sm ./app
 $ mpirun -np 2 -mca pml ucx --mca btl ^vader,tcp,openib -x UCX_NET_DEVICES=mlx5_0:1 -x UCX_TLS=rc,sm ./app
 ```
 * OpenMPI version https://github.com/open-mpi/ompi/commit/066370202dcad8e302f2baf8921e9efd0f1f7dfc leverages more efficient timer mechanism and there fore reduces software overheads in OpenMPI progress 
+
+# UCX with ARM-hpc-compiler v1.1
+* There is know issue with ARM HPC Compiler v1.1 #1382. In order to workaround the issue please add ```CPPFLAGS="-D_GLIBCXX_HAVE_OBSOLETE_ISNAN=1"``` to configure command line. Example:
+```configure --prefix=$PWD/install CPPFLAGS="-D_GLIBCXX_HAVE_OBSOLETE_ISNAN=1" && make && make install```
