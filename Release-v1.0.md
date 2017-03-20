@@ -20,10 +20,10 @@ Release to do list:
 * High-level libs: OpenMPI, MPICH, OSHMEM, ORNL SHMEM
 
 # Testing owenrship
-* CMA/KNEM/IB - Mellanox (covers x86/Power/ARM unit testing ). Unit (x86/power/arm), Open MPI MTT/OSHMEM (x86 only)
-* UGNI/XPMEM - ORNL (Unit) - Unit ORNL SHMEM (Cray), Maybe OpenMPI (Cray)
+* CMA/KNEM/IB - Mellanox covers x86/Power/ARM unit testing , Open MPI MTT/OSHMEM (x86 only)
+* UGNI/XPMEM - ORNL covers unit testing on Cray, ORNL SHMEM (Cray), maybe OpenMPI (Cray)
 * AMD - Some testing small scale (x86 AMD platform) - Unit, Open MPI MTT
-* ARM - Unit testing, maybe OpenMPI MTT (armv8)
+* ARM - Unit testing on ARMv8, maybe OpenMPI MTT (armv8)
 * LANL - ?
 * UT - SHMEM reference testing
 * ANL - MPICH-master basic testing on InfiniBand x86/Intel
