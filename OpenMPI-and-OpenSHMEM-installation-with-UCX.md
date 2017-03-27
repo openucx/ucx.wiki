@@ -92,4 +92,4 @@ master
 |MPI/OpenSHMEM project   	|   	|
 |---			|---		|
 |OpenMPI/OSHMEM   	| [2.1.0](https://www.open-mpi.org/software/ompi/v2.1/)  	|
-|MPICH   		| TBD  		|
+|MPICH   		| [Latest](https://github.com/pmodels/mpich/archive/master.zip)  		|
