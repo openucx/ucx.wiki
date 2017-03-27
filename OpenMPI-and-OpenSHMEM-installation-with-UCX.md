@@ -1,11 +1,3 @@
-# Tested MPICH and OpenMPI versions with the HEAD of UCX master
-UCX current tarball: https://github.com/openucx/ucx/archive/master.zip
-
-|MPI/OpenSHMEM project   	|   	|
-|---			|---		|
-|OpenMPI/OSHMEM   	| [2.1.0](https://www.open-mpi.org/software/ompi/v2.1/)  	|
-|MPICH   		| TBD  		|
-
 # UCX installation
 Requirements: Autoconf 2.63 and above.  
 
@@ -89,3 +81,15 @@ $ mpirun -np 2 -mca pml ucx --mca btl ^vader,tcp,openib -x UCX_NET_DEVICES=mlx5_
 # UCX with ARM-hpc-compiler v1.1
 * There is a know issue with ARM HPC Compiler v1.1 - #1382. In order to workaround the issue please add ```CPPFLAGS="-D_GLIBCXX_HAVE_OBSOLETE_ISNAN=1"``` to configure command line. Example:
 ```configure --prefix=$PWD/install CPPFLAGS="-D_GLIBCXX_HAVE_OBSOLETE_ISNAN=1" && make && make install```
+
+# MPI and OpenSHMEM release versions tested with UCX master.
+
+1. UCX current tarball: https://github.com/openucx/ucx/archive/master.zip
+
+2. The table of MPI and OpenSHMEM distributions that are tested with the HEAD of UCX
+master
+
+|MPI/OpenSHMEM project   	|   	|
+|---			|---		|
+|OpenMPI/OSHMEM   	| [2.1.0](https://www.open-mpi.org/software/ompi/v2.1/)  	|
+|MPICH   		| TBD  		|
