@@ -1,3 +1,11 @@
+# Tested MPICH and OpenMPI versions with the HEAD of UCX master
+UCX current tarball: https://github.com/openucx/ucx/archive/master.zip
+
+|MPI/OpenSHMEM project   	|   	|
+|---			|---		|
+|OpenMPI/OSHMEM   	| [2.1.0](https://www.open-mpi.org/software/ompi/v2.1/)  	|
+|MPICH   		| TBD  		|
+
 # UCX installation
 Requirements: Autoconf 2.63 and above.  
 
