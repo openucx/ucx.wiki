@@ -24,7 +24,7 @@ Release to do list:
 * UGNI/XPMEM - ORNL covers unit testing on Cray, ORNL SHMEM (Cray), maybe OpenMPI (Cray)
 * AMD - Some testing small scale (x86 AMD platform) - Unit, Open MPI MTT
 * ARM - Unit testing on ARMv8, maybe OpenMPI MTT (armv8)
-* LANL - ?
+* LANL - OpenMPI/OSHMEM (medium scale, x86_64 rhel7.2 MOFED 4.0, connectx5)
 * UT - SHMEM reference testing
 * ANL - MPICH-master basic testing on InfiniBand x86/Intel
 
