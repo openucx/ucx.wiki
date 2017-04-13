@@ -5,9 +5,13 @@ The counters are divided into classes. The classes are arranged in hierarchy. An
 
 For example the group uct_ep contains the counters:am, put, get, atomic, bytes_short, bytes_bcopy, bytes_zcopy, no_res, flush, flush_wait.
 
-The counter maybe printed in two ways: full report and summary.
+The counters maybe printed in two ways: full report and summary.
 In full report mode all classes and their counters will be printed.
-The user may specified just subset of the counters to be printed. He may give a list of the counters or a list of regular expressions (globing). The result will be just in one line. For example if the user specified the following **list:=\*copy\*,\*eager\*** then the result will look like:
+The user may specified just subset of the counters to be printed. He may give a list of counters or a list of regular expressions (globing). The result will be just in one line. For example if the user specified the following 
+
+**list:=\*copy\*,\*eager\*** 
+
+then the result will look like:
 
 **[elrond1:13966] ucp_worker{rx_eager_msg:10000 rx_eager_chunk_exp:1670000 rx_eager_chunk_unexp:0} ucp_ep{tx_eager:10000 tx_eager_sync:0} uct_ep{bytes_bcopy:10253440130 uct_ep.bytes_zcopy:0}**
 
