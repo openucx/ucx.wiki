@@ -31,4 +31,4 @@ Release to do list:
 Notes: Mellanox is running on 128 node cluster. ORNL couple of hundred nodes (depends on availability)
 
 # Feature and API checklist  
-https://github.com/openucx/ucx/milestones/v1.3%20-%20release
+https://github.com/openucx/ucx/milestones/v1.2%20-%20release
