@@ -23,7 +23,7 @@ Release to do list:
 * CMA/KNEM/IB - Mellanox covers x86/Power/ARM unit testing , Open MPI MTT/OSHMEM (x86 only)
 * UGNI/XPMEM - ORNL covers unit testing on Cray, ORNL SHMEM (Cray), maybe OpenMPI (Cray)
 * AMD - Some testing small scale (x86 AMD platform) - Unit, Open MPI MTT
-* ARM - Unit testing on ARMv8, maybe OpenMPI MTT (armv8)
+* ARM - Unit testing on ThunderX1 (ARMv8) with IB, KNEM, CMA, XPMEM on RHEL 7.3
 * LANL - OpenMPI/OSHMEM (medium scale, x86_64 rhel7.2 MOFED 4.0, connectx5)
 * UT - SHMEM reference testing
 * ANL - MPICH-master basic testing on InfiniBand x86/Intel
