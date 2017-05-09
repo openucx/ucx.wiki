@@ -2,6 +2,7 @@
 <table>
 <tr><td>Feature Freeze</td><td>1st week of May</td><td>done</td></tr>
 <tr><td>API Freeze</td><td>2nd week of April</td><td>done</td></tr>
+<tr><td>codeFreeze</td><td>May 8</td><td>done</td></tr>
 <tr><td>Tarball Release</td><td>May 31</td><td></td></tr>
 <tr><td>Specification Release</td><td>May 31</td><td></td></tr>
 </table>
