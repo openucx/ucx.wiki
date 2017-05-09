@@ -10,8 +10,8 @@
 Release to do list:  
 
 - [x] Create branch for v1.2  
-- [ ] Create tarball for v1.2  
-- [ ] Upload v1.2 specificaiton  
+- [ ] Create release tag (also creates tarball) for v1.2  
+- [ ] Upload v1.2 specification  
 
 # Mechanics for the release branch management (gatekeepers, review procedure, etc.)
 
