@@ -7,10 +7,11 @@
 <tr><td>Specification Release</td><td>May 31</td><td></td></tr>
 </table>
 
-Release to do list:
-[x] Create branch for v1.2
-[x] Create tarball for v1.2
-[x] Upload v1.2 specificaiton
+Release to do list:  
+
+- [x] Create branch for v1.2  
+- [ ] Create tarball for v1.2  
+- [ ] Upload v1.2 specificaiton  
 
 # Mechanics for the release branch management (gatekeepers, review procedure, etc.)
 
