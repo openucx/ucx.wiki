@@ -9,6 +9,7 @@
 
 Release to do list:  
 
+- [ ] Check the version in configure.ac
 - [x] Create branch for v1.2  
 - [ ] Create release tag (also creates tarball) for v1.2  
 - [ ] Upload v1.2 specification  
