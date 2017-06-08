@@ -46,6 +46,12 @@ Laundry list
 - [Checkpoint/restart](../Checkpoint-and-restart-design)
 - Reducing progress overhead - avoid polling on unnecessary things
 
+## Organizers:
+* Pavel Shamis (ORNL)
+* Yossi Itigin (Mellanox)
+* George Bosilca (UTK)
+* Aurelien Bouteiller (UTK)
+
 ## Attendees: 
 * Pavel Shamis (ORNL)
 * Oscar Hernandez (ORNL)
