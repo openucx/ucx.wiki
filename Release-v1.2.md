@@ -2,8 +2,8 @@
 <table>
 <tr><td>Feature Freeze</td><td>1st week of May</td><td>done</td></tr>
 <tr><td>API Freeze</td><td>2nd week of April</td><td>done</td></tr>
-<tr><td>Code Freeze</td><td>May 8</td><td>done</td></tr>
-<tr><td>Tarball Release</td><td><s>May 31</s> June 14</td><td></td></tr>
+<tr><td>Code Freeze</td><td>May 8</td><td>done</td>done</tr>
+<tr><td>Tarball Release</td><td><s>May 31</s> June 14</td><td>done</td></tr>
 <tr><td>Specification Release</td><td><s>May 31</s> June 14</td><td></td></tr>
 </table>
 
@@ -11,7 +11,7 @@ Release to do list:
 
 - [x] Check the version in configure.ac
 - [x] Create branch for v1.2  
-- [ ] Create release tag (also creates tarball) for v1.2  
+- [x] Create release tag (also creates tarball) for v1.2  
 - [ ] Upload v1.2 specification  
 
 # Mechanics for the release branch management (gatekeepers, review procedure, etc.)
