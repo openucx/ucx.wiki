@@ -93,3 +93,11 @@ master
 |---			|---		|
 |OpenMPI/OSHMEM   	| [2.1.0](https://www.open-mpi.org/software/ompi/v2.1/)  	|
 |MPICH   		| [Latest](https://github.com/pmodels/mpich/archive/master.zip)  		|
+
+# UCX Compilation options
+
+UCX can be compiled with the --with-verbs option:   
+ ` --with-verbs(=DIR)      Build OpenFabrics support, adding DIR/include,`
+                          `DIR/lib, and DIR/lib64 to the search path for`
+                          `headers and libraries`   
+This is useful when compiling UCX on a host where the needed lib/include files aren't under /usr .
