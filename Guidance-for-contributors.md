@@ -27,7 +27,7 @@ API changes have to be approved by `bbenton`.
     Reason: Tracking fixes of code review.
 
 ### Git Workflow to Submit a Feature or Bug Fix ###
-1. [Fork the project] (https://help.github.com/articles/fork-a-repo/) from openucx/ucx to create your copy gituser/ucx
+1. [Fork the project](https://help.github.com/articles/fork-a-repo/) from openucx/ucx to create your copy gituser/ucx
 
 2. Clone the code from gituser/ucx: ```git clone <XXXX>```
 
@@ -38,7 +38,7 @@ API changes have to be approved by `bbenton`.
 
 6. Push the changes in your branch (topic/bugfix_123) to your copy gituser/ucx : ```git push origin topic/bugfix_123 ```. If the default upstream for the branch is not defined, add <code> -u </code> flag to the push command. The flag sets default upstream for the branch.
 
-7. Submit your change to the openucx/ucx by [opening a pull request] (https://help.github.com/articles/using-pull-requests/). After submitting the PR, the code is reviewed by the reviewers/maintainers. Once the 
+7. Submit your change to the openucx/ucx by [opening a pull request](https://help.github.com/articles/using-pull-requests/). After submitting the PR, the code is reviewed by the reviewers/maintainers. Once the 
 reviewers and authors reach an agreement, the author requests the maintainer to 
 merge the changes.
 
