@@ -9,7 +9,7 @@ $ make distclean && ./autogen.sh && ./contrib/configure-release --prefix=${YOUR_
 Where `$YOUR_UCX_INST_PATH` is a folder where UCX libraries will be installed. It can be `${PWD}/install`, for instance.
 If the final application is supposed to be run on the machine with no AVX support, `--without-avx` option needs to be added to the configure command. 
 
-2. Run build_static_lib.sh script to build a single static UCX library:
+2. Run `build_static_lib.sh` script to build a single static UCX library:
 ```
 $ ./build_static_lib.sh -u ${YOUR_UCX_INST_PATH}
 ```
@@ -24,8 +24,9 @@ $ ./build_static_lib.sh -u ${YOUR_UCX_INST_PATH} –o ${DESIRED_OUT_PATH}
 ```
 $ gcc -o ucp_hello_world ./ucp_hello_world.c  -Wl,--whole-archive  ${UCX_LIB}/libucx.a -I${UCX_INSTALL_PATH}/include \
   -Wl,--no-whole-archive  -lpthread -ldl -lrt  -lbfd –lm
+```
 Where UCX_LIB is a folder which contains static UCX library and `$UCX_INSTALL_PATH` points to the include folder of UCX distribution.
-``` 
+
 ## Troubleshooting
 
 1. If the following errors appear during application linkage:
