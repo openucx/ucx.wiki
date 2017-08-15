@@ -1,0 +1,69 @@
+## Meeting notes
+
+## Registration 
+
+## Dates 
+The week of October 16-20
+
+## Location 
+* TBD
+## Agenda
+We are planning to have the annual UCX meeting in fall of 2017.
+This page will track topics on the agenda and details of the meeting (TBD).
+
+List of proposed topics:
+- TBD
+
+## Schedule 
+
+| Date  | Time   | Topic                         |  Speaker         |
+|-------|--------|-------------------------------|------------------|
+| DAY-1 | 9:00   | Registration                  |  TBD    |
+|       | 9:30   | Opening Talk                  |  TBD    |
+|       | 9:45   | TBD                           |  TBD    |
+|       | 10:30  | TBD                           |  TBD    |
+|       | 11:15  | Break                         |                  |
+|       | 11:25  | TBD                           |  TBD    |
+|       | 12:15  | Lunch                      |                  |
+|       | 1:00   | TBD     |  TBD    |
+|       | 1:45   | TBD     |  TBD    |
+|       | 2:30   | Break                      |                  |
+|       | 3:00   | TBD     | TBD |
+|       | 3:30   | TBD     | TBD |
+|       | 4:00   | TBD      |   TBD             |
+|       | 4:30   | TBD |  TBD | 
+|       | 5:30   | Break for the day          |                   |
+|DAY-2  | 9:00   | Coffee                     |                   |
+|       | 9:20   | TBD |  TBD | 
+|       | 9:30   | TBD |  TBD    |
+|       | 10:15  | Break                      |                   |
+|       | 10:30  | TBD |  TBD |
+|       | 11:30  | TBD |  TBD |
+|       | 12:30  | Lunch (provided by ARM)                    |                   |
+|       | 1:30   | TBD |  TBD |
+|       | 2:00   | TBD |  TBD |
+|       | 3:00   | TBD |  TBD       |
+|       | 4:00   | Break                      |                   |
+|       | 4:30   | TBD |  TBD       |
+|       | 5:30   | Break                      |                   |                    
+|       | 6:30   | TBD        | TBD      |
+|DAY-3  | 9:00   | Coffee                     |                   |
+|       | 9:20   |TBD | TBD |
+|       | 9:30   | TBD |
+|       | 10:15  | Break                      |                   |
+|       | 10:30  | TBD | TBD |
+|       | 12:30  | Lunch        |                   |
+|       | 1:30   | TBD  |          TBD         |
+|       | 2:30   | TBD |          TBD |
+|       | 3:30   | Break |   |
+|       | 4:00   | TBD | TBD |
+|       | 5:00   | TBD      | TBD |
+|       | 6:00   | Break for the day          |                   |
+|DAY-4  | 9:00   | Coffee |   |
+|       | 9:20   | TBD | TBD |
+|       | 9:30   | TBD              |  TBD |      
+|       | 10:15  | Break  |   |
+|       | 10:30  | TBD      | TBD |
+|       | 11:30  | TBD | TBD |
+|       | 10:30  | TBD |         |
+|       | 1:30   | TBD | TBD |
