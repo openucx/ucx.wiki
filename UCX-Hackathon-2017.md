@@ -14,7 +14,7 @@ This page will track topics on the agenda and details of the meeting (TBD).
 List of proposed topics:
 - TBD
 
-## Schedule 
+## Schedule placeholder
 
 | Date  | Time   | Topic                         |  Speaker         |
 |-------|--------|-------------------------------|------------------|
@@ -39,7 +39,7 @@ List of proposed topics:
 |       | 10:15  | Break                      |                   |
 |       | 10:30  | TBD |  TBD |
 |       | 11:30  | TBD |  TBD |
-|       | 12:30  | Lunch (provided by ARM)                    |                   |
+|       | 12:30  | Lunch                     |                   |
 |       | 1:30   | TBD |  TBD |
 |       | 2:00   | TBD |  TBD |
 |       | 3:00   | TBD |  TBD       |
