@@ -12,7 +12,7 @@ We are planning to have the annual UCX meeting in fall of 2017.
 This page will track topics on the agenda and details of the meeting (TBD).
 
 List of proposed topics:
-- TBD
+- Status of UCX integration in MPICH (Ken Raffenetti)
 
 ## Schedule placeholder
 
