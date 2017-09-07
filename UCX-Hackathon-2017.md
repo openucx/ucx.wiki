@@ -13,6 +13,8 @@ This page will track topics on the agenda and details of the meeting (TBD).
 
 List of proposed topics:
 - Status of UCX integration in MPICH (Ken Raffenetti)
+- UCX Documentation: issues and proposals for improvement (Brad Benton)
+- Status of ROCm integration into UCX (AMD)
 
 ## Schedule placeholder
 
