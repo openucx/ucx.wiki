@@ -2,6 +2,7 @@
 ## Tools
 
 * [[Print UCX info]]
+* [[using ucx_info to find UCP endpoint short/bcopy/zcopy/rndv thresholds]]
 * [[Malloc hooks]]
 * [[Performance measurement]]
 * [[Testing]]
