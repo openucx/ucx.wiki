@@ -1,7 +1,7 @@
 ## UCX Quick start
 
 ##### UCX Hackathon 2017
-[[UCX Hackathon 2017| UCX Hackathon 2017]] registration [open](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dMTQV9jqDs6DNc/edit)
+[[UCX Hackathon 2017| UCX Hackathon 2017]] registration [open](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dMTQV9jqDs6DNc/edit).
 ##### Compiling UCX
   ```
 % ./autogen.sh
