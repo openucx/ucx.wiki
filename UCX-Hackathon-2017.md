@@ -15,6 +15,7 @@ List of proposed topics:
 - Status of UCX integration in MPICH (Ken Raffenetti)
 - UCX Documentation: issues and proposals for improvement (Brad Benton)
 - Status of ROCm integration into UCX (AMD)
+- Status of UCX on ARM (ARM)
 
 ## Schedule placeholder
 
