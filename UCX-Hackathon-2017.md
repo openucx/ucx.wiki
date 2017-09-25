@@ -5,7 +5,7 @@ The week of October 23-27
 ARM, Inc  
 5707 Southwest Pkwy #100, Austin, TX 78735
 
-Parking: Please use the covered garage next to ARM office. You can use any unmarked parking spots. 
+**Parking**: Please use the covered garage next to ARM office. You can use any unmarked parking spots. 
 
 ## Registration 
 Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dMTQV9jqDs6DNc/edit)
