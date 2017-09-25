@@ -3,7 +3,7 @@
 ## Registration 
 
 ## Dates 
-The week of October 16-20
+The week of October 23-27
 
 ## Location 
 * TBD
