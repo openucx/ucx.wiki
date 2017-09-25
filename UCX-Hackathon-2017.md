@@ -19,6 +19,10 @@ List of proposed topics:
 - UCX Documentation: issues and proposals for improvement (Brad Benton)
 - Status of ROCm integration into UCX (AMD)
 - Status of UCX on ARM (ARM)
+- Status of Open MPI and OSHMEM integration (Mellanox)
+- Release schedule (All)
+- UCX 2.0 ? (All)
+- UCX in data center (All)
 
 ## Schedule placeholder
 
