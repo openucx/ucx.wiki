@@ -1,12 +1,13 @@
-## Meeting notes
-
-## Registration 
-
 ## Dates 
 The week of October 23-27
 
 ## Location 
-* TBD
+ARM, Inc  
+5707 Southwest Pkwy #100, Austin, TX 78735
+
+## Registration 
+Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dMTQV9jqDs6DNc/edit)
+
 ## Agenda
 We are planning to have the annual UCX meeting in fall of 2017.
 This page will track topics on the agenda and details of the meeting (TBD).
