@@ -26,6 +26,8 @@ List of proposed topics:
 - ORNL Shart (Manju)
 - ORNL SHMEM (MattB)
 - LANL UCX Update (Howard)
+- UCX RoCM status (Khaled)
+- UCX specification (Bard)
 
 ## Schedule placeholder
 
