@@ -27,7 +27,12 @@ List of proposed topics:
 - ORNL SHMEM (MattB)
 - LANL UCX Update (Howard)
 - UCX RoCM status (Khaled)
-- UCX specification (Bard)
+- UCX specification (Brad)
+- GPU support (AMD, Nvidia, Mellanox)
+- HW tag-matching (Mellanox)
+- Data types (Mellanox)
+- Stream API
+- Client/server connection establishment
 
 ## Schedule placeholder
 
