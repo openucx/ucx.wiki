@@ -23,6 +23,9 @@ List of proposed topics:
 - Release schedule (All)
 - UCX 2.0 ? (All)
 - UCX in data center (All)
+- ORNL Shart (Manju)
+- ORNL SHMEM (MattB)
+- LANL UCX Update (Howard)
 
 ## Schedule placeholder
 
