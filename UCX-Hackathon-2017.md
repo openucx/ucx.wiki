@@ -32,7 +32,8 @@ List of proposed topics:
 - HW tag-matching (Mellanox)
 - Data types (Mellanox)
 - Stream API
-- Client/server connection establishment
+- Client/server connection establishment (Mellanox)
+- Multi-rail support (Mellanox)
 
 ## Schedule placeholder
 
