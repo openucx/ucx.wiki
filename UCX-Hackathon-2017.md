@@ -14,77 +14,48 @@ Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dM
 We are planning to have the annual UCX meeting in fall of 2017.
 This page will track topics on the agenda and details of the meeting (TBD).
 
-List of proposed topics:
-- Status of UCX integration in MPICH (Ken Raffenetti)
-- UCX Documentation: issues and proposals for improvement (Brad Benton)
-- Status of ROCm integration into UCX (AMD)
-- Status of UCX on ARM (ARM)
-- Status of Open MPI and OSHMEM integration (Mellanox)
-- Release schedule (All)
-- UCX 2.0 ? (All)
-- UCX in data center (All)
-- ORNL Shart (Manju)
-- ORNL SHMEM (MattB)
-- LANL UCX Update (Howard)
-- UCX RoCM status (Khaled)
-- UCX specification (Brad)
-- GPU support (AMD, Nvidia, Mellanox)
-- HW tag-matching (Mellanox)
-- Data types (Mellanox)
-- Stream API
-- Client/server connection establishment (Mellanox)
-- Multi-rail support (Mellanox)
-
-## Schedule placeholder
-
+## Schedule (Tentative)
 | Date  | Time   | Topic                         |  Speaker         |
 |-------|--------|-------------------------------|------------------|
-| DAY-1 | 9:00   | Registration                  |  TBD    |
+| DAY-1 | 9:00   | Registration                  | |
 |       | 9:30   | Opening Talk                  |  TBD    |
-|       | 9:45   | TBD                           |  TBD    |
-|       | 10:30  | TBD                           |  TBD    |
-|       | 11:15  | Break                         |                  |
-|       | 11:25  | TBD                           |  TBD    |
-|       | 12:15  | Lunch                      |                  |
-|       | 1:00   | TBD     |  TBD    |
-|       | 1:45   | TBD     |  TBD    |
-|       | 2:30   | Break                      |                  |
-|       | 3:00   | TBD     | TBD |
-|       | 3:30   | TBD     | TBD |
-|       | 4:00   | TBD      |   TBD             |
-|       | 4:30   | TBD |  TBD | 
-|       | 5:30   | Break for the day          |                   |
-|DAY-2  | 9:00   | Coffee                     |                   |
-|       | 9:20   | TBD |  TBD | 
-|       | 9:30   | TBD |  TBD    |
-|       | 10:15  | Break                      |                   |
-|       | 10:30  | TBD |  TBD |
-|       | 11:30  | TBD |  TBD |
-|       | 12:30  | Lunch                     |                   |
-|       | 1:30   | TBD |  TBD |
-|       | 2:00   | TBD |  TBD |
-|       | 3:00   | TBD |  TBD       |
-|       | 4:00   | Break                      |                   |
-|       | 4:30   | TBD |  TBD       |
-|       | 5:30   | Break                      |                   |                    
-|       | 6:30   | TBD        | TBD      |
-|DAY-3  | 9:00   | Coffee                     |                   |
-|       | 9:20   |TBD | TBD |
-|       | 9:30   | TBD |
-|       | 10:15  | Break                      |                   |
-|       | 10:30  | TBD | TBD |
-|       | 12:30  | Lunch        |                   |
-|       | 1:30   | TBD  |          TBD         |
-|       | 2:30   | TBD |          TBD |
-|       | 3:30   | Break |   |
-|       | 4:00   | TBD | TBD |
-|       | 5:00   | TBD      | TBD |
-|       | 6:00   | Break for the day          |                   |
-|DAY-4  | 9:00   | Coffee |   |
-|       | 9:20   | TBD | TBD |
-|       | 9:30   | TBD              |  TBD |      
-|       | 10:15  | Break  |   |
-|       | 10:30  | TBD      | TBD |
-|       | 11:30  | TBD | TBD |
-|       | 10:30  | TBD |         |
-|       | 1:30   | TBD | TBD |
+|       | 10:15  | Break                         | |
+|       | 10:30  | Status of ROCm integration into UCX |  Khaled Hamidouche (AMD) |
+|       | 11:45  | UCX Documentation: issues and proposals for improvement | Brad Benton (AMD) |
+|       | 12:30  | Lunch                         | |
+|       | 1:30   | UCX and Persistent Memory     | Arm |
+|       | 2:15   | GPU support                   | AMD, Nvidia, Mellanox |
+|       | 3:00   | Break                         | |
+|       | 3:15   | Status of UCX on ARM		 | Pavel Shamis (Arm) |
+|       | 4:00   | HW tag-matching               | Mellanox
+|       | 4:45   | Multi-rail support            | Mellanox
+|       | 5:30   | Break for the day          	 | |
+|DAY-2  | 9:00   | Coffee                    	 | |
+|       | 9:20   | Welcome                       | |
+|       | 9:30   | Opening Talk                  | Steve Poole |
+|       | 10:15  | Break                      	 | |
+|       | 10:30  | Status of UCX integration in MPICH | Ken Raffenetti (Argonne)
+|       | 11:15  | Status of Open MPI and OSHMEM integration (Mellanox)
+|       | 12:30  | Lunch                         | |                |
+|       | 1:30   | ORNL SHMEM 			 |  Matt Baker (ORNL)	|
+|       | 2:15   | ORNL Sharp 			 |  Manjunath Gorentla Venkata (ORNL) |
+|       | 3:00   | Break                         | |
+|       | 3:15   | LANL UCX Update               | Howard Pritchard (LANL) |
+|       | 4:00   | Stream API                    | Mellanox |
+|       | 4:45   | Break                         | |                    
+|       | 6:00   | Happy Hour                    | |
+|DAY-3  | 9:00   | Coffee                     | |
+|       | 9:20   | Welcome                    | |
+|       | 9:30   | UCX specification          | Brad Benton (AMD) |
+|       | 10:15  | Break                      | |
+|       | 10:30  | Release schedule           | Group Discussion |
+|       | 12:30  | Lunch                      | |
+|       | 1:30   | Client/server connection establishment | Mellanox |
+|       | 2:15   | UCX in data center         | Group Discussion |
+|       | 3:00   | Break                      | |
+|       | 3:15   | Data types                 | Mellanox |
+|       | 4:00   | UCX 2.0 ?                  | Group Discussion |
+|       | 4:45   | Break for the day          | |
+|DAY-4  | 8:30   | Coffee |   |
+|       | 8:45   | Board Meeting | UCX Board |
+|       | 10:45  | End of Event  |   |
