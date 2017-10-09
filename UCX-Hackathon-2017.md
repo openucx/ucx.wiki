@@ -18,7 +18,8 @@ This page will track topics on the agenda and details of the meeting (TBD).
 | Date  | Time   | Topic                         |  Speaker         |
 |-------|--------|-------------------------------|------------------|
 | DAY-1 | 9:00   | Registration                  | |
-|       | 9:30   | Opening Talk                  |  TBD    |
+|       | 9:15   | Opening of the workshop       |  Pavel Shamis (ARM)|
+|       | 9:30   | UCX specification             |  Brad Benton (AMD)    |
 |       | 10:15  | Break                         | |
 |       | 10:30  | Status of ROCm integration into UCX |  Khaled Hamidouche (AMD) |
 |       | 11:45  | UCX Documentation: issues and proposals for improvement | Brad Benton (AMD) |
@@ -32,7 +33,7 @@ This page will track topics on the agenda and details of the meeting (TBD).
 |       | 5:30   | Break for the day          	 | |
 |DAY-2  | 9:00   | Coffee                    	 | |
 |       | 9:20   | Welcome                       | |
-|       | 9:30   | Opening Talk                  | Steve Poole |
+|       | 9:30   | Opening Talk: MPI - State of the union                  | Rich Graham |
 |       | 10:15  | Break                      	 | |
 |       | 10:30  | Status of UCX integration in MPICH | Ken Raffenetti (Argonne)
 |       | 11:15  | Status of Open MPI and OSHMEM integration (Mellanox)
@@ -46,7 +47,7 @@ This page will track topics on the agenda and details of the meeting (TBD).
 |       | 6:00   | Happy Hour                    | |
 |DAY-3  | 9:00   | Coffee                     | |
 |       | 9:20   | Welcome                    | |
-|       | 9:30   | UCX specification          | Brad Benton (AMD) |
+|       | 9:30   | Opening Keynote          | Steve Poole |
 |       | 10:15  | Break                      | |
 |       | 10:30  | Release schedule           | Group Discussion |
 |       | 12:30  | Lunch                      | |
