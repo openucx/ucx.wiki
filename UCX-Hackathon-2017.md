@@ -18,11 +18,11 @@ This page will track topics on the agenda and details of the meeting (TBD).
 | Date  | Time   | Topic                         |  Speaker         |
 |-------|--------|-------------------------------|------------------|
 | DAY-1 | 9:00   | Registration                  | |
-|       | 9:15   | Opening of the workshop       |  Pavel Shamis (ARM)|
-|       | 9:30   | UCX specification             |  Brad Benton (AMD)    |
-|       | 10:15  | Break                         | |
-|       | 10:30  | Status of ROCm integration into UCX |  Khaled Hamidouche (AMD) |
-|       | 11:45  | UCX Documentation: issues and proposals for improvement | Brad Benton (AMD) |
+|       | 9:15   | Opening of the workshop       | Pavel Shamis (ARM)|
+|       | 9:30   | UCX Specification/Documentation: issues and proposals for improvement | Brad Benton (AMD)    |
+|       | 10:30  | Break                         | |
+|       | 10:45  | Status of ROCm integration into UCX |  Khaled Hamidouche (AMD) |
+|       | 11:15  | Open |  |
 |       | 12:30  | Lunch                         | |
 |       | 1:30   | UCX and Persistent Memory     | Arm |
 |       | 2:15   | GPU support                   | AMD, Nvidia, Mellanox |
