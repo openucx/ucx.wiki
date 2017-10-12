@@ -10,11 +10,7 @@ ARM, Inc
 ## Registration 
 Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dMTQV9jqDs6DNc/edit)
 
-## Agenda
-We are planning to have the annual UCX meeting in fall of 2017.
-This page will track topics on the agenda and details of the meeting (TBD).
-
-## Schedule (Tentative)
+## Agenda (Tentative/WIP)
 | Date  | Time   | Topic                         |  Speaker         |
 |-------|--------|-------------------------------|------------------|
 | DAY-1 | 9:00   | Registration                  | |
