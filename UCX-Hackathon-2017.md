@@ -38,8 +38,8 @@ This page will track topics on the agenda and details of the meeting (TBD).
 |       | 10:30  | Status of UCX integration in MPICH | Ken Raffenetti (Argonne)
 |       | 11:15  | Status of Open MPI and OSHMEM integration (Mellanox)
 |       | 12:30  | Lunch                         | |                |
-|       | 1:30   | ORNL SHMEM 			 |  Matt Baker (ORNL)	|
-|       | 2:15   | ORNL Sharp 			 |  Manjunath Gorentla Venkata (ORNL) |
+|       | 1:30   | ORNL OpenSHMEM and SharP			    |  Manjunath Gorentla Venkata (ORNL)	|
+|       | 2:15   | Open		                 | |
 |       | 3:00   | Break                         | |
 |       | 3:15   | LANL UCX Update               | Howard Pritchard (LANL) |
 |       | 4:00   | Stream API                    | Mellanox |
