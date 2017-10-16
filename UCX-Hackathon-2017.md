@@ -20,7 +20,7 @@ Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dM
 |       | 10:45  | Status of ROCm integration into UCX |  Khaled Hamidouche (AMD) |
 |       | 11:15  | Open |  |
 |       | 12:30  | Lunch                         | |
-|       | 1:30   | UCX and Persistent Memory     | Arm |
+|       | 1:30   | UCX and Persistent Memory Discussion    | Arm |
 |       | 2:15   | GPU support                   | AMD, Nvidia, Mellanox |
 |       | 3:00   | Break                         | |
 |       | 3:15   | Status of UCX on ARM		 | Pavel Shamis (Arm) |
@@ -40,7 +40,6 @@ Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dM
 |       | 3:15   | LANL UCX Update               | Howard Pritchard (LANL) |
 |       | 4:00   | Stream API                    | Mellanox |
 |       | 4:45   | Break                         | |                    
-|       | 6:00   | Happy Hour                    | |
 |DAY-3  | 9:00   | Coffee                     | |
 |       | 9:20   | Welcome                    | |
 |       | 9:30   | Opening Keynote          | Steve Poole |
@@ -53,6 +52,7 @@ Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dM
 |       | 3:15   | Data types                 | Mellanox |
 |       | 4:00   | UCX 2.0 ?                  | Group Discussion |
 |       | 4:45   | Break for the day          | |
+|       | 6:00   | Happy Hour (location: TBD)                   | |
 |DAY-4  | 8:30   | Coffee |   |
 |       | 8:45   | Board Meeting | UCX Board |
 |       | 10:45  | End of Event  |   |
