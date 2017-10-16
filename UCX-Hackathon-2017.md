@@ -18,7 +18,7 @@ Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dM
 |       | 9:30   | UCX Specification/Documentation: issues and proposals for improvement | Brad Benton (AMD)    |
 |       | 10:30  | Break                         | |
 |       | 10:45  | Status of ROCm integration into UCX |  Khaled Hamidouche (AMD) |
-|       | 11:15  | Open |  |
+|       | 11:15  | State of TLs | Group discussion   |
 |       | 12:30  | Lunch                         | |
 |       | 1:30   | UCX and Persistent Memory Discussion    | Arm |
 |       | 2:15   | GPU support                   | AMD, Nvidia, Mellanox |
