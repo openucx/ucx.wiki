@@ -44,7 +44,7 @@ Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dM
 |       | 9:20   | Welcome                    | |
 |       | 9:30   | Opening Keynote          | Steve Poole |
 |       | 10:15  | Break                      | |
-|       | 10:30  | Release schedule           | Group Discussion |
+|       | 10:30  | Updated Release schedule           | Group Discussion |
 |       | 12:30  | Lunch                      | |
 |       | 1:30   | Client/server connection establishment | Mellanox |
 |       | 2:15   | UCX in data center         | Group Discussion |
