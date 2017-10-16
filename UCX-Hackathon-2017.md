@@ -18,7 +18,7 @@ Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dM
 |       | 9:30   | UCX Specification/Documentation: issues and proposals for improvement | Brad Benton (AMD)    |
 |       | 10:30  | Break                         | |
 |       | 10:45  | Status of ROCm integration into UCX |  Khaled Hamidouche (AMD) |
-|       | 11:15  | State of TLs | Group discussion   |
+|       | 11:15  | UCX state of the union| Group discussion   |
 |       | 12:30  | Lunch                         | |
 |       | 1:30   | UCX and Persistent Memory Discussion    | Arm |
 |       | 2:15   | GPU support                   | AMD, Nvidia, Mellanox |
@@ -35,7 +35,7 @@ Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dM
 |       | 11:15  | Status of Open MPI and OSHMEM integration (Mellanox)
 |       | 12:30  | Lunch                         | |                |
 |       | 1:30   | ORNL OpenSHMEM and SharP			    |  Manjunath Gorentla Venkata (ORNL)	|
-|       | 2:15   | Open		                 | |
+|       | 2:15   | Active Message API (do we need one)		 | Group discussion |
 |       | 3:00   | Break                         | |
 |       | 3:15   | LANL UCX Update               | Howard Pritchard (LANL) |
 |       | 4:00   | Stream API                    | Mellanox |
