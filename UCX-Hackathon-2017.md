@@ -34,10 +34,10 @@ Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dM
 |       | 10:30  | Status of UCX integration in MPICH | Ken Raffenetti (Argonne)
 |       | 11:15  | Status of Open MPI and OSHMEM integration| (Mellanox)|
 |       | 12:30  | Lunch                         | |                |
-|       | 1:30   | ORNL OpenSHMEM and SharP			    |  Manjunath Gorentla Venkata (ORNL)	|
-|       | 2:15   | HW tag-matching               | Mellanox|
+|       | 1:30   | ORNL: OpenSHMEM and SharP      |  Manjunath Gorentla Venkata (ORNL)	|
+|       | 2:15   | LANL: UCX Update               | Howard Pritchard (LANL) |
 |       | 3:00   | Break                         | |
-|       | 3:15   | LANL UCX Update               | Howard Pritchard (LANL) |
+|       | 3:15   | HW tag-matching               | Mellanox |
 |       | 4:00   | Stream API                    | Mellanox |
 |       | 4:45   | Break                         | |                    
 |DAY-3  | 9:00   | Coffee                     | |
