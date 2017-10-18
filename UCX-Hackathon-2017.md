@@ -20,7 +20,7 @@ Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dM
 |       | 10:45  | UCX state of the union | Pasha/Yossi |
 |       | 11:15  | Status of ROCm integration into UCX| Khaled Hamidouche (AMD)|
 |       | 12:30  | Lunch                         | |
-|       | 1:30   | GPU/CUDA update by Mellanox    | Xin Zhao |
+|       | 1:30   | GPU/CUDA update by Mellanox    | Xin Zhao (Mellanox)|
 |       | 2:15   | GPU support - general discussion | AMD, Nvidia, Mellanox |
 |       | 3:00   | Break                         | |
 |       | 3:15   | Status of UCX on ARM		 | Pavel Shamis (Arm) |
@@ -32,7 +32,7 @@ Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dM
 |       | 9:30   | Opening Talk: MPI - State of the union                  | Rich Graham |
 |       | 10:15  | Break                      	 | |
 |       | 10:30  | Status of UCX integration in MPICH | Ken Raffenetti (Argonne)
-|       | 11:15  | Status of Open MPI and OSHMEM integration| (Mellanox)|
+|       | 11:15  | Status of Open MPI and OSHMEM integration| Mellanox|
 |       | 12:30  | Lunch                         | |                |
 |       | 1:30   | ORNL: OpenSHMEM and SharP      |  Manjunath Gorentla Venkata (ORNL)	|
 |       | 2:15   | LANL: UCX Update               | Howard Pritchard (LANL) |
@@ -42,7 +42,7 @@ Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dM
 |       | 4:45   | Break                         | |                    
 |DAY-3  | 9:00   | Coffee                     | |
 |       | 9:20   | Welcome                    | |
-|       | 9:30   | Opening Keynote          | Steve Poole |
+|       | 9:30   | Opening Keynote          | Steve Poole (LANL) |
 |       | 10:15  | Break                      | |
 |       | 10:30  | Updated Release schedule           | Group Discussion |
 |       | 12:30  | Lunch                      | |
