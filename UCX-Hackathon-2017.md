@@ -32,7 +32,7 @@ Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dM
 |       | 9:30   | Opening Talk: MPI - State of the union                  | Rich Graham |
 |       | 10:15  | Break                      	 | |
 |       | 10:30  | Status of UCX integration in MPICH | Ken Raffenetti (Argonne)
-|       | 11:15  | Status of Open MPI and OSHMEM integration (Mellanox)
+|       | 11:15  | Status of Open MPI and OSHMEM integration| (Mellanox)|
 |       | 12:30  | Lunch                         | |                |
 |       | 1:30   | ORNL OpenSHMEM and SharP			    |  Manjunath Gorentla Venkata (ORNL)	|
 |       | 2:15   | HW tag-matching               | Mellanox|
