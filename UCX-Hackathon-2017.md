@@ -52,7 +52,7 @@ Register [here](https://docs.google.com/forms/d/1thTwNBnDWngYJE4Brc-79xM9OTSd1dM
 |       | 3:15   | Data types                 | Mellanox |
 |       | 4:00   | UCX 2.0 ?                  | Group Discussion |
 |       | 4:45   | Break for the day          | |
-|       | 6:00   | Happy Hour https://www.bangersaustin.com/, Direction to parking lot near the place https://goo.gl/maps/RGn9ftpW9Y42| |
+|       | 6:00   | Happy Hour at https://www.bangersaustin.com/, [Direction to parking lot near the place] (https://goo.gl/maps/RGn9ftpW9Y42)| |
 |DAY-4  | 8:30   | Coffee |   |
 |       | 8:45   | Board Meeting | UCX Board |
 |       | 10:45  | End of Event  |   |
