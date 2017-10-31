@@ -10,4 +10,5 @@
 7. Add google statistic backend for google analytics 
 8. Replace blog with News
 9. Integration with LinkedIN, twitter (#UCX) 
+10. Add list of current projects integrating UCX - Open MPI, MPICH, OpenSHMEM, ROCM, etc.
 
