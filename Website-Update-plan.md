@@ -2,9 +2,9 @@
 2. Update video on the front page
 3. Update download links. Have a link to the "latest release" and "current master"
 4. Update documentations page
-* Link papers to googlescholar
-* Update list presentations (include latest hackaton, conference papers, etc.)
-* Include link to the latest release of ucx spec and to the current version. This should be backed by a script that will upload current versions in PDF and HTTP formats
+  * Link papers to googlescholar
+  * Update list presentations (include latest hackaton, conference papers, etc.)
+  * Include link to the latest release of ucx spec and to the current version. This should be backed by a script that will upload current versions in PDF and HTTP formats
 5. Link to github FAQ page.
 6. Add names of SPEC maintainers 
 7. Add google statistic backend for google analytics 
