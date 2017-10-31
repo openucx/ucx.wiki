@@ -11,4 +11,4 @@
 8. Replace blog with News
 9. Integration with LinkedIN, twitter (#UCX) 
 10. Add list of current projects integrating UCX - Open MPI, MPICH, OpenSHMEM, ROCM, etc.
-
+11. UCX Events. Include full least of UCX talks at SC17 and other upcoming conferences 
