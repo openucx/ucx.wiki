@@ -17,6 +17,7 @@ UCX uses Git for source code management, Jenkins for continuous integration, and
 
 1. API changes have to be in a separate PR, which includes only the minimal set of changes required for making the code compile and tests pass. The implementation of new functionality should be a stub.  
 API changes have to be approved by `bbenton`.
+API changes should including the motivation of the change and a note if it does/doesn't break ABI/API
 
 1. When both renaming and changing a file, separate the two to different commits.
 
