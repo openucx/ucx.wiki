@@ -15,7 +15,7 @@ UCS has logging infrastructure. logging is controlled by a single level:
 * poll - same as func, but also for functions which do busy-polling.
 
 Rules:
-* `UCS_LOG_LEVEL` controls the logging level.
+* `UCX_LOG_LEVEL` controls the logging level.
 * When log level is selected, it enables all messages with this level or higher.
 * Logging messages can be sent to stdout (default) or to a file by setting `UCS_LOG_FILE`
 
