@@ -62,4 +62,4 @@ $ ucx_read_profile ucx.prof
 
 ```
 
-See more advanced example in https://github.com/openucx/ucx/tree/master/test/examples/ucx_profiling.c
+See more advanced example in [ucx_profiling.c](https://github.com/openucx/ucx/tree/master/test/examples/ucx_profiling.c)
