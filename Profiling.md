@@ -28,7 +28,7 @@ Options:
       -t UNITS       select time units (sec/msec/usec/nsec)
 ```
 
-## Usage example
+## Usage
 
 The following profiled code is a top-level function called `my_func` which is profiled, and in addition it calls `printf("Hello World!")` and profiles that call:
 ```
@@ -61,5 +61,7 @@ $ ucx_read_profile ucx.prof
      0.236  }
 
 ```
+
+## Example code
 
 See more advanced example in [ucx_profiling.c](https://github.com/openucx/ucx/tree/master/test/examples/ucx_profiling.c)
