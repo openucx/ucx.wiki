@@ -4,20 +4,22 @@ UCS contains a tool to collect profiling information and save it to a file. Prof
 There are 3 types of locations:
 * SAMPLE - simple timestamp
 * SCOPE_START - mark the beginning of a nested block (code block or function call)
-* SCOPE_END - mark the end of a nested block.
-Scopes allow measuring the time it took to run a particular piece of code.
+* SCOPE_END - mark the end of a nested block. 
+* REQUEST_NEW - start tracking a nonblocking send or receive request
+* REQUEST_EVENT - mark an event in the lifetime of a request
+* REQUEST_FREE - stop tracking a request
 
 In addition there are several convenience macros to profile the code:
-* UCS_PROFILE_CODE - Declare a profiled scope of code.
-* UCS_PROFILE_FUNC - Create a profiled function.
-* UCS_PROFILE_CALL - Profile a function call.
+* UCS_PROFILE_CODE - Measure the time of a code block.
+* UCS_PROFILE_FUNC[_VOID] - Wrap a function with profiling code which measures its time.
+* UCS_PROFILE[_NAMED]_CALL[_VOID] - Profile a function call (which wasn't wrapped with UCS_PROFILE_FUNC)
 
 When enabling profile collection, one or more of the following modes can be used:
 * accum - Accumulate time and count per location.
-* log - Collect all timestamps. If the log buffer is exhausted, newer records would override old ones.
+* log - Collect all timestamps. If the log buffer is exhausted, newer records would override old ones in a circular buffer fashion.
 
 The profiling data is saved to a file when the program exits, or when UCS catches the signal SIGHUP.  
-In order to read it, the `ucx_read_profile` tool should be used:
+In order to read the file, the `ucx_read_profile` tool should be used:
 ```
 $ ucx_read_profile -h
 Usage: ucx_read_profile [options] <file>
@@ -59,3 +61,5 @@ $ ucx_read_profile ucx.prof
      0.236  }
 
 ```
+
+See more advanced example in https://github.com/openucx/ucx/tree/master/test/examples/ucx_profiling.c
