@@ -65,3 +65,8 @@ $ ucx_read_profile ucx.prof
 ## Example code
 
 See more advanced example in [ucx_profiling.c](https://github.com/openucx/ucx/tree/master/test/examples/ucx_profiling.c)
+
+## Using profiling in applications
+
+It is possible to use the profiling infrastructure to profile code in applications or libraries using UCX. In order to do that, need to `#include <ucs/profile/profiling_on.h>` and add the profiling macros to the code locations of interest.
+If it's needed to disable profiling by build configuration, need to `#include <ucs/profile/profiling_off.h>` instead, which defines the profiling macros as empty stubs.
