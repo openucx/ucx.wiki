@@ -1,3 +1,59 @@
+# Basic usage
+* Use UCX with statistics support compiled-in (`./configure --enable-stats ... ` or `./contrib/configure-prof`)
+* Pass env vars: `UCX_STATS_DEST=stdout` or something like `UCX_STATS_DEST=file:/tmp/ucx_%h_%p.stat`
+* Run the application and statistics will be generated on exit
+
+# Configuration options
+```
+#
+# Destination to send statistics to. If the value is empty, statistics are
+# not reported. Possible values are:
+#   udp:<host>[:<port>]   - send over UDP to the given host:port.
+#   stdout                - print to standard output.
+#   stderr                - print to standard error.
+#   file:<filename>[:bin] - save to a file (%h: host, %p: pid, %c: cpu, %t: time, %u: user, %e: exe)
+#
+# Syntax: string
+#
+UCX_STATS_DEST=
+
+#
+# Trigger to dump statistics:
+#   exit              - dump just before program exits.
+#   signal:<signo>    - dump when process is signaled.
+#   timer:<interval>  - dump in specified intervals (in seconds).
+#
+# Syntax: string
+#
+UCX_STATS_TRIGGER=exit
+
+#
+# Used for filter counters summary.
+# Comma-separated list of glob patterns specifying counters.
+# Statistics summary will contain only the matching counters.
+# The order is not meaningful.
+# Each expression in the list may contain any of the following wildcard:
+#   *     - matches any number of any characters including none.
+#   ?     - matches any single character.
+#   [abc] - matches one character given in the bracket.
+#   [a-z] - matches one character from the range given in the bracket.
+#
+# Syntax: comma-separated list of: string
+#
+UCX_STATS_FILTER=*
+
+#
+# Statistics format parameter:
+#   full    - each counter will be displayed in a separate line 
+#   agg     - like full but there will also be an aggregation between similar counters
+#   summary - all counters will be printed in the same line.
+#
+# Syntax: [full|agg|summary]
+#
+UCX_STATS_FORMAT=full
+```
+
+# Details
 Throughout the code there are counting points.
 The counters are divided into classes. The classes are arranged in a hierarchy. An example of classes and their relation maybe:
 
