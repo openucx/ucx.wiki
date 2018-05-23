@@ -67,9 +67,9 @@ Requirements: Autoconf 2.63 and above.
   ```
 
 # Running Open MPI with UCX
-Example of the command line (for InfiniBand RC + shared memory):  
+Example of the command line (with optional flag to select IB device mlx5_0 port 1):  
 ```
-$ mpirun -np 2 -mca pml ucx -x UCX_NET_DEVICES=mlx5_0:1 -x UCX_TLS=rc,sm ./app
+$ mpirun -np 2 -mca pml ucx -x UCX_NET_DEVICES=mlx5_0:1 ./app
 ```
 # Open MPI runtime optimizations for UCX
 * By default OpenMPI enables build-in transports (BTLs), which may result in additional software overheads in the OpenMPI progress function. In order to workaround this issue you may try to disable certain BTLs.
