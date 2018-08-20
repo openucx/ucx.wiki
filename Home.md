@@ -1,7 +1,5 @@
 ## UCX Quick start
 
-##### UCX Hackathon 2017
-More information [[here| UCX Hackathon 2017]] 
 ##### Compiling UCX
   ```
 % ./autogen.sh
