@@ -5,13 +5,16 @@ December 10-13
 Austin, TX
 
 ## Agenda (draft)
-- Async progress for protocols
-- Thread safety, fine-grained locking
-- Support for shmem signaled put
-- Upstream (rdma-core) support status
-- Xpmem support for tag matching
-- Stream API and close protocol
-- High availability, failover
-- UCP API v2.0
-- UCP Active message API
-- UCT component architecture
+- Async progress for protocols (Yossi)
+- Thread safety, fine-grained locking (Yossi)
+- Support for shmem signaled put (Yossi)
+- Upstream (rdma-core) support status (Yossi)
+- Xpmem support for tag matching (Yossi)
+- Stream API and close protocol (Yossi)
+- High availability, failover (Yossi)
+- UCP API v2.0 (Yossi)
+- UCP Active message API (Yossi)
+- UCT component architecture (Yossi)
+- Multi-binary support for various uarch (Pasha)
+- Internal memcpy, DPDK style ? (Pasha)
+
