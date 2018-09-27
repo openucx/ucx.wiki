@@ -1,0 +1,1 @@
+Moved [here](https://github.com/openucx/ucx/wiki/UCF-Workshop-2018)
