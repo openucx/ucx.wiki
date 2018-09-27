@@ -22,7 +22,7 @@
    [[FAQ]]  
 
 ##### Organization
-   [[UCF Workshop 2018]]. 
+   [[UCF Workshop 2018]]  
    [[Guidance for contributors]]  
    [[UCX Testing Procedure]]  
    [[Weekly conference call]]  
