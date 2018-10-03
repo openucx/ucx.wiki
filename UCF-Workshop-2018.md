@@ -28,4 +28,12 @@ Austin, TX
 - Multi-binary support for various uarch (Pasha)
 - Internal memcpy, DPDK style ? (Pasha)
 - MPICH + UCX - State of the union (ANL/Ken)
+- OpenSHMEM context to worker mapping
+- UCX+GPU: AMD and NVIDIA - AMD(Khaled, Brad) / NVIDIA (?) 2hr
+- Collectives (AMD, Khaled) 1hr
+- UCX specification update, manpages (Brad) 1hr
+- OSSS SHMEM with UCX update (Tony) 1hr
+- UCT API freeze (Lanl / Nathan) 1hr
+- Regression and testing (LANL, Mellanox)1-2hr
+  Roce, iwarp, tcp, etc.
 
