@@ -29,7 +29,7 @@ Austin, TX
 - Internal memcpy, DPDK style ? (Pasha)
 - MPICH + UCX - State of the union (ANL/Ken)
 - OpenSHMEM context to worker mapping
-- UCX+GPU: AMD and NVIDIA - AMD(Khaled, Brad) / NVIDIA (?) 2hr
+- UCX+GPU: AMD and NVIDIA - AMD(Khaled, Brad) / NVIDIA (Akshay) 2hr
 - Collectives (AMD, Khaled) 1hr
 - UCX specification update, manpages (Brad) 1hr
 - OSSS SHMEM with UCX update (Tony) 1hr
