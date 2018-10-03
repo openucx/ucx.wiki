@@ -34,6 +34,7 @@ Austin, TX
 - UCX specification update, manpages (Brad) 1hr
 - OSSS SHMEM with UCX update (Tony) 1hr
 - UCT API freeze (Lanl / Nathan) 1hr
-- Regression and testing (LANL, Mellanox)1-2hr
-  Roce, iwarp, tcp, etc.
+- Regression and testing (LANL, Mellanox) 1-2hr
+  ( Roce, iwarp, tcp, etc. )
+- Datatypes + GPUs (Nvidia)
 
