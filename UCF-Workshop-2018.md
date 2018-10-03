@@ -27,4 +27,5 @@ Austin, TX
   Split UCT to modules, and load them dynamically, so missing dependencies would disable only the relevant transports.
 - Multi-binary support for various uarch (Pasha)
 - Internal memcpy, DPDK style ? (Pasha)
+- MPICH + UCX - State of the union (ANL/Ken)
 
