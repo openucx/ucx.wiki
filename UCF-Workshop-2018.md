@@ -37,4 +37,5 @@ Austin, TX
 - Regression and testing (LANL, Mellanox) 1-2hr
   ( Roce, iwarp, tcp, etc. )
 - Datatypes + GPUs (Nvidia)
-
+- OpenMPI + UCX - State of the union (Mellanox/Yossi)
+- UCX + task based (UTK ? George ?)
