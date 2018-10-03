@@ -39,3 +39,4 @@ Austin, TX
 - Datatypes + GPUs (Nvidia)
 - OpenMPI + UCX - State of the union (Mellanox/Yossi)
 - UCX + task based (UTK ? George ?)
+- UCX + ML (Python bindings)
