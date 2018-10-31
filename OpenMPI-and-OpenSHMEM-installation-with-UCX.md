@@ -69,7 +69,7 @@ Requirements: Autoconf 2.63 and above.
 # Running Open MPI with UCX
 Example of the command line (with optional flag to select IB device mlx5_0 port 1):  
 ```
-$ mpirun -np 2 -mca pml ucx -x UCX_NET_DEVICES=mlx5_0:1 ./app
+$ mpirun -np 2 -mca pml ucx -mca btl ^openib -x UCX_NET_DEVICES=mlx5_0:1 ./app
 ```
 # Open MPI runtime optimizations for UCX
 * By default OpenMPI enables build-in transports (BTLs), which may result in additional software overheads in the OpenMPI progress function. In order to workaround this issue you may try to disable certain BTLs.
@@ -90,5 +90,4 @@ master
 |OpenMPI/OSHMEM   	| [3.0.0](https://www.open-mpi.org/software/ompi/v3.0/) and above 	|
 |OpenMPI   	| [2.1.0](https://www.open-mpi.org/software/ompi/v2.1/) and above 	|
 |MPICH   		| [Latest](https://github.com/pmodels/mpich/archive/master.zip)  		|
-
 
