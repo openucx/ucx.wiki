@@ -1,6 +1,6 @@
 ## UCX Quick start
 
-##### Download latest release
+##### Download and Install latest release (v1.4.0)
 
 ```console
 $ wget https://github.com/openucx/ucx/releases/download/v1.4.0/ucx-1.4.0.tar.gz
