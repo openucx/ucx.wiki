@@ -16,7 +16,7 @@
 
 ##### Documentation
    [Slides](http://www.openucx.org/wp-content/uploads/2015/08/UCX_OpenSHMEM_2015.pdf)       
-   [API documentation (v1.4)](https://github.com/openucx/ucx/wiki/ucx.pdf)  
+   [API documentation (v1.4)](https://github.com/openucx/ucx/wiki/specs/ucx-v1.4.pdf)  
    [[High Level Design]]  
    [[Infrastructure and Tools]]  
    [[FAQ]]  
