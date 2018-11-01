@@ -2,12 +2,12 @@
 
 ##### Download latest release
 
-https://github.com/openucx/ucx/releases/download/v1.4.0/ucx-1.4.0.tar.gz
-
-##### Compile
-  ```
-% ./contrib/configure-release --prefix=$PWD/install
-% make -j8 install
+```console
+$ wget https://github.com/openucx/ucx/releases/download/v1.4.0/ucx-1.4.0.tar.gz
+$ tar xzf ucx-1.4.0.tar.gz
+$ cd ucx-1.4.0
+$ ./contrib/configure-release --prefix=$PWD/install
+$ make -j8 install
 ```
 
 ##### UCX API usage examples
