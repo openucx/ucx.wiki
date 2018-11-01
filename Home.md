@@ -1,8 +1,11 @@
 ## UCX Quick start
 
-##### Compiling UCX
+##### Download latest release
+
+https://github.com/openucx/ucx/releases/download/v1.4.0/ucx-1.4.0.tar.gz
+
+##### Compile
   ```
-% ./autogen.sh
 % ./contrib/configure-release --prefix=$PWD/install
 % make -j8 install
 ```
