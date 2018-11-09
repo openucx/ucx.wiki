@@ -36,7 +36,6 @@ Arm, Austin, TX
 - Regression and testing for multiple uarch (x86/Power/ARM) and interconnects ( Roce, iwarp, tcp, etc. ), Howard/LANL, ?/Mellanox 1-2hr  
 - UCX Datatypes for GPU devices, Akshay/Nvidia, 1hr
 - Open MPI integration with UCX - State of the union, Mellanox, 1hr
-- UCX + Task based, Manju will check with George/UTK team, 1hr
 - UCX + Python bindings, Akshay/Nvidia, 1hr
 
 ## Attendees
