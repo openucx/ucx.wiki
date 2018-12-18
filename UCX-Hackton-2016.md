@@ -1,5 +1,5 @@
 ## Meeting notes
-[Slides](https://github.com/openucx/ucx/wiki/UCX_f2f_16_summary.pptx)
+[Slides](https://github.com/openucx/ucx/wiki/ppt/UCX_f2f_16_summary.pptx)
 
 ## Registration 
 [Registration for the event](http://goo.gl/forms/4m9hxWmbex)
