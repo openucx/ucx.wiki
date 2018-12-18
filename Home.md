@@ -16,8 +16,8 @@ $ make -j8 install
    [[OpenMPI and OpenSHMEM with UCX|OpenMPI-and-OpenSHMEM-installation-with-UCX]]
 
 ### Documentation
+   API documentation [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.4/ucx-v1.4.pdf) [HTML](https://github.com/openucx/ucx/wiki/api-doc/v1.4/html/index.html)  
    [Slides](http://www.openucx.org/wp-content/uploads/2015/08/UCX_OpenSHMEM_2015.pdf)       
-   API documentation - v1.4 [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.4/ucx-v1.4.pdf) [HTML](https://github.com/openucx/ucx/wiki/api-doc/v1.4/html)
    [[High Level Design]]  
    [[Infrastructure and Tools]]  
    [[FAQ]]  
