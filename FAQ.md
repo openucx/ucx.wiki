@@ -52,7 +52,18 @@ UCX does not depend on an external runtime environment.
 
 ## How to install UCX and OpenMPI ?
 See [[How to install UCX and OpenMPI|https://github.com/openucx/ucx/wiki/OpenMPI-and-OpenSHMEM-installation-with-UCX]]
+
+## Does UCX support multi-rail?
+Yes!
+In order to enable multi-rail, need to set following environment variables:
+* UCX_MAX_EAGER_RAILS=[number of rails to use for eager protocol]
+* UCX_MAX_RNDV_RAILS=[number of rails to use for rendezvous protocol]
+* UCX_NET_DEVICES=[comma-separated list of network devices to use, syntax device:port]
+Example:
+`mpirun -x UCX_MAX_EAGER_RAILS=2 -x UCX_MAX_RNDV_RAILS=3 -x UCX_NET_DEVICES=mlx5_0:1,mlx5_1:1 ...`
+
 ## How can I contribute ?   
 1. Fork
 2. Fix bug or implement a new feature
 3.  Open Pull Request 
+
