@@ -1,6 +1,7 @@
 Some parts of the code, especially those with external lib dependencies (e.g cuda, verbs, xpmem..) are built as separate libraries which are dl-opened at runtime.  These are the main points of how it's done:
 
 ## General
+- UCX starting v1.6 is using loadable modules
 - Modules are installed to `<libdir>/ucx/`
 - Module code should depend only on "parent" components and not on "sibling" / "child" modules
 
