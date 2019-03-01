@@ -1,5 +1,26 @@
 ## Preparation
 
+### Device
+Must be LargeBar feature enabled AMD GPU, like MI server cards:
+
+https://www.amd.com/en/graphics/servers-radeon-instinct-mi
+
+And the physical address of all system memory and PCI exported GPU device memory must be under (1<<44) for GFX9 GPUs like Vega10 (MI25) and Vega20 (MI60). This can be set in system BIOS.
+
+In order to achieve best performance, IOMMU need to be disabled.
+
+### Get the code
+Before upstreamed, code for UCX can be get from:
+
+https://github.com/yuq/ucx/commits/yuq-upstream
+
+### Install ROCM
+Install instruction is here:
+
+https://rocm.github.io/ROCmInstall.html
+
+## Build
+
 ### Set environment variable
 ```
 export INSTALL_DIR=/path/to/install
@@ -9,22 +30,12 @@ export GDR_DIR=$INSTALL_DIR/gdr
 export LD_LIBRARY_PATH=$GDR_DIR/lib64:$LD_LIBRARY_PATH
 ```
 
-### Get the code
-Before upstreamed, code for UCX can be get from:
-https://github.com/yuq/ucx/commits/yuq-upstream
-
-### Install ROCM
-Install instruction is here:
-https://rocm.github.io/ROCmInstall.html
-
-### Install GDRCopy
+### GDRCopy
 ```
 git clone https://github.com/NVIDIA/gdrcopy.git
 cd gdrcopy
 make PREFIX=$GDR_DIR lib install
 ```
-
-## Build
 
 ### UCX
 ```
@@ -64,3 +75,6 @@ make
 cd osu
 $OMPI_DIR/bin/mpirun -np 2 --allow-run-as-root -mca pml ucx -x UCX_RNDV_SCHEME=get_zcopy -x UCX_TLS=rc,sm,rocm_cpy,rocm_gdr,rocm_ipc mpi/pt2pt/osu_bw -d rocm D D
 ```
+
+## Reference
+* https://rocm.github.io/ROCmPCIeFeatures.html#bar-memory-overview
