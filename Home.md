@@ -16,7 +16,7 @@ $ make -j8 install
    [[OpenMPI and OpenSHMEM with UCX|OpenMPI-and-OpenSHMEM-installation-with-UCX]]
 
 ### Release schedule 
-   Release schedule for 2019:
+
    * v1.6.0 - April '19 
    * v1.7.0 - August '19
    * v1.8.0 - December '19
