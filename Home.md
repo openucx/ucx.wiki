@@ -17,9 +17,9 @@ $ make -j8 install
 
 ### Release schedule 
    Release schedule for 2019:
-   * April '19 - 1.6.0
-   * August '19 - 1.7.0 
-   * December '19 - 1.8.0
+   * v1.6.0 - April '19 
+   * v1.7.0 - August '19
+   * v1.8.0 - December '19
 
    ![](https://github.com/openucx/ucx/wiki/diagrams/annual_release_schedule.png)
 
