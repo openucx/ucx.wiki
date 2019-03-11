@@ -1,3 +1,7 @@
+ROCM UCX has been upstreamed, so this page is deprecated, please reference new place:
+
+https://github.com/openucx/ucx/wiki/Build-and-run-ROCM-UCX-OpenMPI
+
 ## Preparation
 
 ### Device
