@@ -66,10 +66,24 @@ make
 ```
 
 ## Run
+### intra node
 ```
 cd osu
 $OMPI_DIR/bin/mpirun -np 2 --allow-run-as-root -mca pml ucx -x UCX_TLS=rc,sm,rocm_cpy,rocm_gdr,rocm_ipc mpi/pt2pt/osu_bw -d rocm D D
 ```
+
+### inter node
+```
+cd osu
+$OMPI_DIR/bin/mpirun -np 2 -host <host1 ip>,<host2 ip> --allow-run-as-root -mca pml ucx -x UCX_TLS=rc,sm,rocm_cpy,rocm_gdr,rocm_ipc mpi/pt2pt/osu_bw -d rocm D D
+```
+
+If you see OSU hang with error message:
+```
+WARNING: There was an error initializing an OpenFabrics device.
+rc_iface.c:778  UCX  ERROR error modifying QP to RTR: Invalid argument
+```
+you are running on GID-based multi-host setup, try again with `UCX_IB_ADDR_TYPE=ib_global`.
 
 ## Reference
 * https://rocm.github.io/ROCmPCIeFeatures.html#bar-memory-overview
