@@ -70,7 +70,7 @@ $ mpirun -np 2 -mca pml ucx -x UCX_NET_DEVICES=mlx5_0:1 ./app
 $ mpirun -np 2 -mca pml ucx --mca btl ^vader,tcp,openib -x UCX_NET_DEVICES=mlx5_0:1 ./app
 ```
 
-# MPI and OpenSHMEM release versions tested with UCX master.
+# MPI/SHMEM versions tested with UCX master
 
 1. UCX current tarball: https://github.com/openucx/ucx/archive/master.zip
 
