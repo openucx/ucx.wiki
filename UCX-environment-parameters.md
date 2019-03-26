@@ -6,7 +6,7 @@ Currently supported aliases:
 <table>
 <tr><td>all</td><td>use all the available transports.</td></tr>
 <tr><td>sm / shm</td><td>all shared memory transports.</td></tr>
-<tr><td>mm</td><td>shared memory transports - only memory mappers.</td></tr>
+<tr><td>mm</td><td>shared memory transports - without kernel-assisted copy</td></tr>
 <tr><td>ugni</td><td>ugni_rdma and ugni_udt.</td></tr>
 <tr><td>rc</td><td>rc and ud.</td></tr>
 <tr><td>rc_x</td><td>rc with accelerated verbs and ud.</td></tr>
