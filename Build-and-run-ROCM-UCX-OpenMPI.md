@@ -29,6 +29,7 @@ export LD_LIBRARY_PATH=$GDR_DIR/lib64:$LD_LIBRARY_PATH
 ```
 git clone https://github.com/NVIDIA/gdrcopy.git
 cd gdrcopy
+mkdir -p $GDR_DIR/lib64 $GDR_DIR/include
 make PREFIX=$GDR_DIR lib install
 ```
 
