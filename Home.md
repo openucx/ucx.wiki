@@ -1,9 +1,9 @@
-### Download and Install latest release (v1.5.0)
+### Download and Install latest release (v1.5.1)
 
 ```console
-$ wget https://github.com/openucx/ucx/releases/download/v1.5.0/ucx-1.5.0.tar.gz
-$ tar xzf ucx-1.5.0.tar.gz
-$ cd ucx-1.5.0
+$ wget https://github.com/openucx/ucx/releases/download/v1.5.1/ucx-1.5.1.tar.gz
+$ tar xzf ucx-1.5.1.tar.gz
+$ cd ucx-1.5.1
 $ ./contrib/configure-release --prefix=$PWD/install
 $ make -j8 install
 ```
