@@ -7,8 +7,6 @@ https://www.amd.com/en/graphics/servers-radeon-instinct-mi
 
 And the physical address of all system memory and PCI exported GPU device memory must be under (1<<44) for GFX9 GPUs like Vega10 (MI25) and Vega20 (MI60). This can be set in system BIOS.
 
-In order to achieve best performance, IOMMU need to be disabled.
-
 ### Install ROCM
 Install instruction is here:
 
