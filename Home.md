@@ -13,7 +13,7 @@ $ make -j8 install
   
 ### Running UCX
    [[UCX internal performance tests|Performance measurement]]  
-   [[OpenMPI and OpenSHMEM with UCX|OpenMPI-and-OpenSHMEM-installation-with-UCX]]
+   [[OpenMPI and OpenSHMEM with UCX|OpenMPI-and-OpenSHMEM-installation-with-UCX]]  
    [[MPICH with UCX|MPICH-Installation-with-UCX]]
 
 ### Release schedule 
