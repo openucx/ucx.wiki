@@ -17,7 +17,7 @@ UCS has logging infrastructure. logging is controlled by a single level:
 Rules:
 * `UCX_LOG_LEVEL` controls the logging level.
 * When log level is selected, it enables all messages with this level or higher.
-* Logging messages can be sent to stdout (default) or to a file by setting `UCS_LOG_FILE`
+* Logging messages can be sent to stdout (default) or to a file by setting `UCX_LOG_FILE`
 
 Features:
 * It's possible to define maximal log level during compile time, to avoid checks in release mode.
