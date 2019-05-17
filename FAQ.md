@@ -23,6 +23,12 @@ The framework design, data structures, and components are design to provide high
 * High level API for a broad range HPC programming models.  
 UCX provides a high level API implemented in software 'UCP' to fill in the gaps across interconnects. This allows to use a single set of APIs in a library  to implement multiple interconnects. This reduces the level of complexities when implementing libraries such as Open MPI or OpenSHMEM.  Because of this, UCX performance portable  because a single implementation (in Open MPI or OpenSHMEM) will work efficiently on multiple interconnects. (e.g. uGNI, Verbs, libfabrics, etc). 
 
+* GPU Support
+
+     [NVIDIA GPUs](https://github.com/openucx/ucx/wiki/NVIDIA-GPU-Support)
+
+     [AMD GPUs](https://github.com/openucx/ucx/wiki/Build-and-run-ROCM-UCX-OpenMPI)
+
 * Support for interaction between multiple transports (or providers) to deliver messages.  
 For example, UCX has the logic (in UCP) to make 'GPUDirect', IB' and share memory work together efficiently to deliver the data where is needed without the user dealing with this. 
 
