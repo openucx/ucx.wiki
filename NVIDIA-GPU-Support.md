@@ -35,7 +35,9 @@ GDR COPY is a fast copy library from NVIDIA, used to transfer between HOST and G
 ## Configuring CUDA Support
 
 **Configuration flags:**
+
 `--with-cuda=<cuda/runtime/install/path>`
+
 `--with-gdrcopy=<gdr_copy/install/path>`
 
 **List of CUDA TLS:**
@@ -43,3 +45,24 @@ GDR COPY is a fast copy library from NVIDIA, used to transfer between HOST and G
 * `cuda_copy : cuda copy transport for staging protocols`
 * `gdr_copy  : gdr copy for faster copy from HOST to GPU for small buffers`
 * `cuda_ipc  : Intra-node Peer-to-Peer (P2P) device transfers`
+
+## Known Issues
+
+* **CUDA runtime memory Hooks not work if application statically links to libcudart_static.a**
+
+  UCX intercepts cuda memory allocation calls(cudaMalloc/Free) to populate memory cache to save the cost( around 0.2 us) of pointer type checking with cudacudaPointerGetAttributes() cuda API.
+
+  **Workaround** : Disable cuda memory type cache with `-x UCX_MEMTYPE_CACHE=n`
+
+* **Segfault if CUDA memory allocated before MPI_Init/ucp_init is used in communication APIs.**
+
+  UCX memory hooks are set during the initialization UCX. CUDA memory allocations done before that are intercepted and populated in the memory type cache
+
+  **Workaround** : Disable memory type cache with `-x UCX_MEMTYPE_CACHE=n`
+
+## FAQ
+
+* **GPUDirect RDMA/P2P might fail or get unexpected performance**
+
+    Enabling ACS(access control services) on PLX PCI-e switches might be reason for this. Please refer [this](https://ftpw.supermicro.com.tw/support/faqs/faq.cfm?faq=20732) for more details
+
