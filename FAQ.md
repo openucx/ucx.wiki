@@ -1,6 +1,6 @@
 ## What is UCX ?
 UCX is a framework (collection of libraries and interfaces) that provides efficient and relatively easy way
-to construct widely used HPC protocols: MPI tag matching, RMA operations, randevouze protocols, stream, fragmentation, remote atomic operations, etc.
+to construct widely used HPC protocols: MPI tag matching, RMA operations, rendezvous protocols, stream, fragmentation, remote atomic operations, etc.
 
 ## How do I get in touch with UCX developers ?
 Please join our mailing list: https://elist.ornl.gov/mailman/listinfo/ucx-group
