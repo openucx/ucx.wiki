@@ -35,7 +35,7 @@ Requirements: Autoconf 2.63 and above.
 
 # OpenMPI and OpenSHMEM installation  
 
-1. Get latest-and-gratest OpenMPI version:  
+1. Get latest-and-greatest OpenMPI version:  
   ```bash
   $ git clone https://github.com/open-mpi/ompi.git
   ```
