@@ -18,7 +18,7 @@ $ make -j8 install
 
 ### Release schedule 
 
-   * v1.6.0 - April '19 
+   * v1.6.0 - ~~April~~ June '19 
    * v1.7.0 - August '19
    * v1.8.0 - December '19
 
