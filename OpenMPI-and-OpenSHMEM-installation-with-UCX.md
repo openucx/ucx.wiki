@@ -24,8 +24,8 @@ Requirements: Autoconf 2.63 and above.
   $ cd build
   $ ../configure --prefix=/your_install_path
   ```  
-  _Note_: For best performance configuration, use `../contrib/configure-release`.  
-  This will strip all debugging and profiling code.
+  > **NOTE**: For best performance configuration, use `../contrib/configure-release`.  
+  > This will strip all debugging and profiling code.
 
 5. Build and install:  
   ```bash
@@ -64,10 +64,23 @@ Example of the command line (with optional flag to select IB device mlx5_0 port 
 ```
 $ mpirun -np 2 -mca pml ucx -x UCX_NET_DEVICES=mlx5_0:1 ./app
 ```
+> **IMPORTANT NOTE**: Recent OpenMPI versions contain a BTL component called 'uct', which can cause data corruption when enabled, due to conflict on malloc hooks between OPAL and UCM. 
+> In order to work-around this, use one of the following alternatives:
+> 
+> <u>Alternative 1</u>: Disable btl/uct in OpenMPI build configuration:
+> ```
+> $ ./configure ... --enable-mca-no-build=btl-uct ...
+> ```
+>
+> <u>Alternative 2</u>: Disable btl/uct at runtime
+> ```
+> $ mpirun -np 2 -mca pml ucx -mca btl ^uct -x UCX_NET_DEVICES=mlx5_0:1 ./app
+> ```
+
 # Open MPI runtime optimizations for UCX
 * By default OpenMPI enables build-in transports (BTLs), which may result in additional software overheads in the OpenMPI progress function. In order to workaround this issue you may try to disable certain BTLs.
 ```
-$ mpirun -np 2 -mca pml ucx --mca btl ^vader,tcp,openib -x UCX_NET_DEVICES=mlx5_0:1 ./app
+$ mpirun -np 2 -mca pml ucx --mca btl ^vader,tcp,openib,uct -x UCX_NET_DEVICES=mlx5_0:1 ./app
 ```
 
 # MPI/SHMEM versions tested with UCX master
