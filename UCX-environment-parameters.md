@@ -1,16 +1,27 @@
 ### Setting the transports to use
 **`UCX_TLS`** variable controls the transports to use.  
-In addition to the built-in transports it's possible to use aliases which specify multiple transports.  
-Using a `\` prefix before a transport name treats it as an explicit transport name rather than an alias.  
-Currently supported aliases:
+More than one transport can be specified, for example: `UCX_TLS=rc,self,sm`.  
+> **NOTE**
+> In addition to the built-in transports it's possible to use aliases which specify multiple transports.  
+> Using a `\` prefix before a transport name treats it as an explicit transport name rather than an alias.  
+
+### List of main transports and aliases
 <table>
 <tr><td>all</td><td>use all the available transports.</td></tr>
-<tr><td>sm / shm</td><td>all shared memory transports.</td></tr>
+<tr><td>sm</td><td>all shared memory transports.</td></tr>
+<tr><td>shm</td><td>same as "sm"</td></tr>
 <tr><td>mm</td><td>shared memory transports - without kernel-assisted copy</td></tr>
 <tr><td>ugni</td><td>ugni_rdma and ugni_udt.</td></tr>
-<tr><td>rc</td><td>rc and ud.</td></tr>
-<tr><td>rc_x</td><td>rc with accelerated verbs and ud.</td></tr>
-<tr><td>ud_x</td><td>ud with accelerated verbs.</td></tr>
+<tr><td>rc</td><td>RC (=reliable connection), and UD (=unreliable datagram) for connection bootstrap.
+<br/>"accelerated" transports are used if possible.</td></tr>
+<tr><td>ud</td><td>UD transport, "accelerated" is used if possible.</td></tr>
+<tr><td>dc</td><td>DC - Mellanox scalable offloaded dynamic connection transport</td></tr>
+<tr><td>rc_x</td><td>Same as "rc", but using accelerated transports only</td></tr>
+<tr><td>rc_v</td><td>Same as "rc", but using Verbs-based transports only</td></tr>
+<tr><td>ud_x</td><td>Same as "ud", but using accelerated transports only</td></tr>
+<tr><td>ud_v</td><td>Same as "ud", but using Verbs-based transports only</td></tr>
+<tr><td>tcp</td><td>TCP over SOCK_STREAM sockets</td></tr>
+<tr><td>self</td><td>Loopback transport to communicate within the same process</td></tr>
 </table>
  
 For example:
