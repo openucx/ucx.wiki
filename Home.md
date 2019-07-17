@@ -1,9 +1,9 @@
-### Download and Install latest stable release (v1.5.2)
+### Download and Install latest stable release (v1.6.0)
 
 ```console
-$ wget https://github.com/openucx/ucx/releases/download/v1.5.2/ucx-1.5.2.tar.gz
-$ tar xzf ucx-1.5.2.tar.gz
-$ cd ucx-1.5.2
+$ wget https://github.com/openucx/ucx/releases/download/v1.6.0/ucx-1.5.2.tar.gz
+$ tar xzf ucx-v1.6.0.tar.gz
+$ cd ucx-v1.6.0
 $ ./contrib/configure-release --prefix=$PWD/install
 $ make -j8 install
 ```
@@ -18,7 +18,7 @@ $ make -j8 install
 
 ### Release schedule 
 
-   * v1.6.0 - ~~April~~ ~~June~~ July '19 
+   * v1.6.0 - ~~April~~ ~~June~~ ~~July '19~~ Done
    * v1.7.0 - August '19
    * v1.8.0 - December '19
 
