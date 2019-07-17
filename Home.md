@@ -1,4 +1,4 @@
-### Download and Install latest stable release (v1.6.0)
+### Download and Install latest stable [release v1.6.0](https://github.com/openucx/ucx/releases/download/v1.6.0/ucx-1.6.0.tar.gz)
 
 ```console
 $ wget https://github.com/openucx/ucx/releases/download/v1.6.0/ucx-1.6.0.tar.gz
