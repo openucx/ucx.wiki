@@ -53,6 +53,12 @@ Requirements: Autoconf 2.63 and above.
   $ ../configure --prefix=/your_install_path/ --with-ucx=/path_to_ucx_installation
   ```
 
+> **NOTE** With OpenMPI 4.0 and above, there could be compilation errors from "btl_uct" component.
+> This component is not critical for using UCX; so it could be disabled this way:
+> ```
+> $ ./configure ... --enable-mca-no-build=btl-uct ...
+> ```
+
 4. Build: 
   ```bash
   $ make
