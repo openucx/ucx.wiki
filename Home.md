@@ -25,7 +25,7 @@ $ make -j8 install
    ![](https://github.com/openucx/ucx/wiki/diagrams/annual_release_schedule.png)
 
 ### Documentation
-   [API documentation - v1.5](https://github.com/openucx/ucx/wiki/api-doc/v1.5/ucx-v1.5.pdf)  
+   [API documentation - v1.6](https://github.com/openucx/ucx/wiki/api-doc/v1.6/ucx-v1.6.pdf)
    [Slides](http://www.openucx.org/wp-content/uploads/2015/08/UCX_OpenSHMEM_2015.pdf)       
    [[High Level Design]]  
    [[Infrastructure and Tools]]  
