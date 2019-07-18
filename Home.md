@@ -7,6 +7,7 @@ $ cd ucx-v1.6.0
 $ ./contrib/configure-release --prefix=$PWD/install
 $ make -j8 install
 ```
+API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.6/ucx-v1.6.pdf)  [HTML](http://openucx.github.io/ucx/api/v1.6/html)  
 
 ### UCX API examples
    https://github.com/openucx/ucx/tree/master/test/examples
@@ -25,7 +26,6 @@ $ make -j8 install
    ![](https://github.com/openucx/ucx/wiki/diagrams/annual_release_schedule.png)
 
 ### Documentation
-   [API documentation - v1.6](https://github.com/openucx/ucx/wiki/api-doc/v1.6/ucx-v1.6.pdf)
    [Slides](http://www.openucx.org/wp-content/uploads/2015/08/UCX_OpenSHMEM_2015.pdf)       
    [[High Level Design]]  
    [[Infrastructure and Tools]]  
