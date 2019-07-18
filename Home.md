@@ -7,7 +7,7 @@ $ cd ucx-v1.6.0
 $ ./contrib/configure-release --prefix=$PWD/install
 $ make -j8 install
 ```
-API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.6/ucx-v1.6.pdf)  [HTML](http://openucx.github.io/ucx/api/v1.6/html)  
+API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.6/ucx-v1.6.pdf)  [HTML](http://openucx.github.io/ucx/api/v1.6/html/index.html)  
 
 ### UCX API examples
    https://github.com/openucx/ucx/tree/master/test/examples
