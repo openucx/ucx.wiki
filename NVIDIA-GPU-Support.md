@@ -4,7 +4,7 @@ CUDA environment support in HPC-X enables the use of NVIDIA’s GPU memory in UC
 ## Supported Architectures
 **CPU architecture:** x86 , power pc
 
-**NVIDIA GPU architectures:**  Tesla, Kepler,  ascal, Volta
+**NVIDIA GPU architectures:**  Tesla, Kepler, Pascal, Volta
 
 ## System Requirements
 
