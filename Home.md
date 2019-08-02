@@ -2,8 +2,8 @@
 
 ```console
 $ wget https://github.com/openucx/ucx/releases/download/v1.6.0/ucx-1.6.0.tar.gz
-$ tar xzf ucx-v1.6.0.tar.gz
-$ cd ucx-v1.6.0
+$ tar xzf ucx-1.6.0.tar.gz
+$ cd ucx-1.6.0
 $ ./contrib/configure-release --prefix=$PWD/install
 $ make -j8 install
 ```
