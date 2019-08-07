@@ -13,13 +13,16 @@ Arm, Austin, TX
 * GPU  
   * HCA affinity  
   * Pipelining protocols  
+  * CUDA IPC (GPU Direct P2P)
 * UCX-py
 * Multi-rail for TCP sockets
 * UCX in containers
 * CI and AZP
+* Active Message Hints
 
 ## Attendees
 - Pavel S
 - Yossi I
 - Gilad
 - Steve
+- Sameh
