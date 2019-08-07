@@ -1,8 +1,8 @@
 ## Dates
 December 9-12. 
-9 (Only afternoon session)  
-10-11 (Full days)  
-12 (only morning session)   
+* 9 (Only afternoon session)  
+* 10-11 (Full days)  
+* 12 (only morning session)   
 
 ## Location
 Arm, Austin, TX
