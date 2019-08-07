@@ -8,8 +8,8 @@ December 9-12.
 Arm, Austin, TX
 
 ## Agenda (draft)
-Proposal for collective operations API and implementation overview (Alex)
-Hi1620 - hw-specific code in UCX (Alex)
+* Proposal for collective operations API and implementation overview (Alex)
+* Hi1620 - hw-specific code in UCX (Alex)
 
 ## Attendees
 - Pavel S
