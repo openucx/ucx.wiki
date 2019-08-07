@@ -1,3 +1,6 @@
+### UCX Hackathon 2019
+Information about the event can be found [here](https://github.com/openucx/ucx/wiki/UCF-Hackathon-2019) 
+
 ### Download and Install latest stable [release v1.6.0](https://github.com/openucx/ucx/releases/download/v1.6.0/ucx-1.6.0.tar.gz)
 
 ```console
