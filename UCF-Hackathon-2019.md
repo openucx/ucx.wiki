@@ -10,9 +10,9 @@ Arm, Austin, TX
 ## Agenda (draft)
 * Proposal for collective operations API and implementation overview (Alex)
 * Hi1620 - hw-specific code in UCX (Alex)
-* GPU
-  ** HCA affinity
-  ** Pipelining protocols
+* GPU  
+  * HCA affinity  
+  * Pipelining protocols  
 * UCX-py
 * Multi-rail for TCP sockets
 * UCX in containers
