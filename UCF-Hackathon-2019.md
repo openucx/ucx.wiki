@@ -13,7 +13,7 @@ Arm, Austin, TX
 * GPU  
   * HCA affinity  
   * Pipelining protocols 
-    ** Pipelining for managed memory over CUDA IPC 
+    * Pipelining for managed memory over CUDA IPC 
   * CUDA IPC (GPU Direct P2P)
 * UCX-py
 * Multi-rail for TCP sockets
