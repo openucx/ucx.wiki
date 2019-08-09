@@ -27,7 +27,7 @@ Requirements: Autoconf 2.63 and above.
   > **NOTE**: For best performance configuration, use `../contrib/configure-release`.  
   > This will strip all debugging and profiling code.
 
-  > **NOTE**: For debug/development build configuration, use `../contrib/configure-debug`.  
+  > **NOTE**: For debug/development build configuration, use `../contrib/configure-devel`.  
   > This will enable all debugging and profiling code.
 
 5. Build and install:  
