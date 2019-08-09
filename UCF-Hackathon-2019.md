@@ -12,7 +12,8 @@ Arm, Austin, TX
 * Hi1620 - hw-specific code in UCX (Alex)
 * GPU  
   * HCA affinity  
-  * Pipelining protocols  
+  * Pipelining protocols 
+    ** Pipelining for managed memory over CUDA IPC 
   * CUDA IPC (GPU Direct P2P)
 * UCX-py
 * Multi-rail for TCP sockets
