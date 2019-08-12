@@ -22,6 +22,7 @@ Arm, Austin, TX
 * Active Message Hints
 * Charm++
 * RapidsAI/Dusk
+* RDMA Core
 
 ## Attendees
 - Pavel S
