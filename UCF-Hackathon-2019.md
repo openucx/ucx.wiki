@@ -23,6 +23,7 @@ Arm, Austin, TX
 * Charm++
 * RapidsAI/Dusk
 * RDMA Core
+* SmartNIC
 
 ## Attendees
 - Pavel S
