@@ -20,6 +20,8 @@ Arm, Austin, TX
 * UCX in containers
 * CI and AZP
 * Active Message Hints
+* Charm++
+* RapidsAI/Dusk
 
 ## Attendees
 - Pavel S
