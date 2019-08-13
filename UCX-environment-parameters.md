@@ -9,8 +9,7 @@ More than one transport can be specified, for example: `UCX_TLS=rc,self,sm`.
 <table>
 <tr><td>all</td><td>use all the available transports.</td></tr>
 <tr><td>sm</td><td>all shared memory transports.</td></tr>
-<tr><td>shm</td><td>same as "sm"</td></tr>
-<tr><td>mm</td><td>shared memory transports - without kernel-assisted copy</td></tr>
+<tr><td>shm</td><td>same as "sm".</td></tr>
 <tr><td>ugni</td><td>ugni_rdma and ugni_udt.</td></tr>
 <tr><td>rc</td><td>RC (=reliable connection), and UD (=unreliable datagram) for connection bootstrap.
 <br/>"accelerated" transports are used if possible.</td></tr>
@@ -32,12 +31,12 @@ For example:
 ### Setting the devices to use
 
 In order to specify the devices to use for the run, please use the following environment parameters:  
-* **`UCX_NET_DEVICES`** for specifying the network devices. For example: `mlx5_1:1` , `mlx5_1:1` `GEMINI`  
-* **`UCX_SHM_DEVICES`** for specifying the shared memory devices. For example: `sysv` , `knem`  
-* **`UCX_ACC_DEVICES`** for specifying the acceleration devices. For example: `gpu0`  
+* **`UCX_NET_DEVICES`** for specifying the network devices. For example: `mlx5_1:1` , `mlx5_1:1` `GEMINI`.  
+* **`UCX_SHM_DEVICES`** for specifying the shared memory devices. The only available device is `memory`.  
+* **`UCX_ACC_DEVICES`** for specifying the acceleration devices. For example: `gpu0`.  
 
-The following command line will use the rc_x and mm transports, and their corresponding devices will be mlx5_0:1 and sysv.  
-`mpirun -mca pml ucx -x UCX_TLS=rc_x,mm -x UCX_NET_DEVICES=mlx5_0:1 -x UCX_SHM_DEVICES=sysv ...`
+The following command line will use the rc_x and sysv transports, and their corresponding devices will be mlx5_0:1 and memory.  
+`mpirun -mca pml ucx -x UCX_TLS=rc_x,sysv -x UCX_NET_DEVICES=mlx5_0:1 ...`
 
 This way, for instance, making the choice for the HCA to use doesn't affect the devices used for the shared memory UCTs.
 
