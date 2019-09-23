@@ -1,12 +1,12 @@
 ### UCX Hackathon 2019
 Information about the event can be found [here](https://github.com/openucx/ucx/wiki/UCF-Hackathon-2019) 
 
-### Download and Install latest stable [release v1.6.0](https://github.com/openucx/ucx/releases/download/v1.6.0/ucx-1.6.0.tar.gz)
+### Download and Install latest stable [release v1.6.1](https://github.com/openucx/ucx/releases/download/v1.6.1/ucx-1.6.1.tar.gz)
 
 ```console
-$ wget https://github.com/openucx/ucx/releases/download/v1.6.0/ucx-1.6.0.tar.gz
-$ tar xzf ucx-1.6.0.tar.gz
-$ cd ucx-1.6.0
+$ wget https://github.com/openucx/ucx/releases/download/v1.6.1/ucx-1.6.1.tar.gz
+$ tar xzf ucx-1.6.1.tar.gz
+$ cd ucx-1.6.1
 $ ./contrib/configure-release --prefix=$PWD/install
 $ make -j8 install
 ```
@@ -20,7 +20,7 @@ API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.6/ucx-v1
    [[OpenMPI and OpenSHMEM with UCX|OpenMPI-and-OpenSHMEM-installation-with-UCX]]  
    [[MPICH with UCX|MPICH-Installation-with-UCX]]
 
-### Release schedule 
+### Major Release schedule 
 
    * v1.6.0 - ~~April~~ ~~June~~ ~~July '19~~ Done
    * v1.7.0 - August '19
