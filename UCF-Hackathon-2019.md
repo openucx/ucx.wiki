@@ -5,7 +5,8 @@ December 9-12.
 * 12 (only morning session)   
 
 ## Location
-Arm, Austin, TX
+ARM, Inc  
+5707 Southwest Pkwy #100, Austin, TX 78735
 
 ## Agenda (draft)
 * Proposal for collective operations API and implementation overview (Alex)
