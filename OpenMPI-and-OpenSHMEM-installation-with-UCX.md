@@ -104,3 +104,10 @@ master
 |OpenMPI/OSHMEM   	| [4.0](https://www.open-mpi.org/software/ompi/v4.0/) and above 	|
 |MPICH   		| [Latest](https://github.com/pmodels/mpich/archive/master.zip)  		|
 
+# Running on Cray systems with Aries and Gemini interconnect
+In order to run UCX on Cray systems a user has explicitly enabled UCX unified mode: `UCX_UNIFIED_MODE=1.`
+For example:
+```
+$ mpirun -np 2 -mca pml ucx --mca btl ^vader,tcp,openib,uct -x UCX_UNIFIED_MODE=1 ./app
+```
+
