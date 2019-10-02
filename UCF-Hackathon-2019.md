@@ -12,11 +12,9 @@ ARM, Inc
 * Proposal for collective operations API and implementation overview (Alex)
 * Hi1620 - hw-specific code in UCX (Alex)
 * GPU  
-  * HCA affinity  
-  * Pipelining protocols 
-    * Pipelining for managed memory over CUDA IPC 
-  * CUDA IPC (GPU Direct P2P)
-* UCX-py
+  * HCA affinity
+* Multi-socket UCT TCP for AWS/GCP
+* UCX-py (tentative)
 * Multi-rail for TCP sockets
 * UCX in containers
 * CI and AZP
