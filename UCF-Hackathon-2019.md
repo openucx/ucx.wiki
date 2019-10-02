@@ -13,7 +13,7 @@ ARM, Inc
 * Hi1620 - hw-specific code in UCX (Alex)
 * GPU  
   * HCA affinity
-* Multi-socket UCT TCP for AWS/GCP
+  * Pipelined transfers within the node (tentative)
 * UCX-py (tentative)
 * Multi-rail for TCP sockets
 * UCX in containers
