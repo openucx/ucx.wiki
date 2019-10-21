@@ -1,3 +1,6 @@
+## Disclosure
+You are registering for an open public standards setting discussion and development meeting of UCF.  The discussions that take place during this meeting are intended to be open to the general public and all work product derived therefrom shall be made widely and freely available to the public.  All information including exchange of technical information shall take place during open sessions of this meeting and UCF will not sponsor or support any private working group, standards setting or development sessions that may take place during this meeting.  Your participation in any non-public interactions or settings during this meeting are outside the scope of UCF's intended open-public meeting format.  
+
 ## Dates
 December 9-12. 
 * 9 (Only afternoon session)  
