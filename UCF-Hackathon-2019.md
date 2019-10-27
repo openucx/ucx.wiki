@@ -24,11 +24,13 @@ ARM, Inc
 * Multi-rail for TCP sockets
 * UCX in containers
 * CI and AZP
-* Active Message Hints
-* Charm++
+* UCP request API
+* UCP active message API
+* Charm++ (Mellanox)
 * RapidsAI/Dusk
 * RDMA Core
 * SmartNIC
+* SparkUCX (Mellanox)
 
 ## Attendees
 - Pavel S
