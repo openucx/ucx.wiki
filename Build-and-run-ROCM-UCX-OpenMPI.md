@@ -1,15 +1,49 @@
 ## Preparation
 
-### Device
-Must be LargeBar feature enabled AMD GPU, like MI server cards:
+### Device 
+The LargeBar feature must be enabled on the AMD GPU, like the AMD Radeon Instinct (MI series) of the GPU cards:
+* https://www.amd.com/en/graphics/servers-radeon-instinct-mi
 
-https://www.amd.com/en/graphics/servers-radeon-instinct-mi
+The physical address of all system memory and PCI exported GPU device memory must be under (1<<44) for GFX9 GPUs like Vega10 (MI25) and Vega20 (MI50 or MI60). This can be set in the system BIOS according to this page:
+* https://rocm.github.io/ROCmPCIeFeatures.html#bar-memory-overview
 
-And the physical address of all system memory and PCI exported GPU device memory must be under (1<<44) for GFX9 GPUs like Vega10 (MI25) and Vega20 (MI60). This can be set in system BIOS.
+You can use the code below as a sanity check for BAR setting. If the Large BAR is not enabled, running this example would cause a segmentation fault. The setting is usually enabled in the BIOS. If it is not set up correctly, segmentation fault in ROCm UCT would show up in UCX (or when UCX is used in Open MPI).
+```
+#include <stdio.h>
+#include "hip/hip_runtime.h"
+
+int main(int argc, char ** argv) {
+  int * buf;
+  hipMalloc((void**)& buf, 100);
+  printf("address buf %p \n", buf)
+  printf("Buf[0] = %d\n", buf[0]);
+  buf[0] =1;
+  printf("Buf[0] = %d\n", buf[0]);
+  return 0;
+}
+```
+
+Compile the check_large_bar.c example:
+```
+$ gcc $(/opt/rocm/bin/hipconfig --cpp_config) -L/opt/rocm/lib/ -lhip_hcc check_large_bar.c -o check_large_bar 
+```
+
+For example, output on a system without LargeBar issue:
+```
+$ ./check_large_bar
+address buf 0x14642b400000
+Buf[0] = -1094795586
+Buf[0] = 1
+```
+For example, output on a system with BIOS that is not set up for LargeBar:
+```
+$ ./check_large_bar
+address buf 0x7efa41c00000
+Segmentation fault
+```
 
 ### Install ROCM
 Install instruction is here:
-
 https://rocm.github.io/ROCmInstall.html
 
 ## Build
@@ -83,6 +117,3 @@ WARNING: There was an error initializing an OpenFabrics device.
 rc_iface.c:778  UCX  ERROR error modifying QP to RTR: Invalid argument
 ```
 you are running on GID-based multi-host setup, try again with `UCX_IB_ADDR_TYPE=ib_global`.
-
-## Reference
-* https://rocm.github.io/ROCmPCIeFeatures.html#bar-memory-overview
