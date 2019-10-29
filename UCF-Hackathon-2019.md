@@ -27,10 +27,13 @@ ARM, Inc
 * UCP request API
 * UCP active message API
 * Charm++ (Mellanox)
+* Support for different memory types (Mellanox)
 * RapidsAI/Dusk
 * RDMA Core
 * SmartNIC
 * SparkUCX (Mellanox)
+* Release procedure
+* Documentation for users
 
 ## Attendees
 - Pavel S
