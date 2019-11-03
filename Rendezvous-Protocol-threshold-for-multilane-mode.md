@@ -29,7 +29,7 @@ RNDV AM protocol (zcopy):
 1. Registration on sender size (rndv reg cost + size * rndv reg grow)
 2. RTS (rndv latency + rndv overhead)
 3. RTR (rndv latency + rndv overhead)
-4. Transfer (size/bw rndv latency + rndv overhead + rndv latency)
+4. Transfer (size/bw + rndv latency + rndv overhead + rndv latency)
 
 	_*AM:rtime=d(rcost + size &bull; rgro + 4rlat + 3rover + <sup>size</sup>&frasl;<sub>rbw</sub>)*_
 
@@ -37,7 +37,7 @@ RNDV RMA protocol (get):
 1. Registration on sender size (rndv reg cost + size * rndv reg grow)
 2. RTS (rndv latency + rndv overhead)
 3. Registration on receiver size (rndv reg cost + size * rndv reg grow)
-4. Transfer (rndv latency + rndv overhead + rndv latency)
+4. Transfer (size/bw + rndv latency + rndv overhead + rndv latency)
 5. ACK (rndv latency + rndv overhead)
 
 	_*RMA:rtime=d(2(rcost + size &bull; rgro) + 4rlat + 3rover + <sup>size</sup>&frasl;<sub>rbw</sub>)*_ 
