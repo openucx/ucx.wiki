@@ -59,7 +59,7 @@ _<p>size(egro + <sup>1</sup>&frasl;<sub>ebw</sub>) + ecost + eover = size &bull;
 _<p>size(egro + <sup>1</sup>&frasl;<sub>ebw</sub>) - size &bull; d(rgro(1 + rrc) + <sup>1</sup>&frasl;<sub>rbw</sub>)
  = d(rcost(1 + rrc) + 4rlat + 3rover) - ecost - eover</p>_
 
-_<p>size(egro + <sup>1</sup>&frasl;<sub>ebw</sub> - d(rgro(1 + rrc) + <sup>1</sup>&frasl;<sub>rbw</sub>) = d(rcost(1 + rrc) + 4rlat + 3rover) - ecost - eover</p>_
+_<p>size(egro + <sup>1</sup>&frasl;<sub>ebw</sub> - d(rgro(1 + rrc) + <sup>1</sup>&frasl;<sub>rbw</sub>)) = d(rcost(1 + rrc) + 4rlat + 3rover) - ecost - eover</p>_
 
 _<p>size = <sup>d(rcost(1 + rrc) + 4rlat + 3rover) - ecost - eover</sup>&frasl;<sub>egro + <sup>1</sup>&frasl;<sub>ebw</sub> - d(rgro(1 + rrc) + <sup>1</sup>&frasl;<sub>rbw</sub>)</sub></p>_
 
