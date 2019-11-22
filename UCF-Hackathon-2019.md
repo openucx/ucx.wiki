@@ -20,7 +20,7 @@ ARM, Inc
 * GPU  
   * HCA affinity
   * Pipelined transfers within the node (tentative)
-* UCX-py (tentative)
+    * am_zcopy-based pipeline for CUDA-IPC path
 * Multi-rail for TCP sockets
 * UCX in containers
 * CI and AZP
@@ -28,7 +28,7 @@ ARM, Inc
 * UCP active message API
 * Charm++ (Mellanox)
 * Support for different memory types (Mellanox)
-* RapidsAI/Dusk
+* RapidsAI/Dask
 * RDMA Core
 * SmartNIC
 * SparkUCX (Mellanox)
