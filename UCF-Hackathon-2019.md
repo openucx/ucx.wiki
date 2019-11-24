@@ -15,26 +15,27 @@ ARM, Inc
 5707 Southwest Pkwy #100, Austin, TX 78735
 
 ## Agenda (draft)
-* Proposal for collective operations API and implementation overview (Alex)
-* Hi1620 - hw-specific code in UCX (Alex)
-* GPU  
-  * HCA affinity
-  * Pipelined transfers within the node (tentative)
-    * am_zcopy-based pipeline for CUDA-IPC path
-* Multi-rail for TCP sockets
-* UCX in containers
-* CI and AZP
-* UCP request API
-* UCP active message API
-* Charm++ (Mellanox)
-* Support for different memory types (Mellanox)
-* RapidsAI/Dask
-* RDMA Core
-* SmartNIC
-* SparkUCX (Mellanox)
-* Release procedure
-* Documentation for users
-
+| Topic | Owner | Time (hrs) |
+|------|-----|-----|
+| Proposal for collective operations API and implementation overview | AlexM | 2 |
+| Hi1620 - hw-specific code in UCX | AlexM | 1 |
+| GPU - HCA affinity | Akshay,Yossi | 2 |
+| Pipelined transfers within the node, am_zcopy for cuda-ipc | Devendar | 1 |
+| Multi-rail for TCP sockets | Nvidia | 1 |
+| UCX in containers | MikhailB | 0.5 |
+| CI and AZP | Yossi,Jason | 0.5 |
+| UCP request API | Mikhail | 1 |
+| UCP active message API | ? | 1 |
+| Charm++ - present work and results | Mikhail | 0.5 |
+| Support for different memory types | Yossi | 1 |
+| RapidsAI/Dask | Akshay | 0.5-1 |
+| RDMA Core | Jason | 1 |
+| SmartNIC | Pasha | 1 |
+| SparkUCX and Java API | Yossi | 1 |
+| Release procedure | Pasha,Yossi | 0.5 |
+| Documentation for users | Pasha | 1 |
+| UCP protocols architecture | Yossi | 1.5 |
+| **Total** || **17.5-18** |
 ## Attendees
 - Pavel S
 - Yossi I
