@@ -21,11 +21,11 @@ ARM, Inc
 | Hi1620 - hw-specific code in UCX | AlexM | 1 |
 | GPU - HCA affinity | Akshay,Yossi | 2 |
 | Pipelined transfers within the node, am_zcopy for cuda-ipc | Devendar | 1 |
-| Multi-rail for TCP sockets | Nvidia | 1 |
+| Multi-rail for TCP sockets | Akshay| 1 |
 | UCX in containers | MikhailB | 0.5 |
 | CI and AZP | Yossi,Jason | 0.5 |
 | UCP request API | Mikhail | 1 |
-| UCP active message API | ? | 1 |
+| UCP active message API | Sameh | 1 |
 | Charm++ - present work and results | Mikhail | 0.5 |
 | Support for different memory types | Yossi | 1 |
 | RapidsAI/Dask | Akshay | 0.5-1 |
