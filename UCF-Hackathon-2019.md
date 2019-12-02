@@ -22,14 +22,14 @@ Arm Austin Lobby - we have two buildings in this area. Lobby/registration will i
 The actual meeting will be in the second building, first floor (Training room C). Feel free to call/email Pavel Shamis. 
 
 ## Agenda
-| Date  | Time         | Topic                         |  Speaker/moderator         |
-|-------|-------------|--------------------------------|------------------|
+| Date  | Time        | Topic                                                              | Speaker/Moderator|
+|-------|-------------|--------------------------------------------------------------------|------------------|
 | Day 1 | 11:30-12:00 | **Registration**                                                   | Pasha/Megan   |
 |       | 12:00-13:00 | **Lunch**                                                          | Training C    |
 |       | 13:00-13:50 | InfiniBand and RDMA recent advances                                | Gilad Shainer |
 |       | 14:00-15:50 | Proposal for collective operations API and implementation overview | Manju/AlexM   |
 |       | 16:00-17:00 | Hardware specific (u-arch) codes in UCX                            | AlexM         | 
-| Day 2 | 08:45-09:00 | *Registration**                                                    | Pasha/Megan   |
+| Day 2 | 08:45-09:00 | **Registration**                                                   | Pasha/Megan   |
 |       | 9:00-9:50   | **Breakfast:** LANL future directions                              | Steve Poole   |
 |       | 10:00-11:00 | GPU Affinity                                                       | Akshay/Yossi  |
 |       | 11:00-12:00 | GPU Affinity                                                       | Akshay/Yossi  |
