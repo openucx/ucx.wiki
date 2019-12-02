@@ -14,35 +14,70 @@ https://forms.gle/mFTkYgDRtp2hPejy8
 ARM, Inc  
 5707 Southwest Pkwy #100, Austin, TX 78735
 
+#### Parking 
+Arm parking next to the office building. You can use any **un-labeled** parking spot.
+
+#### Registration
+Arm Austin Lobby - we have two buildings in this area. Lobby/registration will in the building with Arm logo.
+The actual meeting will be in the second building, first floor (Training room C). Feel free to call/email Pavel Shamis. 
+
 ## Agenda (draft)
-| Topic | Owner | Time (hrs) |
-|------|-----|-----|
-| Proposal for collective operations API and implementation overview | AlexM | 2 |
-| Hi1620 - hw-specific code in UCX | AlexM | 1 |
-| GPU - HCA affinity | Akshay,Yossi | 2 |
-| Pipelined transfers within the node, am_zcopy for cuda-ipc | Devendar | 1 |
-| Multi-rail for TCP sockets | Akshay| 1 |
-| UCX in containers | MikhailB | 0.5 |
-| CI and AZP | Yossi,Jason | 0.5 |
-| UCP request API | Mikhail | 1 |
-| UCP active message API | Sameh | 1 |
-| Charm++ - present work and results | Mikhail | 0.5 |
-| Support for different memory types | Yossi | 1 |
-| RapidsAI/Dask/Joins | Nikolay | 0.5-1 |
-| RDMA Core | Jason | 1 |
-| SmartNIC | Pasha | 1 |
-| SparkUCX and Java API | Yossi | 1 |
-| Release procedure | Pasha,Yossi | 0.5 |
-| Documentation for users | Pasha | 1 |
-| UCP protocols architecture | Yossi | 1.5 |
-| **Total** || **17.5-18** |
-## Attendees
-- Pavel S
-- Yossi I
-- Gilad
-- Steve
-- Sameh
-- Akshay V
-- Nikolay (remote)
-- Devendar
-- Alex M
+| Date  | Time         | Topic                         |  Speaker/moderator         |
+|-------|-------------|--------------------------------|------------------|
+| Day 1 | 11:30-12:00 | **Registration**                                                   | Pasha/Megan   |
+|       | 12:00-13:00 | **Lunch**                                                          | Training C    |
+|       | 13:00-13:50 | InfiniBand and RDMA recent advances                                | Gilad Shainer |
+|       | 14:00-15:50 | Proposal for collective operations API and implementation overview | Manju/AlexM   |
+|       | 16:00-17:00 | Hardware specific (u-arch) codes in UCX                            | AlexM         | 
+| Day 2 | 08:45-09:00 | *Registration**                                                    | Pasha/Megan   |
+|       | 9:00-9:50   | **Breakfast:** LANL future directions                              | Steve Poole   |
+|       | 10:00-11:00 | GPU Affinity                                                       | Akshay/Yossi  |
+|       | 11:00-12:00 | GPU Affinity                                                       | Akshay/Yossi  |
+|       | 12:00-13:00 | *Lunch*                                                            | Training C.   |  
+|       | 13:00-14:00 | Pipelined transfers within the node, am_zcopy for cuda-ipc         | Devender      |
+|       | 14:00-14:50 | RDMA-Core State of the Union                                       | Jason         |
+|       | 15:00-15:30 | UCX containers                                                     | Mikhail.      |
+|       | 15:30-16:00 | CI at Azure                                                        | Jason/Yossi   |
+|       | 16:00-16:30 | Release Procedure                                                  | Yossi/Pasha   |
+|       | 16:30-17:00 | Documentation                                                      | Pasha/Yossi   |
+| Day 3 | 08:45-09:00 | **Registration**                                                   | Pasha/Megan   |
+|       | 09:00-9:50  | **Breakfast:** Charm++ Overview                                    | Nitin         |
+|       | 10:00-10:30 | Charm++ - present work and results                                 | Mikhail       |
+|       | 10:40-12:00 | UCP protocols architecture                                         | Yossi         |
+|       | 11:00-12:00 | **Lunch**                                                          | Training C    |
+|       | 12:00-13:00 | Multi-rail for TCP sockets                                         | Akshay        |  
+|       | 13:00-14:00 | UCP request API                                                    | Mikhail       |
+|       | 14:00-14:50 | UCP active message API                                             | Sameh         |
+|       | 15:00-15:50 | Support for different memory types                                 | Yossi         |
+|       | 16:00-17:00 | RapidsAI/Dask/Joins                                                | Nikolay       |
+| Day 4 | 08:45-09:00 | **Registration**                                                   | Pasha/Megan   |
+|       | 09:00-09:50 | **Breakfast:** SparkUCX and Java API                               | Yossi         |
+|       | 10:00-11:00 | Smartnic                                                           | Pasha         | 
+|       | 11:00-12:00 | Open discussion                                                    | Pasha         | 
+|       | 12:00-13:00 | Lunch and adjourn                                                  | Training C    |
+
+<details>
+  <summary>Original agenda laundry list </summary>
+
+|  Topic                                                      |  Speaker/moderator | Time |
+|-------------------------------------------------------------|--------------------|------|
+| Proposal for collective operations API and implementation overview | AlexM       | 2 |
+| Hi1620 - hw-specific code in UCX                                   | AlexM       | 1 |
+| GPU - HCA affinity                                                 | Akshay,Yossi| 2 |
+| Pipelined transfers within the node, am_zcopy for cuda-ipc         | Devendar    | 1 |
+| Multi-rail for TCP sockets                                         | Akshay      | 1 |
+| UCX in containers                                                  | Mikhail     | 0.5 |
+| CI and AZP                                                         | Yossi,Jason | 0.5 |
+| UCP request API                                                    | Mikhail     | 1 |
+| UCP active message API                                             | Sameh       | 1 |
+| Charm++ - present work and results                                 | Mikhail     | 0.5 |
+| Support for different memory types                                 | Yossi       | 1 |
+| RapidsAI/Dask/Joins                                                | Nikolay     | 1 |
+| RDMA Core                                                          | Jason       | 1 |
+| SmartNIC                                                           | Pasha       | 1 |
+| SparkUCX and Java API                                              | Yossi       | 1 |
+| Release procedure                                                  | Pasha,Yossi | 0.5 |
+| Documentation for users                                            | Pasha       | 0.5  |
+| UCP protocols architecture                                         | Yossi       | 1.5 |
+| **Total**                                                          |             | **17.5-18** |
+</details>
