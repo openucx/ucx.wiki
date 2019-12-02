@@ -33,7 +33,7 @@ The actual meeting will be in the second building, first floor (Training room C)
 |       | 9:00-9:50   | **Breakfast:** LANL future directions                              | Steve Poole   |
 |       | 10:00-11:00 | GPU Affinity                                                       | Akshay/Yossi  |
 |       | 11:00-12:00 | GPU Affinity                                                       | Akshay/Yossi  |
-|       | 12:00-13:00 | *Lunch*                                                            | Training C.   |  
+|       | 12:00-13:00 | **Lunch**                                                          | Training C.   |  
 |       | 13:00-14:00 | Pipelined transfers within the node, am_zcopy for cuda-ipc         | Devender      |
 |       | 14:00-14:50 | RDMA-Core State of the Union                                       | Jason         |
 |       | 15:00-15:30 | UCX containers                                                     | Mikhail.      |
