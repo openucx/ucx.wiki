@@ -38,9 +38,9 @@ The actual meeting will be in the second building, first floor (Training room C)
 |       | 13:00-14:00 | Pipelined transfers within the node, am_zcopy for cuda-ipc         | Devender      |
 |       | 14:00-14:50 | RDMA-Core State of the Union                                       | Jason         |
 |       | 15:00-15:30 | UCX containers                                                     | Mikhail.      |
-|       | 15:30-16:00 | CI at Azure                                                        | Jason/Yossi   |
+|       | 15:30-16:00 | Documentation                                                      | Brent/Pasha   |
 |       | 16:00-16:30 | Release Procedure                                                  | Yossi/Pasha   |
-|       | 16:30-17:00 | Documentation                                                      | Pasha/Yossi   |
+|       | 16:30-17:00 | CI at Azure                                                        | Jason/Yossi   |
 |-------|-------------|--------------------------------------------------------------------|------------------|
 | 11/11 | 08:45-09:00 | **Registration**                                                   | Pasha/Megan   |
 |       | 09:00-9:50  | **Breakfast:** Charm++ Overview                                    | Nitin         |
