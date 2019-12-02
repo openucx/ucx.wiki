@@ -28,7 +28,7 @@ ARM, Inc
 | UCP active message API | Sameh | 1 |
 | Charm++ - present work and results | Mikhail | 0.5 |
 | Support for different memory types | Yossi | 1 |
-| RapidsAI/Dask | Akshay | 0.5-1 |
+| RapidsAI/Dask/Joins | Nikolay | 0.5-1 |
 | RDMA Core | Jason | 1 |
 | SmartNIC | Pasha | 1 |
 | SparkUCX and Java API | Yossi | 1 |
@@ -43,5 +43,6 @@ ARM, Inc
 - Steve
 - Sameh
 - Akshay V
+- Nikolay (remote)
 - Devendar
 - Alex M
