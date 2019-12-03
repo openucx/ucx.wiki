@@ -22,7 +22,7 @@ Arm Austin Lobby - we have two buildings in this area. Lobby/registration will i
 The actual meeting will be in the second building, first floor (Training room C). Feel free to call/email Pavel Shamis. 
 
 #### Step by Step Instructions
-
+![](Arm_map.png)
 
 ## Agenda
 | Date  | Time        | Topic                                                              | Speaker/Moderator|
