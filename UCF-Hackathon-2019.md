@@ -21,6 +21,9 @@ Arm parking next to the office building. You can use any **un-labeled** parking 
 Arm Austin Lobby - we have two buildings in this area. Lobby/registration will in the building with Arm logo.
 The actual meeting will be in the second building, first floor (Training room C). Feel free to call/email Pavel Shamis. 
 
+#### Step by Step Instructions
+
+
 ## Agenda
 | Date  | Time        | Topic                                                              | Speaker/Moderator|
 |-------|-------------|--------------------------------------------------------------------|------------------|
