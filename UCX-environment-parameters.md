@@ -25,6 +25,8 @@ More than one transport can be specified, for example: `UCX_TLS=rc,self,sm`.
 <tr><td>cuda_copy</td><td>Use cu\*Memcpy for host<->cuda device self transfers but also to detect cuda memory</td></tr>
 <tr><td>gdr_copy</td><td>Use GDRcopy library for host<->cuda device self transfers</td></tr>
 <tr><td>cuda_ipc</td><td>Use CUDA-IPC for cuda device<->device transfers over PCIe/NVLINK</td></tr>
+<tr><td>rocm_copy</td><td>Use for host-rocm device transfers</td></tr>
+<tr><td>rocm_ipc</td><td>Use IPC for rocm device-device transfers</td></tr>
 <tr><td>self</td><td>Loopback transport to communicate within the same process</td></tr>
 </table>
  
