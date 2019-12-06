@@ -27,13 +27,13 @@ The actual meeting will be in the second building, first floor (Training room C)
 ## Agenda
 | Date  | Time        | Topic                                                              | Speaker/Moderator|
 |-------|-------------|--------------------------------------------------------------------|------------------|
-| 11/09 | 11:30-12:00 | **Registration**                                                   | Pasha/Megan   |
+| 12/09 | 11:30-12:00 | **Registration**                                                   | Pasha/Megan   |
 |       | 12:00-13:00 | **Lunch**                                                          | Training C    |
 |       | 13:00-13:50 | InfiniBand and RDMA recent advances                                | Gilad Shainer |
 |       | 14:00-15:50 | Proposal for collective operations API and implementation overview | Manju/AlexM   |
 |       | 16:00-17:00 | Hardware specific (u-arch) codes in UCX                            | AlexM         | 
 |-------|-------------|--------------------------------------------------------------------|------------------|
-| 11/10 | 08:45-09:00 | **Registration**                                                   | Pasha/Megan   |
+| 12/10 | 08:45-09:00 | **Registration**                                                   | Pasha/Megan   |
 |       | 9:00-9:50   | **Breakfast:** LANL future directions                              | Steve Poole   |
 |       | 10:00-11:00 | GPU Affinity                                                       | Akshay/Yossi  |
 |       | 11:00-12:00 | GPU Affinity                                                       | Akshay/Yossi  |
@@ -45,7 +45,7 @@ The actual meeting will be in the second building, first floor (Training room C)
 |       | 16:00-16:30 | Release Procedure                                                  | Yossi/Pasha   |
 |       | 16:30-17:00 | CI at Azure                                                        | Jason/Yossi   |
 |-------|-------------|--------------------------------------------------------------------|------------------|
-| 11/11 | 08:45-09:00 | **Registration**                                                   | Pasha/Megan   |
+| 12/11 | 08:45-09:00 | **Registration**                                                   | Pasha/Megan   |
 |       | 09:00-9:50  | **Breakfast:** Charm++ Overview                                    | Nitin         |
 |       | 10:00-10:30 | Charm++ - present work and results                                 | Mikhail       |
 |       | 10:40-12:00 | UCP protocols architecture                                         | Yossi         |
@@ -56,7 +56,7 @@ The actual meeting will be in the second building, first floor (Training room C)
 |       | 15:00-15:50 | Support for different memory types                                 | Yossi         |
 |       | 16:00-17:00 | RapidsAI/Dask/Joins                                                | Nikolay       |
 |-------|-------------|--------------------------------------------------------------------|------------------|
-| 11/12 | 08:45-09:00 | **Registration**                                                   | Pasha/Megan   |
+| 12/12 | 08:45-09:00 | **Registration**                                                   | Pasha/Megan   |
 |       | 09:00-09:50 | **Breakfast:** SparkUCX and Java API                               | Yossi         |
 |       | 10:00-11:00 | Smartnic                                                           | Pasha         | 
 |       | 11:00-12:00 | Open discussion                                                    | Pasha         | 
