@@ -33,7 +33,7 @@ The actual meeting will be in the second building, first floor (Training room C)
 |       | 14:00-15:50 | Proposal for collective operations API and implementation overview | Manju/AlexM   |
 |       | 16:00-17:00 | Hardware specific (u-arch) codes in UCX                            | AlexM         | 
 |-------|-------------|--------------------------------------------------------------------|------------------|
-| 12/10 | 08:45-09:00 | **Registration** Web [Connect](https://meet.lync.com/armh/kelly.lane/BJC7T667?sl=1) or [Skype](https://meet.lync.com/armh/kelly.lane/BJC7T667)                                                   | Pasha/Megan   |
+| 12/10 | 08:45-09:00 | **Registration** Join over Web [Connect](https://meet.lync.com/armh/kelly.lane/BJC7T667?sl=1) or [Skype](https://meet.lync.com/armh/kelly.lane/BJC7T667)                                                   | Pasha/Megan   |
 |       | 9:00-9:50   | **Breakfast:** LANL future directions                              | Steve Poole   |
 |       | 10:00-11:00 | GPU Affinity                                                       | Akshay/Yossi  |
 |       | 11:00-12:00 | GPU Affinity                                                       | Akshay/Yossi  |
@@ -45,7 +45,7 @@ The actual meeting will be in the second building, first floor (Training room C)
 |       | 16:00-16:30 | Release Procedure                                                  | Yossi/Pasha   |
 |       | 16:30-17:00 | CI at Azure                                                        | Jason/Yossi   |
 |-------|-------------|--------------------------------------------------------------------|------------------|
-| 12/11 | 08:45-09:00 | **Registration**                                                   | Pasha/Megan   |
+| 12/11 | 08:45-09:00 | **Registration** Join over Web [Connect](https://meet.lync.com/armh/kelly.lane/BJC7T667?sl=1) or [Skype](https://meet.lync.com/armh/kelly.lane/BJC7T667)                                                   | Pasha/Megan   |
 |       | 09:00-9:50  | **Breakfast:** Charm++ Overview                                    | Nitin         |
 |       | 10:00-10:30 | Charm++ - present work and results                                 | Mikhail       |
 |       | 10:40-12:00 | UCP protocols architecture                                         | Yossi         |
@@ -56,7 +56,7 @@ The actual meeting will be in the second building, first floor (Training room C)
 |       | 15:00-15:50 | Support for different memory types                                 | Yossi         |
 |       | 16:00-17:00 | RapidsAI/Dask/Joins                                                | Nikolay       |
 |-------|-------------|--------------------------------------------------------------------|------------------|
-| 12/12 | 08:45-09:00 | **Registration**                                                   | Pasha/Megan   |
+| 12/12 | 08:45-09:00 | **Registration**. Join over Web [Connect](https://meet.lync.com/armh/kelly.lane/BJC7T667?sl=1) or [Skype](https://meet.lync.com/armh/kelly.lane/BJC7T667)                                                   | Pasha/Megan   |
 |       | 09:00-09:50 | **Breakfast:** SparkUCX and Java API                               | Yossi         |
 |       | 10:00-11:00 | Smartnic                                                           | Pasha         | 
 |       | 11:00-12:00 | Open discussion                                                    | Pasha         | 
