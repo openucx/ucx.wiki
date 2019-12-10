@@ -33,7 +33,7 @@ The actual meeting will be in the second building, first floor (Training room C)
 |       | 14:00-15:50 | Proposal for collective operations API and implementation overview | Manju/AlexM   |
 |       | 16:00-17:00 | Hardware specific (u-arch) codes in UCX                            | AlexM         | 
 |-------|-------------|--------------------------------------------------------------------|------------------|
-| 12/10 | 08:45-09:00 | **Registration**                                                   | Pasha/Megan   |
+| 12/10 | 08:45-09:00 | **Registration** Web [Connect](https://meet.lync.com/armh/kelly.lane/BJC7T667?sl=1) or [Skype](https://meet.lync.com/armh/kelly.lane/BJC7T667)                                                   | Pasha/Megan   |
 |       | 9:00-9:50   | **Breakfast:** LANL future directions                              | Steve Poole   |
 |       | 10:00-11:00 | GPU Affinity                                                       | Akshay/Yossi  |
 |       | 11:00-12:00 | GPU Affinity                                                       | Akshay/Yossi  |
