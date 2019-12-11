@@ -65,6 +65,16 @@ Please upload your slides (pdf or pptx) [here](https://www.dropbox.com/request/v
 |       | 11:00-12:00 | Open discussion                                                    | Pasha         | 
 |       | 12:00-13:00 | Lunch and adjourn                                                  | Training C    |
 
+## Action items based on meeting notes
+[#4568](../issues/4568)   
+[#4567](../issues/4567)  
+[#4566](../issues/4566)  
+[#4565](../issues/4565)  
+[#4564](../issues/4564)  
+
+
+
+
 <details>
   <summary>Original agenda laundry list </summary>
 
