@@ -20,13 +20,22 @@ API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.6/ucx-v1
    [[OpenMPI and OpenSHMEM with UCX|OpenMPI-and-OpenSHMEM-installation-with-UCX]]  
    [[MPICH with UCX|MPICH-Installation-with-UCX]]
 
-### Major Release schedule 
+### Major Release schedule 2019
 
    * v1.6.0 - ~~April~~ ~~June~~ ~~July '19~~ Done
    * v1.7.0 - August '19
    * v1.8.0 - December '19
 
    ![](https://github.com/openucx/ucx/wiki/diagrams/annual_release_schedule.png)
+
+### Major Release schedule 2020 (Tentative)
+
+|----------|-----------|-------------|-------------------| 
+| Version  | Branch    | Release     |Tentative Features |
+|----------|-----------|-------------|-------------------| 
+| 1.8.0    | January   | March       | Symbol versions, UCT API freeze |
+| 1.9.0    | May       | July        | Stable Java       |
+| 1.10.0   | September | November    | Stable Python.    |
 
 ### Documentation
    [Slides](http://www.openucx.org/wp-content/uploads/2015/08/UCX_OpenSHMEM_2015.pdf)       
