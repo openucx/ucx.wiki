@@ -68,6 +68,7 @@ Please upload your slides (pdf or pptx) [here](https://www.dropbox.com/request/v
 ## Action items based on meeting notes
 - Follow up with Nathan and Steve on UCT API stabilization / Nathan
 - Follow up with board on intermediate progress with UCG proposal / Pasha / Steve
+- UCP protocols v2 proposal
 - [#4568](../issues/4568)   
 - [#4567](../issues/4567)  
 - [#4566](../issues/4566)  
