@@ -66,6 +66,7 @@ Please upload your slides (pdf or pptx) [here](https://www.dropbox.com/request/v
 |       | 12:00-13:00 | Lunch and adjourn                                                  | Training C    |
 
 ## Action items based on meeting notes
+- Add CLA bot
 - Add requirement for git signatures
 - Jason suggest to distribute rpm and Debian packages
 - Azure CI FAQ for UCX
