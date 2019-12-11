@@ -51,7 +51,7 @@ Please upload your slides (pdf or pptx) [here](https://www.dropbox.com/request/v
 | 12/11 | 08:45-09:00 | **Registration** Join over Web [Connect](https://meet.lync.com/armh/kelly.lane/BJC7T667?sl=1) or [Skype](https://meet.lync.com/armh/kelly.lane/BJC7T667)                                                   | Pasha/Megan   |
 |       | 09:00-9:50  | **Breakfast:** Charm++ Overview                                    | Nitin         |
 |       | 10:00-10:30 | Charm++ - present work and results                                 | Mikhail       |
-|       | 10:40-12:00 | UCP protocols architecture                                         | Yossi         |
+|       | 10:40-12:00 | ~~UCP protocols architecture~~ CI at Azure                         | Yossi         |
 |       | 11:00-12:00 | **Lunch**                                                          | Training C    |
 |       | 12:00-13:00 | Multi-rail for TCP sockets                                         | Akshay        |  
 |       | 13:00-14:00 | UCP request API                                                    | Mikhail       |
