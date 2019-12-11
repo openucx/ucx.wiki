@@ -37,7 +37,7 @@ API changes should including the motivation of the change and a note if it does/
 
 5. Commit your changes: ``` git commit .```
 
-6. Push the changes in your branch (topic/bugfix_123) to your copy gituser/ucx : ```git push origin topic/bugfix_123 ```. If the default upstream for the branch is not defined, add <code> -u </code> flag to the push command. The flag sets default upstream for the branch.
+6. Push the changes in your branch (topic/bugfix_123) to your copy gituser/ucx : ```git push origin topic/bugfix_123```. If the default upstream for the branch is not defined, add <code> -u </code> flag to the push command. The flag sets default upstream for the branch.
 
 7. Submit your change to the openucx/ucx by [opening a pull request](https://help.github.com/articles/using-pull-requests/). After submitting the PR, the code is reviewed by the reviewers/maintainers. Once the 
 reviewers and authors reach an agreement, the author requests the maintainer to 
