@@ -66,6 +66,7 @@ Please upload your slides (pdf or pptx) [here](https://www.dropbox.com/request/v
 |       | 12:00-13:00 | Lunch and adjourn                                                  | Training C    |
 
 ## Action items based on meeting notes
+- EP address bloat - almost 1k today. How we can compress this ? [message pack](https://msgpack.org/index.html) ?
 - Add CLA bot
 - Add requirement for git signatures
 - Jason suggest to distribute rpm and Debian packages
