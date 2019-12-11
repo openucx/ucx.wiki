@@ -30,7 +30,6 @@ API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.6/ucx-v1
 
 ### Major Release schedule 2020 (Tentative)
 
-|----------|-----------|-------------|-------------------| 
 | Version  | Branch    | Release     |Tentative Features |
 |----------|-----------|-------------|-------------------| 
 | 1.8.0    | January   | March       | Symbol versions, UCT API freeze |
