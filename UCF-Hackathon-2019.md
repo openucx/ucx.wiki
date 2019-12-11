@@ -53,7 +53,7 @@ Please upload your slides (pdf or pptx) [here](https://www.dropbox.com/request/v
 |       | 10:00-10:30 | Charm++ - present work and results                                 | Mikhail       |
 |       | 10:40-12:00 | ~~UCP protocols architecture~~ CI at Azure                         | Yossi         |
 |       | 11:00-12:00 | **Lunch**                                                          | Training C    |
-|       | 12:00-13:00 | Multi-rail for TCP sockets                                         | Akshay        |  
+|       | 12:00-13:00 | ~~Multi-rail for TCP sockets~~ Continue GPU protocols discussion   | Akshay        |  
 |       | 13:00-14:00 | UCP request API                                                    | Mikhail       |
 |       | 14:00-14:50 | UCP active message API                                             | Sameh         |
 |       | 15:00-15:50 | Support for different memory types                                 | Yossi         |
