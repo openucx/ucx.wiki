@@ -66,6 +66,7 @@ Please upload your slides (pdf or pptx) [here](https://www.dropbox.com/request/v
 |       | 12:00-13:00 | Lunch and adjourn                                                  | Training C    |
 
 ## Action items based on meeting notes
+- Azure CI FAQ for UCX
 - Charm++ Spack installation has to be update
 - Charm++ API requests, active messages, priorities
 - Follow up with Nathan and Steve on UCT API stabilization / Nathan
