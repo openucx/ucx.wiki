@@ -23,9 +23,8 @@ API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.6/ucx-v1
 ### Major Release schedule 2019
 
    * v1.6.0 - ~~April~~ ~~June~~ ~~July '19~~ Done
-   * v1.7.0 - August '19
-   * v1.8.0 - December '19
-
+   * v1.7.0 - January '19
+   
    ![](https://github.com/openucx/ucx/wiki/diagrams/annual_release_schedule.png)
 
 ### Major Release schedule 2020 (Tentative)
