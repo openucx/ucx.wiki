@@ -1,0 +1,25 @@
+## Topic Areas
+
+The collectives working group focusses on developing collectives’ interfaces for that is flexible, complete, and feature-rich for current and emerging programming models and runtimes.
+ 
+The collectives working group is led by Sameh S Sharkawi (IBM), Alex Margolin (Huawei), and Manjunath Gorentla Venkata (Mellanox).
+
+## Organization and Contact Information
+
+Mailing list: ucx-group@elist.ornl.gov 
+
+Co-chairs : Manjunath Gorentla Venkata, Sameh Sharkwai, Alex Margolin
+
+## Bi-Weekly Meeting Information
+
+Wednesday 2:00-3:00 PM ET
+
+# Telecon Info
+
+https://bluejeans.com/175693063
+
+* Dial: +1.408.740.7256 (United States); +1.888.240.2560 (US Toll Free); or +1.408.317.9253 (Alternate number)
+* To see all numbers - http://bluejeans.com/numbers
+* Enter Conference ID : 175693063 
+
+## Active Topics 
