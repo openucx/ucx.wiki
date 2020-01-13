@@ -23,3 +23,6 @@ https://bluejeans.com/175693063
 * Enter Conference ID : 175693063 
 
 ## Active Topics 
+
+UCC Collectives API
+UCG Collectives 
