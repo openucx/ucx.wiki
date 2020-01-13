@@ -1,6 +1,6 @@
 ## Topic Areas
 
-The collectives working group focusses on developing collectives’ interfaces for that is flexible, complete, and feature-rich for current and emerging programming models and runtimes.
+The collectives working group focusses on developing collectives’ interfaces that is flexible, complete, and feature-rich for current and emerging programming models and runtimes.
  
 The collectives working group is led by Sameh S Sharkawi (IBM), Alex Margolin (Huawei), and Manjunath Gorentla Venkata (Mellanox).
 
