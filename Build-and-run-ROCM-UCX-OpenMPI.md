@@ -15,9 +15,9 @@ You can use the code below as a sanity check for BAR setting. If the Large BAR i
 int main(int argc, char ** argv) {
   int * buf;
   hipMalloc((void**)& buf, 100);
-  printf("address buf %p \n", buf)
+  printf("address buf %p \n", buf);
   printf("Buf[0] = %d\n", buf[0]);
-  buf[0] =1;
+  buf[0] = 1;
   printf("Buf[0] = %d\n", buf[0]);
   return 0;
 }
