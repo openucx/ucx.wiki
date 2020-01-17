@@ -26,3 +26,6 @@ https://bluejeans.com/175693063
 
 * UCC Collectives API
 * UCG Collectives 
+
+## Meeting Minutes
+* [[01-16-2020]]
