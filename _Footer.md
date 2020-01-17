@@ -1,1 +1,1 @@
-UCX - best HPC communication library ever
+UCX - best communication library ever
