@@ -29,3 +29,4 @@ https://bluejeans.com/175693063
 
 ## Meeting Minutes
 * [[01-16-2020]]
+* [[01-22-2020]]
