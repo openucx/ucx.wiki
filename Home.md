@@ -1,16 +1,16 @@
 ### UCX Hackathon 2019
 Information about the event can be found [here](https://github.com/openucx/ucx/wiki/UCF-Hackathon-2019) 
 
-### Download and Install latest stable [release v1.6.1](https://github.com/openucx/ucx/releases/download/v1.6.1/ucx-1.6.1.tar.gz)
+### Download and Install latest stable [release v1.7.0](https://github.com/openucx/ucx/releases/download/v1.7.0/ucx-1.7.0.tar.gz)
 
 ```console
-$ wget https://github.com/openucx/ucx/releases/download/v1.6.1/ucx-1.6.1.tar.gz
-$ tar xzf ucx-1.6.1.tar.gz
-$ cd ucx-1.6.1
+$ wget https://github.com/openucx/ucx/releases/download/v1.7.0/ucx-1.7.0.tar.gz
+$ tar xzf ucx-1.7.0.tar.gz
+$ cd ucx-1.7.0
 $ ./contrib/configure-release --prefix=$PWD/install
 $ make -j8 install
 ```
-API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.6/ucx-v1.6.pdf)  [HTML](http://openucx.github.io/ucx/api/v1.6/html/index.html)  
+API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.7/ucx-v1.7.pdf)  [HTML](http://openucx.github.io/ucx/api/v1.7/html/index.html)  
 
 ### UCX API examples
    https://github.com/openucx/ucx/tree/master/test/examples
