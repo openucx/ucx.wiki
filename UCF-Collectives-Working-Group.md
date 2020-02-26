@@ -25,7 +25,8 @@ https://bluejeans.com/175693063
 ## Active Topics 
 
 * UCC Collectives API
-* UCG Collectives 
+* XUCG Collectives (https://github.com/openucx/xucg)
+* XCCL Collectives (https://github.com/openucx/xccl) 
 
 ## Meeting Minutes
 * [[01-16-2020]]
