@@ -23,7 +23,7 @@ Eager protocol (zcopy):
 1. Registration (eager reg cost + size * eager reg grow)
 2. Transfer (size/bw + eager overhead + eager latency)
 
-	_*EAGER: etime = ecost + size &bull; egro + <sup>size</sup>&frasl;<sub>ebw</sub>+eover*_
+	_*EAGER:etime = ecost + size &bull; egro + <sup>size</sup>&frasl;<sub>ebw</sub>+eover*_
 
 RNDV AM protocol (zcopy):
 1. Registration on sender size (rndv reg cost + size * rndv reg grow)
