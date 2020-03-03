@@ -42,7 +42,7 @@ RNDV RMA protocol (get):
 
 	_*RMA:rtime=d(2(rcost + size &bull; rgro) + 4rlat + 3rover + <sup>size</sup>&frasl;<sub>rbw</sub>)*_ 
 
-To unify RNDV formulas let’s add one more argument: rrc – **r**eceive **r**egistration **c**ost, which is 0 for AM RNDV & 1 for RMA RNDV, then RNDV time may be calculated as:
+To unify RNDV formulas let’s add one more argument: rrc – **r**eceive **r**egistration **c**ost, which is _0_ for AM RNDV and _1_ for RMA RNDV, then RNDV time may be calculated as:
 _*<p>RNDV:rtime=d((1+rrc)(rcost + size &bull; rgro) + 4rlat + 3rover + <sup>size</sup>&frasl;<sub>rbw</sub>)</p>*_
 
 Transformations:
