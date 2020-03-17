@@ -10,9 +10,9 @@ Mailing list: ucx-group@elist.ornl.gov
 
 Co-chairs : Manjunath Gorentla Venkata, Sameh Sharkwai, Alex Margolin
 
-## Bi-Weekly Meeting Information
+## Weekly Meeting Information
 
-Wednesday 2:00-3:00 PM ET
+On Wednesdays alternating between Noon PT and 11:AM PT (starting March 18th, 2020)
 
 # Telecon Info
 
