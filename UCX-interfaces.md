@@ -1,4 +1,4 @@
-### UCP Layer: A primary layer for accessing the UCX’s communication routines.
+### UCP: A primary layer for accessing the UCX’s communication routines.
 
 **Motivation**
 Collective communication operations are typically implemented using point-to-point communication and synchronization routines. In UCC, the collective routines are primarily implemented using UCX's point-to-point, RMA and atomic routines .i.e., UCP interfaces.
