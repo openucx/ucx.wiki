@@ -28,6 +28,9 @@ https://bluejeans.com/175693063
 * XUCG Collectives (https://github.com/openucx/xucg)
 * XCCL Collectives (https://github.com/openucx/xccl) 
 
+## UCC Virtual F2F
+[[Meeting Information]]
+
 ## UCX's Interfaces for UCC 
 [[UCX-interfaces]]
 
