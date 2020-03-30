@@ -41,6 +41,9 @@ $ ./check_large_bar
 address buf 0x7efa41c00000
 Segmentation fault
 ```
+For example, on the Supermicro server (SYS-4029GP-TRT2), we need to change the following BIOS setting to make it work:
+- Go to the BIOS, and look for the "PCIe/PCI/PnP Configuration"
+- modify the "MMIO High Base" from "56T" to "4T"
 
 ### Install ROCM
 Install instruction is here:
