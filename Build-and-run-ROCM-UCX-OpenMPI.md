@@ -25,7 +25,7 @@ int main(int argc, char ** argv) {
 
 Compile the check_large_bar.c example:
 ```
-$ gcc $(/opt/rocm/bin/hipconfig --cpp_config) -L/opt/rocm/lib/ -lhip_hcc check_large_bar.c -o check_large_bar 
+$ hcc $(/opt/rocm/bin/hipconfig --cpp_config) -L/opt/rocm/lib/ -lhip_hcc check_large_bar.c -o check_large_bar 
 ```
 
 For example, output on a system without LargeBar issue:
