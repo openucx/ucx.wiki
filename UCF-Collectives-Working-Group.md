@@ -20,9 +20,9 @@ On Wednesdays alternating between Noon PT and 11:AM PT (starting March 18th, 202
 
 ________________________________________________________________________________ 
 [Join Microsoft Teams Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_Njk0Y2Y5Y2UtZjE5MS00MGI5LTg1ODQtMTIxZDE2MjgzMGQw%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
-+1 425-659-5232   United States, Seattle (Toll) 
-(844) 612-0969   United States (Toll-free) 
-Conference ID: 912 510 508# 
+* +1 425-659-5232   United States, Seattle (Toll) 
+* (844) 612-0969   United States (Toll-free) 
+* Conference ID: 912 510 508# 
 
 ________________________________________________________________________________ 
 ## Active Topics 
