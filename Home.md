@@ -46,5 +46,5 @@ API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.7/ucx-v1
    [[UCF Workshop 2018]]  
    [[Guidance for contributors]]  
    [[UCX Testing Procedure]]  
-   [[Weekly conference call]]  
+   [[Bi-Weekly conference call]]  
    [[Organizations|Participating-organizations]]  
