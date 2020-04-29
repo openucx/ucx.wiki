@@ -4,7 +4,9 @@
 * [Agenda](#agenda)
 * [Telecon Info](#info)
 
+## Registration
 
+Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3ehWZQ4M9Uk07JWbYLLLX97jRztkqAtWVTaSZMkaNQA/viewform?usp=sf_link)
 ## Topics
 (Laundry List)
 - Highlights of UCC API (Review for non-WG participants)
