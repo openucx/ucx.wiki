@@ -1,12 +1,12 @@
 ### UCX Hackathon 2019
 Information about the event can be found [here](https://github.com/openucx/ucx/wiki/UCF-Hackathon-2019) 
 
-### Download and Install latest stable [release v1.7.0](https://github.com/openucx/ucx/releases/download/v1.7.0/ucx-1.7.0.tar.gz)
+### Download and Install latest stable [release v1.8.0](https://github.com/openucx/ucx/releases/download/v1.8.0/ucx-1.8.0.tar.gz)
 
 ```console
-$ wget https://github.com/openucx/ucx/releases/download/v1.7.0/ucx-1.7.0.tar.gz
-$ tar xzf ucx-1.7.0.tar.gz
-$ cd ucx-1.7.0
+$ wget https://github.com/openucx/ucx/releases/download/v1.8.0/ucx-1.8.0.tar.gz
+$ tar xzf ucx-1.8.0.tar.gz
+$ cd ucx-1.8.0
 $ ./contrib/configure-release --prefix=$PWD/install
 $ make -j8 install
 ```
