@@ -24,6 +24,10 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
 - Flesh out UCC.H Header 
 - Unit tests and CI infrastructure
 - Documentation (doxygen ?)
+- Multirail Support 
+- Topology
+- Memory registration 
+- Algorithm selection
 
 ## Agenda
 ### Monday, May 11th, 2020
