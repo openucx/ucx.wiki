@@ -7,29 +7,7 @@
 ## Registration
 
 Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3ehWZQ4M9Uk07JWbYLLLX97jRztkqAtWVTaSZMkaNQA/viewform?usp=sf_link)
-## Topics
-(Laundry List)
-- Kickoff **(Gilad)**
-- Highlights of UCC API (Review for non-WG participants) **(Manju)**
-- OMPI-X / ADAPT **(George Bosilca/Talk)**
-- Requirements from the AI Users/Deep Learning/GPUs **(NVIDIA; All)**
-- API Discussion (Incase not completed in WG)
-  - Library Initialization
-  - Resource Abstraction (Contexts)
-  - Teams API **(Manju; All/Discussion)**
-  - Endpoints **(Manju; All/Discussion)**
-  - Collective Operations **(Manju; All/Discussion)**
-  - Task API **(Manju; All/Discussion)**
-  - _Alternative_ Control-path API (Initialization and communicator creation) **(Alex; All/Discussion)**
-  - _Alternative_ Data-path API (Starting and progressing collectives) **(Alex; All/Discussion)**
-- Component Architecture (Review for non-WG participants)**(Alex/Val/Discussion)**
-- Flesh out UCC.H Header **(All)**
-- Unit tests and CI infrastructure (?)
-- Documentation (doxygen ?)(?)
-- Multirail Support **(Sergey)**
-- Topology-aware collectives **(Sameh/Talk)**
-- Memory registration **(Discussion)**
-- Algorithm selection **(Discussion)**
+
 
 ## Agenda
 ### Monday, May 11th, 2020
@@ -70,3 +48,27 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
 | 7:00 am - 11:00 PT | |
+
+## Topics
+(Laundry List)
+- Kickoff **(Gilad)**
+- Highlights of UCC API (Review for non-WG participants) **(Manju)**
+- OMPI-X / ADAPT **(George Bosilca/Talk)**
+- Requirements from the AI Users/Deep Learning/GPUs **(NVIDIA; All)**
+- API Discussion (Incase not completed in WG)
+  - Library Initialization
+  - Resource Abstraction (Contexts)
+  - Teams API **(Manju; All/Discussion)**
+  - Endpoints **(Manju; All/Discussion)**
+  - Collective Operations **(Manju; All/Discussion)**
+  - Task API **(Manju; All/Discussion)**
+  - _Alternative_ Control-path API (Initialization and communicator creation) **(Alex; All/Discussion)**
+  - _Alternative_ Data-path API (Starting and progressing collectives) **(Alex; All/Discussion)**
+- Component Architecture (Review for non-WG participants)**(Alex/Val/Discussion)**
+- Flesh out UCC.H Header **(All)**
+- Unit tests and CI infrastructure (?)
+- Documentation (doxygen ?)(?)
+- Multirail Support **(Sergey)**
+- Topology-aware collectives **(Sameh/Talk)**
+- Memory registration **(Discussion)**
+- Algorithm selection **(Discussion)**
