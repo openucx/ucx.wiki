@@ -20,7 +20,8 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
   - Endpoints **(Manju; All/Discussion)**
   - Collective Operations **(Manju; All/Discussion)**
   - Task API **(Manju; All/Discussion)**
-  - Plan API **(Alex; All/Discussion)**
+  - _Alternative_ Control-path API (Initialization and communicator creation) **(Alex; All/Discussion)**
+  - _Alternative_ Data-path API (Starting and progressing collectives) **(Alex; All/Discussion)**
 - Component Architecture (Review for non-WG participants)**(Alex/Val/Discussion)**
 - Flesh out UCC.H Header **(All)**
 - Unit tests and CI infrastructure (?)
