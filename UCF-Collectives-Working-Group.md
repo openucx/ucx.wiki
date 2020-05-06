@@ -28,7 +28,7 @@ ______________________________________________________________________________
 * XCCL Collectives (https://github.com/openucx/xccl) 
 
 ## UCC Virtual F2F (May 11-13th, 18-19th)
-[[Meeting Information]]
+[[UCC Virtual F2F-Meeting Information]]
 
 ## UCX's Interfaces for UCC 
 [[UCX-interfaces]]
