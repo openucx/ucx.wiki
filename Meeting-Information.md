@@ -9,25 +9,25 @@
 Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3ehWZQ4M9Uk07JWbYLLLX97jRztkqAtWVTaSZMkaNQA/viewform?usp=sf_link)
 ## Topics
 (Laundry List)
-- Highlights of UCC API (Review for non-WG participants)
-- Requirements from the HPC Users
-- Requirements from the AI Users
+- Highlights of UCC API (Review for non-WG participants) **(Manju)**
+- OMPI-X / ADAPT **(George Bosilca/Talk)**
+- Requirements from the AI Users/Deep Learning/GPUs **(NVIDIA; All)**
 - API Discussion (Incase not completed in WG)
   - Library Initialization
   - Resource Abstraction (Contexts)
-  - Teams API
-  - Endpoints 
-  - Collective Operations 
-  - Task API 
-  - Plan API
-- Component Architecture (Review for non-WG participants)
-- Flesh out UCC.H Header 
-- Unit tests and CI infrastructure
-- Documentation (doxygen ?)
-- Multirail Support 
-- Topology-aware collectives
-- Memory registration 
-- Algorithm selection
+  - Teams API **(Manju; All/Discussion)**
+  - Endpoints **(Manju; All/Discussion)**
+  - Collective Operations **(Manju; All/Discussion)**
+  - Task API **(Manju; All/Discussion)**
+  - Plan API **(Alex; All/Discussion)**
+- Component Architecture (Review for non-WG participants)**(Alex/Val)**
+- Flesh out UCC.H Header **(All)**
+- Unit tests and CI infrastructure (?)
+- Documentation (doxygen ?)(?)
+- Multirail Support **(Sergey)**
+- Topology-aware collectives **(Sameh/Talk)**
+- Memory registration **(Discussion)**
+- Algorithm selection **(Discussion)**
 
 ## Agenda
 ### Monday, May 11th, 2020
