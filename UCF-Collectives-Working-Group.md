@@ -16,10 +16,10 @@ On Wednesdays alternating between Noon PT and 11:AM PT (starting March 18th, 202
 
 # Telecon Info
 
-[Join Microsoft Teams Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZjE4Yjc5NjMtYjM5OS00NjdhLTk5YTUtOGEwOTkzNDA3ODA2%40thread.v2/0?context=%7b%22Tid%22%3a%2243083d15-7273-40c1-b7db-39efd9ccc17a%22%2c%22Oid%22%3a%222bdb8cd3-8339-409a-810f-b468be64e0f2%22%7d)
+[Join Microsoft Teams Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MDY2ODY2YWUtYzRhZS00NmFjLTgxNmQtN2I3MDIyZTI2YTc3%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
 * +1 425-659-5232   United States, Seattle (Toll) 
 * (844) 612-0969   United States (Toll-free) 
-* Conference ID: # 
+* Conference ID: 565 212 505# 
 ______________________________________________________________________________ 
 ## Active Topics 
 
