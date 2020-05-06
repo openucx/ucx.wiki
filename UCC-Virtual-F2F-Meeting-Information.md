@@ -21,7 +21,7 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
   - Collective Operations **(Manju; All/Discussion)**
   - Task API **(Manju; All/Discussion)**
   - Plan API **(Alex; All/Discussion)**
-- Component Architecture (Review for non-WG participants)**(Alex/Val/Talk)**
+- Component Architecture (Review for non-WG participants)**(Alex/Val/Discussion)**
 - Flesh out UCC.H Header **(All)**
 - Unit tests and CI infrastructure (?)
 - Documentation (doxygen ?)(?)
