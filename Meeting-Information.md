@@ -25,7 +25,7 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
 - Unit tests and CI infrastructure
 - Documentation (doxygen ?)
 - Multirail Support 
-- Topology
+- Topology-aware collectives
 - Memory registration 
 - Algorithm selection
 
