@@ -9,6 +9,7 @@
 Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3ehWZQ4M9Uk07JWbYLLLX97jRztkqAtWVTaSZMkaNQA/viewform?usp=sf_link)
 ## Topics
 (Laundry List)
+- Kickoff (Gilad)
 - Highlights of UCC API (Review for non-WG participants) **(Manju)**
 - OMPI-X / ADAPT **(George Bosilca/Talk)**
 - Requirements from the AI Users/Deep Learning/GPUs **(NVIDIA; All)**
