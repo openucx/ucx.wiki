@@ -42,7 +42,12 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
 | 7:00 am - 7:45 PT |OMPI-X / ADAPT **(George Bosilca/Talk)**  |
-| 7:45 - 9:00 PT | Component Architecture (Review for non-WG participants)**(Alex/Val/Discussion)** |
+| 7:45 - 9:00 PT | 
+* Component Architecture (Review for non-WG participants)**(Alex/Val/Discussion)** 
+* Algorithm selection
+* Memory registration
+* Multirail support
+|
 
 ### Tuesday, May 19th, 2020
 
