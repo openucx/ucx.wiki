@@ -14,20 +14,19 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
 
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
-| 7:00 am - 7:30 PT | Kickoff and Opening Remarks (Gilad) |
-| 7:30 - 8:15 PT | Highlights of UCC API (Review) (Manju) |
+| 7:00 am - 7:30 PT | Kickoff and Opening Remarks **(Gilad Shainer)** |
+| 7:30 - 8:15 PT | Highlights of UCC API (Review) **(Manju)** |
 | 8:15 - 8:30 AM PT | Break |
-| 8:30 - 9:30 AM PT | Teams API (Manju; All/Discussion) |
+| 8:30 - 9:30 AM PT | Teams API **(Manju; All/Discussion**) |
 | 9:15 - 9:30 AM PT | Break |
-| 9:30 - 11:00 AM PT | Endpoints / Collective Operations (Manju; All/Discussion) |
+| 9:30 - 11:00 AM PT | Endpoints / Collective Operations **(Manju; All/Discussion**) |
 
 ### Tuesday, May 12th, 2020
 
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
-| 7:00 am - 7:45 PT | Topology Aware Collectives (Sameh) |
-| 7:45 - 9:00 PT | Task API Discussion  |
-| 9:15 - 11:00 PT | Plan API Discussion  |
+| 7:00 am - 7:45 PT | Topology Aware Collectives **(Sameh)** |
+| 7:45 - 11:00 PT | Task and Plan API Discussion  |
 
 ### Wednesday, May 13th, 2020
 
