@@ -26,8 +26,8 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
 | 7:00 am - 7:45 PT | Topology Aware Collectives (Sameh) |
-| 7:45 - 9:00 PT | API Discussion  |
-| 9:15 - 11:00 PT | API Discussion  |
+| 7:45 - 9:00 PT | Task API Discussion  |
+| 9:15 - 11:00 PT | Plan API Discussion  |
 
 ### Wednesday, May 13th, 2020
 
