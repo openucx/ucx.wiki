@@ -2,6 +2,9 @@
 * [Registration](#registration)
 * [Topics](#topics)
 * [Agenda](#agenda)
+    * [Monday May 11th](#Monday,)
+    * [Tuesday May 12th](#Tuesday,)
+    * [Wednesday May 13th](#Wednesday,)
 * [Telecon Info](#info)
 
 ## Registration
@@ -11,10 +14,14 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
 
 ## Agenda
 ### Monday, May 11th, 2020
+* [Join the Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZmEwMjJjYjUtYjYzMC00OTgyLWJlNTItODhhOWY3NmUwZjEx%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
+* +1 425-659-5232   United States, Seattle (Toll) 
+* (844) 612-0969   United States (Toll-free) 
+* Conference ID: 650 055 930#  
 
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
-| 7:00 am - 7:30 PT | Kickoff and Opening Remarks **(Gilad Shainer)** |
+| 7:00 am - 7:30 PT | Kickoff and Opening Remarks **(Gilad Shainer)** | 
 | 7:30 - 8:15 PT | Highlights of UCC API (Review) **(Manju)** |
 | 8:15 - 8:30 AM PT | Break |
 | 8:30 - 9:30 AM PT | Teams API **(Manju; All/Discussion**) |
@@ -22,6 +29,10 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
 | 9:30 - 11:00 AM PT | Endpoints / Collective Operations **(Manju; All/Discussion**) |
 
 ### Tuesday, May 12th, 2020
+* [Join the Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MzBkODlmMTEtMmY5NS00ZDgyLTk5MzYtZGZlZjY5MWRjMTgx%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
+* +1 425-659-5232   United States, Seattle (Toll) 
+* (844) 612-0969   United States (Toll-free) 
+* Conference ID: 997 771 404# 
 
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
@@ -29,6 +40,10 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
 | 7:45 - 11:00 PT | Task and Plan API Discussion  |
 
 ### Wednesday, May 13th, 2020
+* [Join the Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YjViYjRiMjQtYTI4My00NjQ0LWJjODAtZTgwYjQ5ODJlOTEw%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
+* +1 425-659-5232   United States, Seattle (Toll) 
+* (844) 612-0969   United States (Toll-free) 
+* Conference ID: 874 275 202# 
 
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
@@ -48,6 +63,7 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
 | 7:00 am - 11:00 PT |  |
+
 
 ## Topics
 (Laundry List)
