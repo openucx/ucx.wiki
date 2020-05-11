@@ -3,6 +3,7 @@
 * [Topics](#topics)
 * [Agenda](#agenda)
    * [Monday May11th](#Day1)
+     * [Notes](Day_1_Notes)
    * [Tuesday May12th](#Day2)
    * [Wednesday May13th](#Day3)
    * [Monday May18th](#Day4)
@@ -15,14 +16,9 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
 
 
 ## Agenda
-#### Day1
+#### Day1 
+Meeting Notes
 ### Monday, May 11th, 2020
-
-* [Join the Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_ZmEwMjJjYjUtYjYzMC00OTgyLWJlNTItODhhOWY3NmUwZjEx%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
-* +1 425-659-5232   United States, Seattle (Toll) 
-* (844) 612-0969   United States (Toll-free) 
-* Conference ID: 650 055 930#  
-
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
 | 7:00 am - 7:30 PT | Kickoff and Opening Remarks **(Gilad Shainer)** | 
@@ -31,6 +27,48 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
 | 8:30 - 9:30 AM PT | Teams API **(Manju; All/Discussion**) |
 | 9:30 - 9:45 AM PT | Break |
 | 9:45 - 11:00 AM PT | Endpoints / Collective Operations **(Manju; All/Discussion**) |
+
+#### Day_1_Notes
+#### Participants
+* Manjunath Gorentla Venkata
+* Alex Margolin  
+* Sergey Lebedev  
+* Valentin Petrov 
+* Rami Nudelman 
+* Baker, Matthew
+* Tony 
+*  Gilad Shainer 
+* James S Dinan . 
+* Chambreau, Chris  
+* Gil Bloch 
+* Dmitry Gladkov  
+* Arturo 
+* Pavel Shamis
+* Ravi, Naveen 
+* Raffenetti, Kenneth J. 
+* Akshay Venkatesh 
+
+#### Discussion
+* Initialization
+  * Have a flexible infrastructure for initialization and selection of library functionality
+  * Discuss final options during component arch discussion
+  * UCC config interface to follow UCS config. 
+  * Rename ucc_config to ucc_params to reflect UCX style
+   
+* Context
+  * Do we need sync model config on the context create ?
+    * Yes for enabling RDMA based implementations
+    * The drawback - might have to create more contexts (sync and non-sync)
+      * Yes, might require multiple objects but not necessarily multiple resources
+      * Explore explicit device abstraction and ability to express affinity and propose to the WG group
+
+* Team Creation
+  * Need to revisit endpoints (as this seems to be implementation specific) after presentation from Alex
+  * Can we hide endpoint from interface and enable agnostic way of creating teams
+
+* Collective Operations
+  * Need to define the mapping of programming model (src, dst) to UCC (src, dst) for cases like MPI broadcast, which has only set of buffers.
+  * Is there a need for multiple outstanding persistent collective operations of same type ? No use case yet.
 
 #### Day2
 ### Tuesday, May 12th, 2020
