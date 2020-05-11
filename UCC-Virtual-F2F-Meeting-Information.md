@@ -42,7 +42,10 @@ Please fill in the form [here](https://docs.google.com/forms/d/e/1FAIpQLSfkfVW3e
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
 | 7:00 am - 7:45 PT | Topology Aware Collectives **(Sameh)** |
-| 7:45 - 11:00 PT | Task and Plan API Discussion  |
+| 7:45 - 8:00 AM PT | Break |
+| 8:00 am - 8:45 PT | Collectives API - _the Reactive alternative_ **(Alex)** |
+| 8:45 - 9:00 AM PT | Break |
+| 9:00 - 11:00 PT | Task and Plan API Discussion  |
 
 #### Day3
 ### Wednesday, May 13th, 2020
