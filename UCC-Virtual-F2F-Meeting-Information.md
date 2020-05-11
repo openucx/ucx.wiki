@@ -3,7 +3,7 @@
 * [Topics](#topics)
 * [Agenda](#agenda)
    * [Monday May11th](#Day1)
-     * [Notes](Day_1_Notes)
+     * [Notes](#Day_1_Notes)
    * [Tuesday May12th](#Day2)
    * [Wednesday May13th](#Day3)
    * [Monday May18th](#Day4)
