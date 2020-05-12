@@ -5,6 +5,7 @@
    * [Monday May11th](#Day1)
      * [Notes](#Day_1_Notes)
    * [Tuesday May12th](#Day2)
+     * [Notes](#Day_2_Notes)
    * [Wednesday May13th](#Day3)
    * [Monday May18th](#Day4)
    * [Tuesday May19th](#Day5)
@@ -71,12 +72,6 @@ Meeting Notes
   * Is there a need for multiple outstanding persistent collective operations of same type ? No use case yet.
 
 #### Day2
-### Tuesday, May 12th, 2020
-* [Join the Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MzBkODlmMTEtMmY5NS00ZDgyLTk5MzYtZGZlZjY5MWRjMTgx%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
-* +1 425-659-5232   United States, Seattle (Toll) 
-* (844) 612-0969   United States (Toll-free) 
-* Conference ID: 997 771 404# 
-
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
 | 7:00 am - 7:45 PT | Topology Aware Collectives **(Sameh)** |
@@ -84,6 +79,61 @@ Meeting Notes
 | 8:00 am - 8:45 PT | Collectives API - _the Reactive alternative_ **(Alex)** |
 | 8:45 - 9:00 AM PT | Break |
 | 9:00 - 11:00 PT | Task and Plan API Discussion  |
+
+#### Day_2_Notes
+* Manjunath Gorentla Venkata
+* Richard Graham 
+* Sameh 
+* Gil Bloch  
+* Ravi, Naveen 
+* Alex Margolin 
+* Tony 
+* Raffenetti, Kenneth J.
+* Sergey Lebedev
+* Rami Nudelman 
+* Arturo
+* James Dinan
+* Pavel Shamis
+* Geoffroy 
+* Valentine Petrov
+
+
+#### Topology aware collectives
+WG to sync with Sameh (IBM) about topology definition as we abstract topology, device, and affinity
+#### Multiple-level API ?
+Option 1: Standardize ucc and ucc_mpi interfaces
+Option 2: Standardize only ucc interfaces
+ 
+Discussion on UCC base, UCC MPI
+* For now focus on UCC base and continue the discussion on UCC MPI in the working group 
+* Option for UCC MPI (driver) - provide as a part of UCC project (example contrib directory) 
+* (Alex correct this if needed)
+
+#### Task API
+Task API is use-full (feedback from the WG)
+* To be considered for a later version of API (not the first version)
+* It is useful to address the use-cases that include 
+  * computation + communication
+  * Pipelined protocols
+  * provide a use case for bundled collectives
+  * Propose Task API to the working group
+ 
+
+#### Topology Information
+What topology information to abstract and what to pass? 
+* Capture distance between various processes/threads that forms the team/groups
+* Capture distance between context (resource) and devices (GPU/CPU)
+* Where to pass this information team creation or init?
+* AI for the working group: Propose an API that covers the above requirements
+
+
+#### Endpoints
+* Endpoint in UCC is member_index in UCG
+* Move the endpoint to the team_config structure
+* Make endpoint an input 
+* If no input is provided the library will create the endpoints and it will be available via get_attrib interface
+
+
 
 #### Day3
 ### Wednesday, May 13th, 2020
@@ -94,11 +144,11 @@ Meeting Notes
 
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
-| 7:00 am - 8:00 PT | GPUs/DL (TBD) |
+| 7:00 am - 8:00 PT | GPUs/DL (NVIDIA/IBM/All) |
 | 8:00 - 8:45 PT | Multirail Discussion (Sergey;All)|
 | 8:45 - 9:00 PT | Break|
 | 9:00 - 9:30 PT | Algorithm Selection Models (All) |
-| 9:45 - 11:00 PT | Document on differences and converge |
+| 9:45 - 11:00 PT | Document on differences and plan to converge |
 
 #### Day4
 ### Monday, May 18th, 2020
