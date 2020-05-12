@@ -94,9 +94,11 @@ Meeting Notes
 
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
-| 7:00 am - 7:45 PT | GPUs/DL (TBD) |
-| 7:45 - 9:00 PT | API Discussion  |
-| 9:15 - 11:00 PT | API Discussion  |
+| 7:00 am - 8:00 PT | GPUs/DL (TBD) |
+| 8:00 - 8:45 PT | Multirail Discussion (Sergey;All)|
+| 8:45 - 9:00 PT | Break|
+| 9:00 - 9:30 PT | Algorithm Selection Models (All) |
+| 9:45 - 11:00 PT | Document on differences and converge |
 
 #### Day4
 ### Monday, May 18th, 2020
