@@ -153,6 +153,10 @@ What topology information to abstract and what to pass? 
 
 #### Day4
 ### Monday, May 18th, 2020
+* [Join the Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzEyZDNiYzUtYjVlOS00ODM5LTljZjYtMDJiMDJhY2ExMTRm%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
+* +1 425-659-5232   United States, Seattle (Toll) 
+* (844) 612-0969   United States (Toll-free) 
+* Conference ID:379 429 327#  
 
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
@@ -161,6 +165,10 @@ What topology information to abstract and what to pass? 
 
 #### Day5
 ### Tuesday, May 19th, 2020
+* [Join the Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MGU0Yzg1MmEtMzBlMC00ZTFjLTkyYTAtZGQwZTdmMTZhMzA1%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
+* +1 425-659-5232   United States, Seattle (Toll) 
+* (844) 612-0969   United States (Toll-free) 
+* Conference ID:868 569 033#  
 
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
