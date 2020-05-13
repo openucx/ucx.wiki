@@ -148,7 +148,8 @@ What topology information to abstract and what to pass? 
 | 8:00 - 8:45 PT | Multirail Discussion (Sergey;All)|
 | 8:45 - 9:00 PT | Break|
 | 9:00 - 9:30 PT | Algorithm Selection Models (All) |
-| 9:45 - 11:00 PT | Document on differences and plan to converge |
+| 9:30 - 10:00 PT | Memory registration and Global Symmetric Memory (All) |
+| 10:00 - 11:00 PT | Document on differences and plan to converge |
 
 #### Day4
 ### Monday, May 18th, 2020
