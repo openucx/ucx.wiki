@@ -161,7 +161,11 @@ What topology information to abstract and what to pass? 
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
 | 7:00 am - 7:45 PT |OMPI-X / ADAPT **(George Bosilca/Talk)**  |
-| 7:45 - 9:00 PT | Component Architecture (Review for non-WG participants)**(Alex/Val/Discussion)** / Algorithm Selection / Memory Registration|
+| 7:45 am - 8:00 PT |Break |
+| 8:00 am - 9:30 PT |Component Architecture (Review for non-WG participants)**(Alex/Val/Discussion)** |
+| 9:30 am - 9:45 PT |Break |
+| 9:45 am - 10:30 PT | Library initialization parameters | 
+| 10:30 am - 11:00 | Documentation / Code Structure | 
 
 #### Day5
 ### Tuesday, May 19th, 2020
