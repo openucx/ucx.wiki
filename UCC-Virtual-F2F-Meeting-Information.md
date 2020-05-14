@@ -7,6 +7,7 @@
    * [Tuesday May12th](#Day2)
      * [Notes](#Day_2_Notes)
    * [Wednesday May13th](#Day3)
+     * [Notes](#Day_3_Notes)
    * [Monday May18th](#Day4)
    * [Tuesday May19th](#Day5)
 * [Telecon Info](#info)
@@ -137,11 +138,6 @@ What topology information to abstract and what to pass? 
 
 #### Day3
 ### Wednesday, May 13th, 2020
-* [Join the Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_YjViYjRiMjQtYTI4My00NjQ0LWJjODAtZTgwYjQ5ODJlOTEw%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
-* +1 425-659-5232   United States, Seattle (Toll) 
-* (844) 612-0969   United States (Toll-free) 
-* Conference ID: 874 275 202# 
-
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
 | 7:00 am - 8:00 PT | GPUs/DL (NVIDIA/IBM/All) |
@@ -150,6 +146,92 @@ What topology information to abstract and what to pass? 
 | 9:00 - 9:30 PT | Algorithm Selection Models (All) |
 | 9:30 - 10:00 PT | Memory registration and Global Symmetric Memory (All) |
 | 10:00 - 11:00 PT | Document on differences and plan to converge |
+
+#### Day_3_Notes
+* Manjunath Gorentla Venkata
+*  Sameh 
+*  Arturo 
+*  Valentin Petrov 
+* Devendar Bureddy 
+* Sergey Lebedev
+*  Rami Nudelman
+* Alex Margolin
+* James Dinan
+*  Sreeram Potluri
+* Pavel Shamis
+* Raffenetti, Kenneth 
+*  Geoffroy Vallee 
+*  Gil Bloch 
+
+#### UCC and GPUs / DL/AI(NVIDIA/IBM/All)
+* Goals
+  - UCC should support GPU-aware MPI collectives 
+  - UCC should be cognizant of DL/AI requirements and should design interfaces for it
+    - (participants were in consensus)
+
+* Relevant use cases/interfaces besides MPI and OpenSHMEM
+  - Single process/thread utilizing multiple GPUs
+  - Aggregate or bundled collectives - the motivation is to reduce the launch overhead. 
+    - A series of collectives launched 
+    - NCCL addresses this with ncclGroupStart/End interfaces 
+
+* Missing abstractions from the UCC interface proposals
+  - Memory type: The library should know the memory passed to the collective operation. 
+     - Host memory, device memory 
+     - Where to abstract this information? 
+       - Passing this information to the team creation operation should be enough. The user might have to create a team that is specific to memory type.
+     - Passing this information to each invocation is useful, but there is no use case yet.
+     - The abstraction should support other accelerators and memory types (CUDA, ROCM, Smart NIC, DRAM, HBM
+  - Device abstraction and affinity
+  - How do you handle the GPU device context? 
+    - Can this be abstracted onto the UCC context?
+  - How do you handle CUDA streams? 
+
+* Next steps / Questions
+  - Design for missing abstractions 
+  - Ping AMD and IBM 
+  - Error handling / Managing asynchronous errors
+    - More details required
+
+#### Multirail support 
+* Goal 
+  - UCC should support multirail collectives (participants were in consensus)
+
+* Lessons from Sergey’s implementation
+ - Multirail support can be implemented “easily” if we have basic collectives expressed as components and these components can be composed to implement the UCC API.
+ - Hierarchical collectives are implemented like this in XCCL
+
+* Missing abstractions
+  - The team create operation should pass in multiple UCC contexts (resources) to the team create operation 
+  - The information about the distance between the contexts (assuming contexts are mapped as one context per HCA)
+
+#### Topology Infrastructure
+* The topology information is needed for multirail, UCG’s group create operation, and GPU-aware collectives 
+
+* What topology information is needed?
+  - Distance between the participants of the team in the team create operation
+  - Distance between the network resources (HCA’s) and thread invoking the team create operation
+  - Distance between the GPUs and thread invoking the team create operation
+
+* Who should implement it? UCC or an external library? 
+  - Can we pass this information from the external libraries (hwloc, ompi)? If so, how to abstract it?
+  - Can the library implement it? 
+    - This is an expensive operation and a huge undertaking. 
+
+* Next steps:
+  - Prototype interfaces and work with IBM to understand the pitfalls.
+
+#### Algorithm Selection 
+1. HCOLL model 
+2. libcoll/Intel model
+3. User query model
+4. Adaptive model 
+
+A common thread for all the models is the selection attributes. The selection attributes can include algorithm type, message range, collective implementation type (XCCL, XUCG, hardware), and more. 
+
+* Next steps: 
+  - Define the selection attributes.
+  - In version 1.0, design the interfaces that are not external but internal. Gather experience and then make it public.
 
 #### Day4
 ### Monday, May 18th, 2020
