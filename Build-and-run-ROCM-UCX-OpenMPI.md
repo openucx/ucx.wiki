@@ -25,7 +25,7 @@ int main(int argc, char ** argv) {
 
 Compile the check_large_bar.c example:
 ```
-$ hcc $(/opt/rocm/bin/hipconfig --cpp_config) -L/opt/rocm/lib/ -lhip_hcc check_large_bar.c -o check_large_bar 
+$ /opt/rocm/bin/hipcc $(/opt/rocm/bin/hipconfig --cpp_config) -L/opt/rocm/lib/ -lhip_hcc check_large_bar.c -o check_large_bar 
 ```
 
 For example, output on a system without LargeBar issue:
@@ -56,17 +56,6 @@ https://rocm.github.io/ROCmInstall.html
 export INSTALL_DIR=/path/to/install
 export UCX_DIR=$INSTALL_DIR/ucx
 export OMPI_DIR=$INSTALL_DIR/ompi
-export GDR_DIR=$INSTALL_DIR/gdr
-export LD_LIBRARY_PATH=$GDR_DIR/lib64:$LD_LIBRARY_PATH
-```
-
-### GDRCopy
-```
-git clone https://github.com/NVIDIA/gdrcopy.git
-cd gdrcopy
-git checkout -b v1.3 tags/v1.3
-mkdir -p $GDR_DIR/lib64 $GDR_DIR/include
-make PREFIX=$GDR_DIR lib install
 ```
 
 ### UCX
@@ -76,7 +65,7 @@ cd ucx
 ./autogen.sh
 mkdir build
 cd build
-../contrib/configure-release --prefix=$UCX_DIR --with-rocm=/opt/rocm --with-gdrcopy=$GDR_DIR
+../contrib/configure-opt --prefix=$UCX_DIR --with-rocm=/opt/rocm --without-knem --without-cuda
 make
 make install
 ```
@@ -88,7 +77,7 @@ cd ompi
 ./autogen.pl
 mkdir build
 cd build
-../configure --prefix=$OMPI_DIR --with-ucx=$UCX_DIR
+../configure --prefix=$OMPI_DIR --with-ucx=$UCX_DIR --without-verbs
 make
 make install
 ```
@@ -106,13 +95,13 @@ make
 ### intra node
 ```
 cd osu
-$OMPI_DIR/bin/mpirun -np 2 --allow-run-as-root -mca pml ucx -x UCX_TLS=rc,sm,rocm_cpy,rocm_gdr,rocm_ipc mpi/pt2pt/osu_bw -d rocm D D
+$OMPI_DIR/bin/mpirun -np 2 -mca btl '^openib' mpi/pt2pt/osu_bw -d rocm D D
 ```
 
 ### inter node
 ```
 cd osu
-$OMPI_DIR/bin/mpirun -np 2 -host <host1 ip>,<host2 ip> --allow-run-as-root -mca pml ucx -x UCX_TLS=rc,sm,rocm_cpy,rocm_gdr,rocm_ipc mpi/pt2pt/osu_bw -d rocm D D
+$OMPI_DIR/bin/mpirun -np 2 -host <host1 ip>,<host2 ip> -mca btl '^openib' mpi/pt2pt/osu_bw -d rocm D D
 ```
 
 If you see OSU hang with error message:
