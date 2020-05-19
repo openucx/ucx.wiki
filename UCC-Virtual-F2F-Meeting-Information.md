@@ -258,6 +258,7 @@ A common thread for all the models is the selection attributes. The selection at
 * Pavel Shamis
 * Raffenetti, Kenneth 
 * Geoffroy Vallee 
+* Tony
 
 
 #### Version 1.0 of the component architecture (from Val’s presentation)
