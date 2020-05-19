@@ -9,6 +9,7 @@
    * [Wednesday May13th](#Day3)
      * [Notes](#Day_3_Notes)
    * [Monday May18th](#Day4)
+     * [Notes](#Day_4_Notes)
    * [Tuesday May19th](#Day5)
 * [Telecon Info](#info)
 
@@ -235,11 +236,6 @@ A common thread for all the models is the selection attributes. The selection at
 
 #### Day4
 ### Monday, May 18th, 2020
-* [Join the Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_NzEyZDNiYzUtYjVlOS00ODM5LTljZjYtMDJiMDJhY2ExMTRm%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
-* +1 425-659-5232   United States, Seattle (Toll) 
-* (844) 612-0969   United States (Toll-free) 
-* Conference ID:379 429 327#  
-
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
 | 7:00 am - 7:45 PT |OMPI-X / ADAPT **(George Bosilca/Talk)**  |
@@ -288,9 +284,6 @@ A common thread for all the models is the selection attributes. The selection at
   - Develop fine-grained component architecture for XCCL and XUCG
   - Identify the components that can be shared
   - Identify a way to share resources between different implementations
-
-
-
 
 #### Day5
 ### Tuesday, May 19th, 2020 (Hackathon Mode)
