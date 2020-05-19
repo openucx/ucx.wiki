@@ -250,6 +250,48 @@ A common thread for all the models is the selection attributes. The selection at
 | 9:45 am - 10:30 PT | Library initialization parameters | 
 | 10:30 am - 11:00 | Documentation / Code Structure | 
 
+
+#### Day_4_Notes
+* Manjunath Gorentla Venkata
+* George
+* Arturo 
+* Valentin Petrov 
+* Sergey Lebedev
+* Rami Nudelman
+* Alex Margolin
+* Pavel Shamis
+* Raffenetti, Kenneth 
+* Geoffroy Vallee 
+
+
+#### Version 1.0 of the component architecture (from Val’s presentation)
+
+* Component Architecture Overview
+
+  * Abstractions
+    - Collective layer with multiple collective implementations (XCCL, XUCG, Hardware)
+    - Basic collective layer with primitive collectives  (p2p_collectives, SHARP)
+    - P2P layer
+    - Services layer 
+
+    * Resolves:
+        - It addresses a majority of the requirements for component architecture that was identified by the previous iteration of component architecture such as 
+        - Avoiding circular dependencies
+        - Ability to provide a thin layer over hardware collectives
+
+    * To address
+      - Ability to share resources between multiple implementations. For example, sharing p2p (or SHARP) resources between XCCL and XUCG
+      - Ability to choose multiple collective components (.i.e. say all reduce from XCCL, and a2a from XUCG). Add a selection component that encompasses multiple collective implementations.
+      - Ability to share and reuse code at the fine-grained level.
+
+* Next Steps 
+  - Develop fine-grained component architecture for XCCL and XUCG
+  - Identify the components that can be shared
+  - Identify a way to share resources between different implementations
+
+
+
+
 #### Day5
 ### Tuesday, May 19th, 2020 (Hackathon Mode)
 * [Join the Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MGU0Yzg1MmEtMzBlMC00ZTFjLTkyYTAtZGQwZTdmMTZhMzA1%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
