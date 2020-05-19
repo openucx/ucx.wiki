@@ -251,7 +251,7 @@ A common thread for all the models is the selection attributes. The selection at
 | 10:30 am - 11:00 | Documentation / Code Structure | 
 
 #### Day5
-### Tuesday, May 19th, 2020
+### Tuesday, May 19th, 2020 (Hackathon Mode)
 * [Join the Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MGU0Yzg1MmEtMzBlMC00ZTFjLTkyYTAtZGQwZTdmMTZhMzA1%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
 * +1 425-659-5232   United States, Seattle (Toll) 
 * (844) 612-0969   United States (Toll-free) 
@@ -261,18 +261,9 @@ A common thread for all the models is the selection attributes. The selection at
 | :--- | :--- | :--- |
 | 7:00 am - 8:30 PT | Flesh out the component architecture |
 | 8:30 am - 8:45 PT|
-| 8:45 am - 10:30 PT | Review the spec document |
+| 8:45 am - 10:30 PT | Review and flesh out the spec document |
 | 10:30 am - 11:00 PT | Next Steps|
 
-Agenda for tomorrow (Hackathon Mode)
-— 
-
-1) Flesh out the component architecture
-    - UCG diagram (Alex)
-    - Hierarchal diagram (Val)
-    - Identify shareable components and 
-2) Review of the specification file
-3) Flesh out the roadmap with functionality implemented for version 1.0 and for version 2.0
 ## Topics
 (Laundry List)
 - Kickoff **(Gilad)**
