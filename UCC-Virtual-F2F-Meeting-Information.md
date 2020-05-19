@@ -259,9 +259,20 @@ A common thread for all the models is the selection attributes. The selection at
 
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
-| 7:00 am - 11:00 PT |  |
+| 7:00 am - 8:30 PT | Flesh out the component architecture |
+| 8:30 am - 8:45 PT|
+| 8:45 am - 10:30 PT | Review the spec document |
+| 10:30 am - 11:00 PT | Next Steps|
 
+Agenda for tomorrow (Hackathon Mode)
+— 
 
+1) Flesh out the component architecture
+    - UCG diagram (Alex)
+    - Hierarchal diagram (Val)
+    - Identify shareable components and 
+2) Review of the specification file
+3) Flesh out the roadmap with functionality implemented for version 1.0 and for version 2.0
 ## Topics
 (Laundry List)
 - Kickoff **(Gilad)**
