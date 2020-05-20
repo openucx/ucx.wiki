@@ -293,10 +293,6 @@ A common thread for all the models is the selection attributes. The selection at
 
 #### Day5
 ### Tuesday, May 19th, 2020 (Hackathon Mode)
-* [Join the Meeting](https://teams.microsoft.com/l/meetup-join/19%3ameeting_MGU0Yzg1MmEtMzBlMC00ZTFjLTkyYTAtZGQwZTdmMTZhMzA1%40thread.v2/0?context=%7b%22Tid%22%3a%22a652971c-7d2e-4d9b-a6a4-d149256f461b%22%2c%22Oid%22%3a%225098b635-71f6-4526-9f7f-1f1bdba95118%22%7d)
-* +1 425-659-5232   United States, Seattle (Toll) 
-* (844) 612-0969   United States (Toll-free) 
-* Conference ID:868 569 033#  
 
 | Time | Topic | Telecon |
 | :--- | :--- | :--- |
