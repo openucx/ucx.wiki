@@ -16,7 +16,7 @@
 
 ## Artifacts
 
-[UCC API slides (Manjunath Gorentla Venkata)](https://github.com/manjugv/ucc_wg_public/blob/master/slides/gorentla_ucc_virtual_f2f_may2020.pdf?raw=true)
+* [UCC API slides (Manjunath Gorentla Venkata)](https://github.com/manjugv/ucc_wg_public/blob/master/slides/gorentla_ucc_virtual_f2f_may2020.pdf?raw=true)
 
 ## Registration
 
