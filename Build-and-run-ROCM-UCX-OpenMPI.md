@@ -62,6 +62,7 @@ export OMPI_DIR=$INSTALL_DIR/ompi
 ```
 git clone https://github.com/openucx/ucx.git
 cd ucx
+git checkout v1.8.0
 ./autogen.sh
 mkdir build
 cd build
@@ -72,7 +73,7 @@ make install
 
 ### OpenMPI
 ```
-git clone https://github.com/open-mpi/ompi.git
+git clone --recursive -b v4.0.3 https://github.com/open-mpi/ompi.git
 cd ompi
 ./autogen.pl
 mkdir build
