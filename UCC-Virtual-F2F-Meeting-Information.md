@@ -1,4 +1,5 @@
 # UCC Virtual F2F Meeting (May 11-13th and May 18-19th)
+* [Meeting artifacts](#artifacts)
 * [Registration](#registration)
 * [Topics](#topics)
 * [Agenda](#agenda)
@@ -12,6 +13,10 @@
      * [Notes](#Day_4_Notes)
    * [Tuesday May19th](#Day5)
 * [Telecon Info](#info)
+
+## Artifacts
+
+[UCC API slides (Manjunath Gorentla Venkata)](https://github.com/manjugv/ucc_wg_public/blob/master/slides/gorentla_ucc_virtual_f2f_may2020.pdf?raw=true)
 
 ## Registration
 
