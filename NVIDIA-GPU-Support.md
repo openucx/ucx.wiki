@@ -1,5 +1,5 @@
 ## Overview
-CUDA environment support in HPC-X enables the use of NVIDIA’s GPU memory in UCX and HCOLL communication libraries for point-to-point and collective routines, respectively.
+CUDA environment support enables the use of NVIDIA’s GPU memory in UCX and HCOLL communication libraries for point-to-point and collective routines, respectively.
 
 ## Supported Architectures
 **CPU architecture:** x86, power pc
