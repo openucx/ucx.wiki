@@ -27,3 +27,4 @@ Dial one of the following numbers:
 ______________________________________________________________________________ 
 
 ## Meeting Minutes
+ * [2020-06-22](https://docs.google.com/document/d/1-6vxMzFkw8BgXZUo5ssaox_N79KYtVeUrJrEwB5mysg/)
