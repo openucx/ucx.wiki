@@ -23,7 +23,7 @@ On Wednesdays alternating between Noon PT and 11:AM PT (starting March 18th, 202
 ______________________________________________________________________________ 
 ## Active Topics 
 
-* UCC Collectives API
+* [UCC Collectives API](https://github.com/manjugv/ucc_wg_public/blob/master/docs/UCC_V1.0_API_Draft_gorentla.pdf)
 * XUCG Collectives (https://github.com/openucx/xucg)
 * XCCL Collectives (https://github.com/openucx/xccl) 
 
