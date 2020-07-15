@@ -30,3 +30,4 @@ ______________________________________________________________________________
  * [2020-06-22](https://docs.google.com/document/d/1-6vxMzFkw8BgXZUo5ssaox_N79KYtVeUrJrEwB5mysg/)
  * [2020-06-29](https://docs.google.com/document/d/1rl18vUGirxNbhEz8ERBn405T63HvLmIZkNXHo9f6rLI/)
  * [2020-07-06](https://docs.google.com/document/d/1_yW5ZpOcLXAgIOMs4ZZ2cgLK4Jty3PDQlIDz5_zos5s/)
+ * [2020-07-13](https://docs.google.com/document/d/1MQwKLLOvN7diabHhiu2PDWBQbDfOoILgTxAja5hHBgU/)
