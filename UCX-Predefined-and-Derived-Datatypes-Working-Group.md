@@ -31,4 +31,4 @@ ______________________________________________________________________________
  * [2020-06-29](https://docs.google.com/document/d/1rl18vUGirxNbhEz8ERBn405T63HvLmIZkNXHo9f6rLI/)
  * [2020-07-06](https://docs.google.com/document/d/1_yW5ZpOcLXAgIOMs4ZZ2cgLK4Jty3PDQlIDz5_zos5s/)
  * [2020-07-13](https://docs.google.com/document/d/1MQwKLLOvN7diabHhiu2PDWBQbDfOoILgTxAja5hHBgU/)
- * [2020-07-20](https://anl.box.com/s/gedlco6ynz8ped4eftpxm2c1mgrhhuxu)
+ * [2020-07-20](https://anl.box.com/s/tzutw73bmumaf2qj5p80opzu5hx6hwaq)
