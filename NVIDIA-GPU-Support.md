@@ -8,7 +8,7 @@ CUDA environment support enables the use of NVIDIA’s GPU memory in UCX and HCO
 
 ## System Requirements
 
-* **CUDA v8.0 or higher** - for information on how to install CUDA, Please refer to NVIDIA documents for CUDA Toolkit 
+* **CUDA v9.2 or higher** - for information on how to install CUDA, Please refer to NVIDIA documents for CUDA Toolkit 
 * **Mellanox OFED GPUDirect RDMA plugin modul**e - for information on how to install: 
   * **Mellanox OFED** - Please refer to [MLNX_OFED](http://www.mellanox.com/page/products_dyn?product_family=26&mtag=linux_sw_drivers)
 
@@ -45,7 +45,11 @@ GDR COPY is a fast copy library from NVIDIA, used to transfer between HOST and G
 * `cuda_copy : CUDA copy transport for staging protocols`
 * `gdr_copy  : gdr copy for a faster copy from HOST to GPU for small buffers`
 * `cuda_ipc  : Intra-node Peer-to-Peer (P2P) device transfers`
+## Tungin
 
+* **In GPUDIrectRDMA optimized system configurations where GPU and HCA connected to same PCIe Switch fabric, and MPI processes are bind to HCA and GPU under the same PCIe switch, please use following rendezvous protocol for Optimal GPUDirectRDMA performance.**
+
+   ` UCX_RNDV_SCHEME=get_zcopy`
 ## Known Issues
 
 * **CUDA runtime memory Hooks do not work if application statically links to libcudart_static.a**
