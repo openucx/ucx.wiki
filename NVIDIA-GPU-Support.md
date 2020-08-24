@@ -45,7 +45,7 @@ GDR COPY is a fast copy library from NVIDIA, used to transfer between HOST and G
 * `cuda_copy : CUDA copy transport for staging protocols`
 * `gdr_copy  : gdr copy for a faster copy from HOST to GPU for small buffers`
 * `cuda_ipc  : Intra-node Peer-to-Peer (P2P) device transfers`
-## Tungin
+## Tuning
 
 * **In GPUDIrectRDMA optimized system configurations where GPU and HCA connected to same PCIe Switch fabric, and MPI processes are bind to HCA and GPU under the same PCIe switch, please use following rendezvous protocol for Optimal GPUDirectRDMA performance.**
 
