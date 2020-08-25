@@ -11,5 +11,15 @@ TBD
 Virtual
 
 ## Agenda Laundry List
+### Open UCX Agenda
 * TBD1
-* TBD2
+### UCC Agenda
+* TBD1
+### UCD Agenda
+* TBD1
+### OpenSNAPI Agenda
+* TBD1
+### HPCA Agenda
+* TBD1
+### Open RDMA
+* TBD1
