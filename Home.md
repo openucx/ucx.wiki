@@ -1,5 +1,5 @@
-### UCX Hackathon 2019
-Information about the event can be found [here](https://github.com/openucx/ucx/wiki/UCF-Hackathon-2019) 
+### UCX Hackathon 2020
+Planing wiki page https://github.com/openucx/ucx/wiki/UCF-Virtual-Hackathon-2020
 
 ### Download and Install latest stable [release v1.8.0](https://github.com/openucx/ucx/releases/download/v1.8.0/ucx-1.8.0.tar.gz)
 
