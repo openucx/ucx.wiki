@@ -14,7 +14,14 @@ Virtual
 ### Open UCX Agenda
 * TBD1
 ### UCC Agenda
-* TBD1
+* UCC Overview and current status (45 min) (Manju)
+
+Other potential topics 
+* Implementation related discussion (TBD)(TBD)
+* Support for GPUs (TBD) (TBD)
+* What is needed to support DPUs ? (TBD) (TBD)
+* How are we doing for ML/DL related workloads ? (TBD) (TBD)
+
 ### UCD Agenda
 * TBD1
 ### OpenSNAPI Agenda
