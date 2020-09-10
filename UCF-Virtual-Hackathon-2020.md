@@ -17,6 +17,7 @@ Virtual
 * UCC Overview and current status (45 min) (Manju)
 ### UCX-Py
 * UCX-Py Overview and roadmap (30-45 min) (Someone from RAPIDS Team)
+* BlazeSQL with UCX
 
 Other potential topics 
 * Implementation related discussion (TBD)(TBD)
