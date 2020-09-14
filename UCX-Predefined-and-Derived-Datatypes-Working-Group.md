@@ -8,7 +8,9 @@ The datatypes working group is led by Pavan Balaji (Argonne).
 
 Mailing list: dtype-wg@ucfconsortium.org
 
-Co-chairs: Pavan Balaji
+Chair: Pavan Balaji
+
+Most of the discussion happens on a slack channel.  If you would like to join, please send the chair an email about it.
 
 ## Weekly Meeting Information
 
