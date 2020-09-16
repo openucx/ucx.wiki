@@ -25,6 +25,7 @@ Other potential topics
 * Implementation related discussion (TBD)(TBD)
 * Support for GPUs (TBD) (TBD)
   - stream synchronous UCP operations (akshay)
+  - helper thread support one sided operations (yossi/akshay)
 * What is needed to support DPUs ? (TBD) (TBD)
 * How are we doing for ML/DL related workloads ? (TBD) (TBD)
 
