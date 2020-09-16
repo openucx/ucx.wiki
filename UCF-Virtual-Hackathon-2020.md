@@ -23,6 +23,7 @@ Virtual
   * What is needed to support DPUs ? (TBD) (TBD)
   * How are we doing for ML/DL related workloads ? (TBD) (TBD)
   * Implementation related discussion (TBD)(TBD)
+  * One-to-many transports (1h) (Alex Margolin)
 ### UCX-Py
 * UCX-Py Overview and roadmap (30-45 min) (Someone from RAPIDS Team)
 * TBD: BlazeSQL with UCX
