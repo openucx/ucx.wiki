@@ -25,7 +25,7 @@ Other potential topics
 * Implementation related discussion (TBD)(TBD)
 * Support for GPUs (TBD) (TBD)
   - stream synchronous UCP operations (akshay)
-  - helper thread support one sided operations (yossi/akshay)
+  - helper thread support one sided operations (akshay - will need help from yossi)
 * TCP transport with multiple threads driving progress (TBD)
   - applicable to cloud workloads
 * What is needed to support DPUs ? (TBD) (TBD)
