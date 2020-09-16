@@ -17,19 +17,23 @@ Virtual
 * TBD1
 ### UCC Agenda
 * UCC Overview and current status (45 min) (Manju)
+
+* Other UCC related topics
+  * Support for GPUs
+  * What is needed to support DPUs ? (TBD) (TBD)
+  * How are we doing for ML/DL related workloads ? (TBD) (TBD)
+  * Implementation related discussion (TBD)(TBD)
 ### UCX-Py
 * UCX-Py Overview and roadmap (30-45 min) (Someone from RAPIDS Team)
 * TBD: BlazeSQL with UCX
 
 Other potential topics 
-* Implementation related discussion (TBD)(TBD)
 * Support for GPUs (TBD) (TBD)
   - stream synchronous UCP operations (akshay)
   - helper thread support one sided operations (akshay - will need help from yossi)
 * TCP transport with multiple threads driving progress (TBD)
   - applicable to cloud workloads
-* What is needed to support DPUs ? (TBD) (TBD)
-* How are we doing for ML/DL related workloads ? (TBD) (TBD)
+
 
 ### UCD Agenda
 * TBD1
