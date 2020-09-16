@@ -12,12 +12,14 @@ Virtual
 
 ## Agenda Laundry List
 ### Open UCX Agenda
+* TBD: RDMA-Core State of the Union by Jason G.
+
 * TBD1
 ### UCC Agenda
 * UCC Overview and current status (45 min) (Manju)
 ### UCX-Py
 * UCX-Py Overview and roadmap (30-45 min) (Someone from RAPIDS Team)
-* BlazeSQL with UCX
+* TBD: BlazeSQL with UCX
 
 Other potential topics 
 * Implementation related discussion (TBD)(TBD)
