@@ -44,8 +44,8 @@ Other potential topics
 * TBD1
 
 ### OpenSNAPI Agenda
-* OpenSNAPI research update: "OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage", Megan Grodowitz, Arm
-* "Arm IP building blocks and standards for SmartNICs", Kshitij Sudan, Arm
+* OpenSNAPI research update: "OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage", Megan Grodowitz, Arm (45min)
+* "Arm IP building blocks and standards for SmartNICs", Kshitij Sudan, Arm (45min)
 
 ### HPCA Agenda
 * TBD:
