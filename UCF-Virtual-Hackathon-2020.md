@@ -13,6 +13,10 @@ Virtual
 ## Agenda Laundry List
 ### Open UCX Agenda
 * TBD: RDMA-Core State of the Union by Jason G.
+* UCX for Spark
+* GPU memory support
+* Protocols v2
+* UCP Active messages API
 
 * TBD1
 ### UCC Agenda
