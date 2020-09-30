@@ -12,7 +12,7 @@ Virtual
 
 ## Agenda Laundry List
 ### Open UCX Agenda
-* TBD: RDMA-Core State of the Union by Jason G.
+
 * UCX for Spark
 * GPU memory support
 * Protocols v2
@@ -42,11 +42,13 @@ Other potential topics
 
 ### UCD Agenda
 * TBD1
+
 ### OpenSNAPI Agenda
 * OpenSNAPI research update: "OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage", Megan Grodowitz, Arm
 * "Arm IP building blocks and standards for SmartNICs", Kshitij Sudan, Arm
 
 ### HPCA Agenda
-* TBD1
+* TBD:
+
 ### Open RDMA
-* TBD1
+* TBD: RDMA-Core State of the Union by Jason G.
