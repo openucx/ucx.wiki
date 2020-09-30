@@ -43,7 +43,9 @@ Other potential topics
 ### UCD Agenda
 * TBD1
 ### OpenSNAPI Agenda
-* TBD1
+* OpenSNAPI research update: "OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage", Megan Grodowitz, Arm
+* "Arm IP building blocks and standards for SmartNICs", Kshitij Sudan, Arm
+
 ### HPCA Agenda
 * TBD1
 ### Open RDMA
