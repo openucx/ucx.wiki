@@ -12,13 +12,14 @@ Virtual
 
 ## Agenda Laundry List
 ### Open UCX Agenda
+* UCX: "State of the Union" (1h), Pasha
+* UCX for Spark (1h), Yossi
+* GPU memory support (1h), Yossi
+* UCP Protocols v2 (1h), Yossi
+* UCP Active messages API (1h), Yossi
+* ROCM + UCX Plans (1h), AMD
 
-* UCX for Spark
-* GPU memory support
-* Protocols v2
-* UCP Active messages API
 
-* TBD1
 ### UCC Agenda
 * UCC Overview and current status (45 min) (Manju)
 
@@ -28,6 +29,7 @@ Virtual
   * How are we doing for ML/DL related workloads ? (TBD) (TBD)
   * Implementation related discussion (TBD)(TBD)
   * One-to-many transports (1h) (Alex Margolin)
+
 ### UCX-Py
 * UCX-Py Overview and roadmap (30-45 min) (Someone from RAPIDS Team)
 * TBD: BlazeSQL with UCX
@@ -39,11 +41,11 @@ Other potential topics
 * TCP transport with multiple threads driving progress (TBD)
   - applicable to cloud workloads
 
-
 ### UCD Agenda
-* TBD1
+* UCD: "State of the Union" (1h), Pavan
 
 ### OpenSNAPI Agenda
+* OpenSNAPI - State of the Union, 1h (Steve Poole)
 * OpenSNAPI research update: "OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage", Megan Grodowitz, Arm (45min)
 * "Arm IP building blocks and standards for SmartNICs", Kshitij Sudan, Arm (45min)
 
@@ -51,4 +53,4 @@ Other potential topics
 * TBD:
 
 ### Open RDMA
-* TBD: RDMA-Core State of the Union by Jason G.
+* RDMA-Core State of the Union by Jason G.
