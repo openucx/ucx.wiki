@@ -36,10 +36,6 @@ Virtual
 
 Other potential topics 
 * Support for GPUs (TBD) (TBD)
-  - stream synchronous UCP operations (akshay)
-  - helper thread support one sided operations (akshay - will need help from yossi)
-* TCP transport with multiple threads driving progress (TBD)
-  - applicable to cloud workloads
 
 ### UCD Agenda
 * UCD: "State of the Union" (1h), Pavan
