@@ -18,7 +18,8 @@ Virtual
 * UCP Protocols v2 (1h), Yossi
 * UCP Active messages API (1h), Yossi
 * ROCM + UCX Plans (1h), AMD
-
+* UCX counters in [Score-P](https://www.vi-hps.org/projects/score-p/) and [Vampir](https://vampir.eu/) (1h), Shuki
+* UCX development in Huawei (30m), Alex
 
 ### UCC Agenda
 * UCC Overview and current status (45 min) (Manju)
@@ -28,7 +29,8 @@ Virtual
   * What is needed to support DPUs ? (TBD) (TBD)
   * How are we doing for ML/DL related workloads ? (TBD) (TBD)
   * Implementation related discussion (TBD)(TBD)
-  * One-to-many transports (1h) (Alex Margolin)
+  * One-to-many UCT transports, part 1: Shared-memory (1h), Alex
+  * One-to-many UCT transports, part 2: Multicast (1h), Morad
 
 ### UCX-Py
 * UCX-Py Overview and roadmap (30-45 min) (Someone from RAPIDS Team)
