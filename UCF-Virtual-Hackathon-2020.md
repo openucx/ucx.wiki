@@ -12,7 +12,7 @@ Virtual
 
 ## Agenda Laundry List
 ### Open UCX Agenda
-* UCX: "State of the Union" (1h), Pasha
+* UCX: "State of the Union" (1h), Gilad, Pasha
 * UCX for Spark (1h), Yossi
 * GPU memory support (1h), Yossi
 * UCP Protocols v2 (1h), Yossi
