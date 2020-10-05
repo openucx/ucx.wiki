@@ -31,6 +31,7 @@ Virtual
   * Implementation related discussion (TBD)(TBD)
   * One-to-many UCT transports, part 1: Shared-memory (1h), Alex
   * One-to-many UCT transports, part 2: Multicast (1h), Morad
+  * Until UCC is available - UCG status update (1h), Alex
 
 ### UCX-Py
 * UCX-Py Overview and roadmap (30-45 min) (Someone from RAPIDS Team)
