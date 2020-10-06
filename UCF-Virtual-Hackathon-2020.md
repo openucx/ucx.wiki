@@ -21,6 +21,7 @@ Virtual
 * UCX counters in [Score-P](https://www.vi-hps.org/projects/score-p/) and [Vampir](https://vampir.eu/) (1h), Shuki
 * UCX development in Huawei (30m), Alex
 * UCX/Charm++ MPI updates (1h), Nitin Bhat, Charmworks
+* MPICH/UCX Update (30m), Ken Raffenetti (ANL)
 
 ### UCC Agenda
 * UCC Overview and current status (45 min) (Manju)
