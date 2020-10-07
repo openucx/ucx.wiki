@@ -88,7 +88,7 @@ This is an OSU version which has been ported to ROCM stack.
 ```
 git clone https://github.com/yuq/osu-micro-benchmarks-5.3.2.git osu
 cd osu
-./configure --enable-rocm --with-rocm=/opt/rocm CC=$OMPI_DIR/bin/mpic++ CXX=$OMPI_DIR/bin/mpicxx LDFLAGS="-L$OMPI_DIR/lib/ -lmpi -L/opt/rocm/lib/ -lhip_hcc" CPPFLAGS="-std=c++11"
+./configure --enable-rocm --with-rocm=/opt/rocm CC=$OMPI_DIR/bin/mpic++ CXX=$OMPI_DIR/bin/mpicxx LDFLAGS="-L$OMPI_DIR/lib/ -lmpi -L/opt/rocm/lib/ -lamdhip64" CPPFLAGS="-std=c++11"
 make
 ```
 
