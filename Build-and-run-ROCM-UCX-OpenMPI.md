@@ -28,14 +28,14 @@ Compile the check_large_bar.c example:
 $ /opt/rocm/bin/hipcc $(/opt/rocm/bin/hipconfig --cpp_config) -L/opt/rocm/lib/ -lhip_hcc check_large_bar.c -o check_large_bar 
 ```
 
-For example, output on a system without LargeBar issue:
+For example, output on a system with LargeBar enabled (no issue):
 ```
 $ ./check_large_bar
 address buf 0x14642b400000
 Buf[0] = -1094795586
 Buf[0] = 1
 ```
-For example, output on a system with BIOS that is not set up for LargeBar:
+For example, output on a system with BIOS that is not set up for LargeBar, you would get a segmentation fault:
 ```
 $ ./check_large_bar
 address buf 0x7efa41c00000
