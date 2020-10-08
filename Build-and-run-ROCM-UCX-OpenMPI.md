@@ -7,6 +7,8 @@ The LargeBar feature must be enabled on the AMD GPU, like the AMD Radeon Instinc
 The physical address of all system memory and PCI exported GPU device memory must be under (1<<44) for GFX9 GPUs like Vega10 (MI25) and Vega20 (MI50 or MI60). This can be set in the system BIOS according to this page:
 * https://rocm.github.io/ROCmPCIeFeatures.html#bar-memory-overview
 
+### Sanity Check for Large BAR setting
+
 You can use the code below as a sanity check for BAR setting. If the Large BAR is not enabled, running this example would cause a segmentation fault. The setting is usually enabled in the BIOS. If it is not set up correctly, segmentation fault in ROCm UCT would show up in UCX (or when UCX is used in Open MPI).
 ```
 #include <stdio.h>
