@@ -24,6 +24,7 @@ Virtual
 * MPICH/UCX Update (30m), Ken Raffenetti (ANL)
 
 ### UCC Agenda
+**(WG prefers either Tuesday/Dec1 or Thursday/Dec 3 for UCC related discussion)**
 * UCC Overview and current status (45 min) (Manju)
 
 * Other UCC related topics
