@@ -11,45 +11,74 @@ TBD
 Virtual
 
 ## Agenda Laundry List
-### Open UCX Agenda
-* UCX: "State of the Union" (1h), Gilad, Pasha
-* UCX for Spark (1h), Yossi
-* GPU memory support (1h), Yossi
-* UCP Protocols v2 (1h), Yossi
-* UCP Active messages API (1h), Yossi
-* ROCM + UCX Plans (1h), AMD
-* UCX counters in [Score-P](https://www.vi-hps.org/projects/score-p/) and [Vampir](https://vampir.eu/) (1h), Shuki
-* UCX development in Huawei (30m), Alex
-* UCX/Charm++ MPI updates (1h), Nitin Bhat, Charmworks
-* MPICH/UCX Update (30m), Ken Raffenetti (ANL)
+### Open UCX Agenda (USA Central time zone)
+| Date  | Time        | Topic                                                              | Speaker/Moderator|
+|-------|-------------|--------------------------------------------------------------------|------------------|
+| 11/30 | 08:00-09:00 | UCF State of the Union                                           | Gilad Shainer, Nvidia & Pavel Shamis, Arm   |
+|       | 09:00-10:00 | GPU memory support                                                   | Yossi, Nvidia    |
+|       | 10:00-11:00 | ROCM + UCX Plans                                                   | AMD |
+|       | 11:00-12:00 | UCX for Sparck                                                     | Nvidia   |
+|       | |                                                     |   |
+| 12/01 | 08:00-09:00 | UFC - Future directions                                            | Steve Poole / LANL   |
+|       | 09:00-10:00 | UCP Protocols v2                                                   | Yossi, Nvidia    |
+|       | 10:00-11:00 | UCP Active messages API                                            | Nvidia |
+|       | 11:00-12:00 | UCX development in Huawei                                          | Alex, Huawei  |
+|       | |                                                     |   |
+| 12/02 | 08:00-09:00 | BlazeSQL with UCX                                                  | BlazeSQL |
+|       | 09:00-10:00 | Charm++ with UCX                                                   | Nitin Bhat, Charmworks |
+|       | 10:00-10:30 | MPICH/UCX Update                                                   | Ken Raffenetti ,ANL |
+|       | 10:40-11:40 | UCX counters in [Score-P](https://www.vi-hps.org/projects/score-p/) and [Vampir](https://vampir.eu/)| Shuki, Huawei |
+|       | |                                                     |   |
+| 12/03 | 08:00-09:00 | UCC Overview and current status                                    | Manju, Nvidia |
+|       | 09:00-10:00 | One-to-many UCT transports, part 1: Shared-memory                  | Alex, Huawei |
+|       | 10:00-11:00 | One-to-many UCT transports, part 2: Multicast                      | Morad, Huawei |
+|       | 11:00-12:00 | Until UCC is available - UCG status update                         | Alex, Huawei |
+|       | |                                                     |   |
+| 12/04 | 08:00-09:00 | Unified Communication Datatypes - State of the Union                                          | Pavan, ANL |
+|       | 09:00-10:00 | Open Smart NIC API - State of the Union                   | Steve Poole, LANL |
+|       | 10:00-10:30 | Open Smart NIC API - OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage | Megan Grodowitz, Arm |
+|       | 10:30-11:30 | UCX Python                         | Rapids |
+|      | 11:30-12:00 | Arm IP building blocks and standards for SmartNIC | Kshitij Sudan | Arm |
+
+
+> * UCX: "State of the Union" (1h), Gilad, Pasha
+> * UCX for Spark (1h), Yossi
+> * GPU memory support (1h), Yossi
+> * UCP Protocols v2 (1h), Yossi
+> * UCP Active messages API (1h), Yossi
+> * ROCM + UCX Plans (1h), AMD
+> * UCX counters in [Score-P](https://www.vi-hps.org/projects/score-p/) and [Vampir](https://vampir.eu/) (1h), Shuki
+> * UCX development in Huawei (30m), Alex
+> * UCX/Charm++ MPI updates (1h), Nitin Bhat, Charmworks
+> * MPICH/UCX Update (30m), Ken Raffenetti (ANL)
 
 ### UCC Agenda
 **(WG prefers either Tuesday/Dec1 or Thursday/Dec 3 for UCC related discussion)**
-* UCC Overview and current status (45 min) (Manju)
+> * UCC Overview and current status (45 min) (Manju)
 
 * Other UCC related topics
   * Support for GPUs
   * What is needed to support DPUs ? (TBD) (TBD)
   * How are we doing for ML/DL related workloads ? (TBD) (TBD)
   * Implementation related discussion (TBD)(TBD)
-  * One-to-many UCT transports, part 1: Shared-memory (1h), Alex
-  * One-to-many UCT transports, part 2: Multicast (1h), Morad
-  * Until UCC is available - UCG status update (1h), Alex
+>  * One-to-many UCT transports, part 1: Shared-memory (1h), Alex
+>  * One-to-many UCT transports, part 2: Multicast (1h), Morad
+>  * Until UCC is available - UCG status update (1h), Alex
 
 ### UCX-Py
-* UCX-Py Overview and roadmap (30-45 min) (Someone from RAPIDS Team)
-* TBD: BlazeSQL with UCX
+> * UCX-Py Overview and roadmap (30-45 min) (Someone from RAPIDS Team)
+> * BlazeSQL with UCX
 
 Other potential topics 
 * Support for GPUs (TBD) (TBD)
 
 ### UCD Agenda
-* UCD: "State of the Union" (1h), Pavan
+>* UCD: "State of the Union" (1h), Pavan
 
 ### OpenSNAPI Agenda
-* OpenSNAPI - State of the Union, 1h (Steve Poole)
-* OpenSNAPI research update: "OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage", Megan Grodowitz, Arm (45min)
-* "Arm IP building blocks and standards for SmartNICs", Kshitij Sudan, Arm (45min)
+> * OpenSNAPI - State of the Union, 1h (Steve Poole)
+> * OpenSNAPI research update: "OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage", Megan Grodowitz, Arm (45min)
+> * "Arm IP building blocks and standards for SmartNICs", Kshitij Sudan, Arm (45min)
 
 ### HPCA Agenda
 * TBD:
