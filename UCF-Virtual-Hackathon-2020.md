@@ -8,7 +8,7 @@ Nov 30 - Dec 3 (4 day, tentative)
 TBD
 
 ## Location
-Virtual
+Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 
 ## Agenda Laundry List
 ### Open UCX Agenda (USA Central time zone)
