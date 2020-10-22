@@ -4,7 +4,7 @@ _You are registering for an open public standards setting discussion and develop
 ## Dates
 Nov 30 - Dec 3 (4 day, tentative)
 
-## Registration Form
+## Registration Form (Free)
 TBD
 
 ## Location
