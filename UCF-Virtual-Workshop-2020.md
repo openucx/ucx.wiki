@@ -19,7 +19,7 @@ Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 |       | 10:00-11:00 | ROCM + UCX Plans                                                   | Sourav Chandra, AMD |
 |       | 11:00-12:00 | UCX for Sparck                                                     | Yossi Itigin, Nvidia   |
 |       | |                                                     |   |
-| 12/01 | 08:00-09:00 | UFC - Future directions                                            | Steve Poole, Los Alamos National Laboratory   |
+| 12/01 | 08:00-09:00 | UCF - Future directions                                            | Steve Poole, Los Alamos National Laboratory   |
 |       | 09:00-10:00 | UCP Protocols v2                                                   | Yossi Itigin, Nvidia    |
 |       | 10:00-11:00 | UCP Active messages API                                            | Yossi Itigin, Nvidia |
 |       | 11:00-12:00 | UCX development in Huawei                                          | Alex Margolin, Huawei  |
