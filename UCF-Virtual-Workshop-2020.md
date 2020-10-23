@@ -4,8 +4,8 @@ _You are registering for an open public standards setting discussion and develop
 ## Dates
 Nov 30 - Dec 4 (4 day, tentative)
 
-## Registration Form (Free)
-TBD
+## Free registration for the event
+Register [here](https://forms.gle/gTQkTHvt81chD3C36)
 
 ## Location
 Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
