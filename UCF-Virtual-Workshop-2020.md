@@ -37,7 +37,7 @@ Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 | 12/04 | 08:00-09:00 | Unified Communication Datatypes - State of the Union                                          | Pavan Balaji, Argonne National Laboratory |
 |       | 09:00-10:00 | Open Smart NIC API - State of the Union                   | Steve Poole, Los Alamos National Laboratory |
 |       | 10:00-10:30 | Open Smart NIC API - OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage | Megan Grodowitz, Arm |
-|       | 10:30-11:30 | UCX Python                         | Rapids / Oak Ridge National Laboratory |
+|       | 10:30-11:30 | UCX Python                         | Rapids, Oak Ridge National Laboratory |
 |      | 11:30-12:00 | Arm IP building blocks and standards for SmartNIC | Kshitij Sudan, Arm |
 
 
