@@ -1,5 +1,5 @@
 ### UCF Hackathon 2020
-Planing wiki page https://github.com/openucx/ucx/wiki/UCF-Virtual-Hackathon-2020
+Planing wiki page https://github.com/openucx/ucx/wiki/UCF-Virtual-Workshop-2020
 
 ### Download and Install latest stable [release v1.9.0](https://github.com/openucx/ucx/releases/download/v1.9.0/ucx-1.9.0.tar.gz)
 
