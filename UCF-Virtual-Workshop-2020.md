@@ -19,14 +19,14 @@ Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 |       | 10:00-11:00 | ROCM + UCX Plans                                                   | Sourav Chandra, AMD |
 |       | 11:00-12:00 | UCX for Sparck                                                     | Nvidia   |
 |       | |                                                     |   |
-| 12/01 | 08:00-09:00 | UFC - Future directions                                            | Steve Poole / LANL   |
+| 12/01 | 08:00-09:00 | UFC - Future directions                                            | Steve Poole, Los Alamos National Laboratory   |
 |       | 09:00-10:00 | UCP Protocols v2                                                   | Yossi Itigin, Nvidia    |
 |       | 10:00-11:00 | UCP Active messages API                                            | Nvidia |
 |       | 11:00-12:00 | UCX development in Huawei                                          | Alex Margolin, Huawei  |
 |       | |                                                     |   |
 | 12/02 | 08:00-09:00 | BlazeSQL with UCX                                                  | BlazeSQL |
 |       | 09:00-10:00 | Charm++ with UCX                                                   | Nitin Bhat, Charmworks |
-|       | 10:00-10:30 | MPICH/UCX Update                                                   | Ken Raffenetti ,ANL |
+|       | 10:00-10:30 | MPICH/UCX Update                                                   | Ken Raffenetti ,Argonne National Laboratory  |
 |       | 10:40-11:40 | UCX counters in [Score-P](https://www.vi-hps.org/projects/score-p/) and [Vampir](https://vampir.eu/)| Shuki, Huawei |
 |       | |                                                     |   |
 | 12/03 | 08:00-09:00 | UCC Overview and current status                                    | Manju Gorentla, Nvidia |
@@ -35,9 +35,9 @@ Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 |       | 11:00-12:00 | Until UCC is available - UCG status update                         | Alex Margolin, Huawei |
 |       | |                                                     |   |
 | 12/04 | 08:00-09:00 | Unified Communication Datatypes - State of the Union                                          | Pavan Balaji, Argonne National Laboratory |
-|       | 09:00-10:00 | Open Smart NIC API - State of the Union                   | Steve Poole, LANL |
+|       | 09:00-10:00 | Open Smart NIC API - State of the Union                   | Steve Poole, Los Alamos National Laboratory |
 |       | 10:00-10:30 | Open Smart NIC API - OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage | Megan Grodowitz, Arm |
-|       | 10:30-11:30 | UCX Python                         | Rapids |
+|       | 10:30-11:30 | UCX Python                         | Rapids / Oak Ridge National Laboratory |
 |      | 11:30-12:00 | Arm IP building blocks and standards for SmartNIC | Kshitij Sudan, Arm |
 
 
