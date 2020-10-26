@@ -2,7 +2,7 @@
 _You are registering for an open public standards setting discussion and development meeting of UCF.  The discussions that take place during this meeting are intended to be open to the general public and all work product derived therefrom shall be made widely and freely available to the public.  All information including exchange of technical information shall take place during open sessions of this meeting and UCF will not sponsor or support any private working group, standards setting or development sessions that may take place during this meeting.  Your participation in any non-public interactions or settings during this meeting are outside the scope of UCF's intended open-public meeting format._
 
 ## Dates
-Nov 30 - Dec 4 (5 days)
+Nov 30 - Dec 3 (4 days)
 
 ## Free registration for the event
 Register [here](https://forms.gle/gTQkTHvt81chD3C36)
@@ -18,28 +18,27 @@ Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 |       | 09:00-10:00 | GPU memory support                                                   | Yossi Itigin, Nvidia    |
 |       | 10:00-11:00 | ROCM + UCX Plans                                                   | Sourav Chandra, AMD |
 |       | 11:00-12:00 | UCX for Sparck                                                     | Yossi Itigin, Nvidia   |
+|       | 12:00-13:00 | UCX Python - Dask/RAPIDS                         | Ben Zaitlen, NVIDIA, Peter Entschev, NVIDIA, Matthew Baker, ORNL|
 |       | |                                                     |   |
 | 12/01 | 08:00-09:00 | UCF - Future directions                                            | Steve Poole, Los Alamos National Laboratory   |
 |       | 09:00-10:00 | UCP Protocols v2                                                   | Yossi Itigin, Nvidia    |
 |       | 10:00-11:00 | UCP Active messages API                                            | Yossi Itigin, Nvidia |
 |       | 11:00-12:00 | UCX development in Huawei                                          | Alex Margolin, Huawei  |
+|       | 12:00-13:00 | Open Smart NIC API - State of the Union                            | Steve Poole, Los Alamos National Laboratory |
 |       | |                                                     |   |
 | 12/02 | 08:00-09:00 | BlazeSQL with UCX                                                  | Rodrigo Aramburu and Felipe Aramburu, BlazingSQL |
 |       | 09:00-10:00 | Charm++ with UCX                                                   | Nitin Bhat, Charmworks |
 |       | 10:00-10:30 | MPICH/UCX Update                                                   | Ken Raffenetti ,Argonne National Laboratory  |
 |       | 10:40-11:40 | UCX counters in [Score-P](https://www.vi-hps.org/projects/score-p/) and [Vampir](https://vampir.eu/)| Shuki, Huawei |
+|       | 11:40-12:40 | Unified Communication Datatypes - State of the Union               | Pavan Balaji, Argonne National Laboratory |
+|       | 12:40-13:00 | Arm IP building blocks and standards for SmartNIC | Kshitij Sudan, Arm |
 |       | |                                                     |   |
 | 12/03 | 08:00-09:00 | UCC Overview and current status                                    | Manju Gorentla, Nvidia |
 |       | 09:00-10:00 | One-to-many UCT transports, part 1: Shared-memory                  | Alex Margolin, Huawei |
 |       | 10:00-11:00 | One-to-many UCT transports, part 2: Multicast                      | Morad, Huawei |
 |       | 11:00-12:00 | Until UCC is available - UCG status update                         | Alex Margolin, Huawei |
+|       | 12:00-12:30 | Open Smart NIC API - OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage | Megan Grodowitz, Arm |
 |       | |                                                     |   |
-| 12/04 | 08:00-09:00 | Unified Communication Datatypes - State of the Union                                          | Pavan Balaji, Argonne National Laboratory |
-|       | 09:00-10:00 | Open Smart NIC API - State of the Union                   | Steve Poole, Los Alamos National Laboratory |
-|       | 10:00-10:30 | Open Smart NIC API - OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage | Megan Grodowitz, Arm |
-|       | 10:30-11:30 | UCX Python - Dask/RAPIDS                         | Ben Zaitlen, NVIDIA, Peter Entschev, NVIDIA, Matthew Baker, ORNL| |
-|      | 11:30-12:00 | Arm IP building blocks and standards for SmartNIC | Kshitij Sudan, Arm |
-
 
 >> * UCX: "State of the Union" (1h), Gilad, Pasha
 >> * UCX for Spark (1h), Yossi
