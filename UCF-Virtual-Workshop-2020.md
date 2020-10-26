@@ -24,7 +24,7 @@ Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 |       | 10:00-11:00 | UCP Active messages API                                            | Yossi Itigin, Nvidia |
 |       | 11:00-12:00 | UCX development in Huawei                                          | Alex Margolin, Huawei  |
 |       | |                                                     |   |
-| 12/02 | 08:00-09:00 | BlazeSQL with UCX                                                  | Rodrigo Aramburu and Felipe Aramburu |
+| 12/02 | 08:00-09:00 | BlazeSQL with UCX                                                  | Rodrigo Aramburu and Felipe Aramburu, BlazingSQL |
 |       | 09:00-10:00 | Charm++ with UCX                                                   | Nitin Bhat, Charmworks |
 |       | 10:00-10:30 | MPICH/UCX Update                                                   | Ken Raffenetti ,Argonne National Laboratory  |
 |       | 10:40-11:40 | UCX counters in [Score-P](https://www.vi-hps.org/projects/score-p/) and [Vampir](https://vampir.eu/)| Shuki, Huawei |
