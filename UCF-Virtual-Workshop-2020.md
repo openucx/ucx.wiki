@@ -17,7 +17,7 @@ Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 | 11/30 | 08:00-09:00 | UCF State of the Union                                           | Gilad Shainer, Nvidia & Pavel Shamis, Arm   |
 |       | 09:00-10:00 | GPU memory support                                                   | Yossi Itigin, Nvidia    |
 |       | 10:00-11:00 | ROCM + UCX Plans                                                   | Sourav Chandra, AMD |
-|       | 11:00-12:00 | UCX for Sparck                                                     | Yossi Itigin, Nvidia   |
+|       | 11:00-12:00 | UCX for Apache Spark                                                     | Yossi Itigin, Nvidia   |
 |       | 12:00-13:00 | UCX Python - Dask/RAPIDS                         | Ben Zaitlen, NVIDIA, Peter Entschev, NVIDIA, Matthew Baker, ORNL|
 |       | |                                                     |   |
 | 12/01 | 08:00-09:00 | UCF - Future directions                                            | Steve Poole, Los Alamos National Laboratory   |
