@@ -39,7 +39,7 @@ Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 |       | 11:00-12:00 | Until UCC is available - UCG status update                         | Alex Margolin, Huawei |
 |       | 12:00-12:30 | Open Smart NIC API - OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage | Megan Grodowitz, Arm |
 |       | |                                                     |   |
-
+<!---
 >> * UCX: "State of the Union" (1h), Gilad, Pasha
 >> * UCX for Spark (1h), Yossi
 >> * GPU memory support (1h), Yossi
@@ -84,3 +84,4 @@ Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 
 > ### Open RDMA
 > * RDMA-Core State of the Union by Jason G.
+---!>
