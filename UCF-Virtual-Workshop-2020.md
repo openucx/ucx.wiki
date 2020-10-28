@@ -29,13 +29,13 @@ Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 | 12/02 | 08:00-09:00 | BlazeSQL with UCX                                                  | Rodrigo Aramburu and Felipe Aramburu, BlazingSQL |
 |       | 09:00-10:00 | Charm++ with UCX                                                   | Nitin Bhat, Charmworks |
 |       | 10:00-10:30 | MPICH/UCX Update                                                   | Ken Raffenetti ,Argonne National Laboratory  |
-|       | 10:40-11:40 | UCX counters in [Score-P](https://www.vi-hps.org/projects/score-p/) and [Vampir](https://vampir.eu/)| Shuki, Huawei |
+|       | 10:40-11:40 | UCX counters in [Score-P](https://www.vi-hps.org/projects/score-p/) and [Vampir](https://vampir.eu/)| Shuki Zanyovka, Huawei |
 |       | 11:40-12:40 | Unified Communication Datatypes - State of the Union               | Pavan Balaji, Argonne National Laboratory |
 |       | 12:40-13:00 | Arm IP building blocks and standards for SmartNIC | Kshitij Sudan, Arm |
 |       | |                                                     |   |
 | 12/03 | 08:00-09:00 | UCC Overview and current status                                    | Manju Gorentla, Nvidia |
 |       | 09:00-10:00 | One-to-many UCT transports, part 1: Shared-memory                  | Alex Margolin, Huawei |
-|       | 10:00-11:00 | One-to-many UCT transports, part 2: Multicast                      | Morad, Huawei |
+|       | 10:00-11:00 | One-to-many UCT transports, part 2: Multicast                      | Morad Horany, Huawei |
 |       | 11:00-12:00 | Until UCC is available - UCG status update                         | Alex Margolin, Huawei |
 |       | 12:00-12:30 | Open Smart NIC API - OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage | Megan Grodowitz, Arm |
 |       | |                                                     |   |
