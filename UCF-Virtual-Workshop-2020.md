@@ -37,6 +37,7 @@ Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 |       | 09:00-09:30 | One-to-many UCT transports, part 1: Shared-memory                  | Alex Margolin, Huawei |
 |       | 09:30-10:00 | One-to-many UCT transports, part 2: Multicast                      | Morad Horany, Huawei |
 |       | 10:00-11:00 | Until UCC is available - UCG status update                         | Alex Margolin, Huawei |
+|       | 11:00-12:00 | RDMA-CORE Linux kernel and user space updates                      | Jason Gunthorpe, Nvidia |
 |       | 11:00-12:00 | Scaling Facebook's Deep Learning Recommender Model (DLRM) with UCC/XCCL | Josh Ladd, Nvidia / Srinivas, Facebook |
 |       | 12:00-12:30 | Open Smart NIC API - OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage | Megan Grodowitz, Arm |
 |       | |                                                     |   |
