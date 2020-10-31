@@ -62,8 +62,8 @@ Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 >  * What is needed to support DPUs ? (TBD) (TBD)
 >  * How are we doing for ML/DL related workloads ? (TBD) (TBD)
 >  * Implementation related discussion (TBD)(TBD)
->>  * One-to-many UCT transports, part 1: Shared-memory (1h), Alex
->>  * One-to-many UCT transports, part 2: Multicast (1h), Morad
+>>  * One-to-many UCT transports, part I: Shared-memory (1h), Alex
+>>  * One-to-many UCT transports, part II: Multicast (1h), Morad
 >>  * Until UCC is available - UCG status update (1h), Alex
 
 >> ### UCX-Py
