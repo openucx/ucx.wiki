@@ -8,7 +8,7 @@ Nov 30 - Dec 3 (4 days)
 Register [here](https://forms.gle/gTQkTHvt81chD3C36)
 
 ## Location
-Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
+Virtual - ZOOM (Zoom link to be provided)
 
 ## Agenda
 ### Open UCX Agenda (USA Central time zone)
