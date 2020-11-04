@@ -37,9 +37,10 @@ Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 |       | 09:00-09:30 | One-to-many UCT transports, part I: Shared-memory                  | Alex Margolin, Huawei |
 |       | 09:30-10:00 | One-to-many UCT transports, part II: Multicast                      | Morad Horany, Huawei |
 |       | 10:00-11:00 | Until UCC is available - UCG status update                         | Alex Margolin, Huawei |
-|       | 11:00-12:00 | RDMA-CORE Linux kernel and user space updates                      | Jason Gunthorpe, Nvidia |
-|       | 12:00-13:00 | Scaling Facebook's Deep Learning Recommender Model (DLRM) with UCC/XCCL | Josh Ladd, Nvidia / Srinivas, Facebook |
-|       | 13:00-13:30 | Open Smart NIC API - OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage | Megan Grodowitz, Arm |
+|       | 11:00-11:45 | RDMA-CORE Linux kernel and user space updates                      | Jason Gunthorpe, Nvidia |
+|       | 11:45-12:30 | RDMA-CORE DMABUF                      | Jianxin Xiong, Intel |
+|       | 12:30-13:30 | Scaling Facebook's Deep Learning Recommender Model (DLRM) with UCC/XCCL | Josh Ladd, Nvidia / Srinivas, Facebook |
+|       | 13:30-14:00 | Open Smart NIC API - OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage | Megan Grodowitz, Arm |
 |       | |                                                     |   |
 <!---
 >> * UCX: "State of the Union" (1h), Gilad, Pasha
