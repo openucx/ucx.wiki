@@ -26,7 +26,7 @@ Virtual - ZOOM (Zoom link to be provided)
 |       | 11:00-12:00 | UCX development in Huawei                                          | Alex Margolin, Huawei  |
 |       | 12:00-13:00 | Open Smart NIC API - State of the Union                            | Steve Poole, Los Alamos National Laboratory |
 |       | |                                                     |   |
-| 12/02 | 08:00-09:00 | BlazingSQL with UCX                                                  | Rodrigo Aramburu and Felipe Aramburu, BlazingSQL |
+| 12/02 | 08:00-09:00 | BlazingSQL with UCX                                                  | Rodrigo Aramburu & Felipe Aramburu, BlazingSQL |
 |       | 09:00-10:00 | Charm++ with UCX                                                   | Nitin Bhat, Charmworks |
 |       | 10:00-10:30 | MPICH/UCX Update                                                   | Ken Raffenetti ,Argonne National Laboratory  |
 |       | 10:40-11:40 | UCX counters in [Score-P](https://www.vi-hps.org/projects/score-p/) and [Vampir](https://vampir.eu/)| Shuki Zanyovka, Huawei |
@@ -39,7 +39,7 @@ Virtual - ZOOM (Zoom link to be provided)
 |       | 10:00-11:00 | Until UCC is available - UCG status update                         | Alex Margolin, Huawei |
 |       | 11:00-11:45 | RDMA-CORE Linux kernel and user space updates                      | Jason Gunthorpe, Nvidia |
 |       | 11:45-12:30 | RDMA-CORE DMABUF                      | Jianxin Xiong, Intel |
-|       | 12:30-13:30 | Scaling Facebook's Deep Learning Recommender Model (DLRM) with UCC/XCCL | Josh Ladd, Nvidia / Srinivas, Facebook |
+|       | 12:30-13:30 | Scaling Facebook's Deep Learning Recommender Model (DLRM) with UCC/XCCL | Josh Ladd, Nvidia & Srinivas, Facebook |
 |       | 13:30-14:00 | Open Smart NIC API - OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage | Megan Grodowitz, Arm |
 |       | |                                                     |   |
 <!---
