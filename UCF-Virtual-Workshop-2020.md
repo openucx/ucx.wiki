@@ -10,7 +10,7 @@ Register [here](https://forms.gle/gTQkTHvt81chD3C36)
 ## Location
 Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 
-## Agenda Laundry List
+## Agenda
 ### Open UCX Agenda (USA Central time zone)
 | Date  | Time        | Topic                                                              | Speaker/Moderator|
 |-------|-------------|--------------------------------------------------------------------|------------------|
