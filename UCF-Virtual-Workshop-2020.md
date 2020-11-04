@@ -69,7 +69,7 @@ Virtual - ZOOM (Link to the zoom will be shared on the mailing list)
 
 >> ### UCX-Py
 >> * UCX-Py Overview and roadmap (30-45 min) (Someone from RAPIDS Team)
->> * BlazeSQL with UCX
+>> * BlazingSQL with UCX
 
 > Other potential topics 
 > * Support for GPUs (TBD) (TBD)
