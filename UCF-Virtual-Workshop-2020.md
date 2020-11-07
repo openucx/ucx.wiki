@@ -15,13 +15,13 @@ Virtual - ZOOM (Zoom link to be provided)
 | Date  | Time        | Topic                                                              | Speaker/Moderator|
 |-------|-------------|--------------------------------------------------------------------|------------------|
 | 11/30 | 08:00-09:00 | UCF State of the Union                                           | Gilad Shainer, Nvidia & Pavel Shamis, Arm   |
-|       | 09:00-10:00 | GPU memory support                                                   | Yossi Itigin, Nvidia    |
+|       | 09:00-10:00 | <details><summary>GPU memory support</summary><p>Seamless support of GPU buffers communication introduces yet another dimension for designing optimal data transfer protocols. In this talk we will have open discussion about outstanding issues and challenges, including out-of-box performance, PCI topology support, rendezvous protocols, memory type cache and memory hooks, and more. </p></details>  | <details><summary>Yossi Itigin, Nvidia</summary><p>Yossi Itigin is a UCX team lead at NVIDIA, focuses on high-performance communication middleware, and a maintainer of OpenUCX project. Prior to joining NVIDIA, Mr. Itigin spent nine years at Mellanox Technologies in different technical roles, all related to developing and optimizing RDMA software. </p></details>   |
 |       | 10:00-11:00 | ROCM + UCX Plans                                                   | Sourav Chandra, AMD |
 |       | 11:00-12:00 | UCX for Apache Spark                                                     | Yossi Itigin, Nvidia   |
 |       | 12:00-13:00 | UCX Python - Dask/RAPIDS                         | Ben Zaitlen, NVIDIA, Peter Entschev, NVIDIA, Matthew Baker, ORNL|
 |       | |                                                     |   |
 | 12/01 | 08:00-09:00 | UCF - Future directions                                            | Steve Poole, Los Alamos National Laboratory   |
-|       | 09:00-10:00 | UCP Protocols v2                                                   | Yossi Itigin, Nvidia    |
+|       | 09:00-10:00 | <details><summary>UCP Protocols v2</summary><p>In order to achieve out-of-box performance, UCX must select the optimal protocol for the given scenario, considering factors such as buffer length, memory locality, and data layout. In this talk we will present and discuss the next version of protocol selection mechanism, and make sure it will be able to handle that task.</p></details>                                               | <details><summary>Yossi Itigin, Nvidia</summary><p>Yossi Itigin is a UCX team lead at NVIDIA, focuses on high-performance communication middleware, and a maintainer of OpenUCX project. Prior to joining NVIDIA, Mr. Itigin spent nine years at Mellanox Technologies in different technical roles, all related to developing and optimizing RDMA software. </p></details>   |
 |       | 10:00-11:00 | UCP Active messages API                                            | Yossi Itigin, Nvidia |
 |       | 11:00-12:00 | UCX development in Huawei                                          | Alex Margolin, Huawei  |
 |       | 12:00-13:00 | Open Smart NIC API - State of the Union                            | Steve Poole, Los Alamos National Laboratory |
@@ -31,7 +31,7 @@ Virtual - ZOOM (Zoom link to be provided)
 |       | 10:00-10:30 | MPICH/UCX Update                                                   | Ken Raffenetti ,Argonne National Laboratory  |
 |       | 10:40-11:40 | UCX counters in [Score-P](https://www.vi-hps.org/projects/score-p/) and [Vampir](https://vampir.eu/)| Shuki Zanyovka, Huawei |
 |       | 11:40-12:40 | Unified Communication Datatypes - State of the Union               | Pavan Balaji, Argonne National Laboratory |
-|       | 12:40-13:00 | Arm IP building blocks and standards for SmartNIC | Kshitij Sudan, Arm |
+|       | 12:40-13:00 | <details><summary>Arm IP building blocks and standards for SmartNIC</summary><p>This talk describes the building-blocks available from Arm for modern SmartNICs/DPUs along with relevant standards enabling operating systems to boot on Arm-based SmartNICs without modification. Support for interfaces like CXL in Arm IP that targets future SmartNIC architectures is also discussed.</p></details> | <details><summary>Kshitij Sudan, Arm</summary><p>Kshitij the Technical Assistant to the GM of Arm’s Infrastructure business unit. He is a systems architect and focuses on enabling Arm customers targeted different market segments using Arm IP. Kshitij holds a PhD in computer architecture from University of Utah.</p></details>  |
 |       | |                                                     |   |
 | 12/03 | 08:00-09:00 | UCC: Design and Implementation of Next Generation Collectives Library | Manju Gorentla, Nvidia |
 |       | 09:00-09:30 | One-to-many UCT transports, part I: Shared-memory                  | Alex Margolin, Huawei |
