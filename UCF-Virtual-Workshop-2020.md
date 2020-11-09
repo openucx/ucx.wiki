@@ -37,7 +37,7 @@ Virtual - ZOOM (Zoom link to be provided)
 |       | 09:30-10:00 | One-to-many UCT transports, part II: Multicast                      | Morad Horany, Huawei |
 |       | 10:00-11:00 | Until UCC is available - UCG status update                         | Alex Margolin, Huawei |
 |       | 11:00-11:45 | RDMA-CORE Linux kernel and user space updates                      | Jason Gunthorpe, Nvidia |
-|       | 11:45-12:30 | RDMA-CORE DMABUF                      | Jianxin Xiong, Intel |
+|       | 11:45-12:30 | <details><summary>RDMA-CORE: DMA-BUF based GPU RDMA Support</summary><p><sub> The capability of using GPU memory in RDMA operations (a.k.a GPU Direct RDMA) is important for scale-out configuration of GPU computation. In this talk, a dma-buf based approach is presented to enable such capability in the upstream Linux kernel and user space rdma-core libraries.</sub></p></details> | <details><summary>Jianxin Xiong, Intel</summary><p><sub>Jianxin Xiong works for Intel. His experience covers various layers of interconnection software stack, such as RDMA drivers in Linux kernel, RDMA device virtualization, Open Fabric Interface, DAPL, Tag Matching Interface, and MPI. His current focus is GPU/accelerator scale-out with RDMA devices.</sub></p></details> |
 |       | 12:30-13:30 | Scaling Facebook's Deep Learning Recommender Model (DLRM) with UCC/XCCL | Josh Ladd, Nvidia & Srinivas, Facebook |
 |       | 13:30-14:00 | Open Smart NIC API - OpenSHMEM I/O Extensions for Fine-grained Access to Persistent Memory Storage | Megan Grodowitz, Arm |
 |       | |                                                     |   |
