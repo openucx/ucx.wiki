@@ -2,7 +2,9 @@ UCX uses Git for source code management, Jenkins for continuous integration, and
 
 ## General guidelines ##
 
-1. Follow the [code style](https://github.com/openucx/ucx/blob/master/docs/CodeStyle.md) and [logging style](https://github.com/openucx/ucx/blob/master/docs/LoggingStyle.md)
+1. Follow the [code style](https://github.com/openucx/ucx/blob/master/docs/CodeStyle.md) and [logging style](https://github.com/openucx/ucx/blob/master/docs/LoggingStyle.md).
+
+1. Use [automatic code style checking](https://github.com/openucx/ucx/wiki/Codestyle-Checking) to format your code.
 
 1. Format the commit message as follows:  
   `MODULE/UNIT1/UNIT2/..: Summary`  
