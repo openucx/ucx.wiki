@@ -39,3 +39,4 @@ ______________________________________________________________________________
  * [2020-08-17](https://docs.google.com/document/d/1aF2M-TRvoPlAINDnMv01KaLYgcZxboMslNXLrNqwq7k/)
  * [2020-08-31] No notes
  * [2020-09-14](https://docs.google.com/document/d/1YfJJX0rJA6OWBGTfYx33EYv03BDTG0oWRSpE_gZzJzQ/)
+ * [2020-12-14] Internal UCD/UCP API discussion [link](https://github.com/artpol84/poc/blob/master/UCX/2020_12_14_UCD_UCP_int_API/2020_12_02_UCD_to_UCP_internal_API.pdf)
