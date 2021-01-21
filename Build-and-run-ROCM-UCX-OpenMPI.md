@@ -56,6 +56,11 @@ https://rocm.github.io/ROCmInstall.html
 
 ## Build
 
+### Install Pre-requisites for Ubuntu
+```
+sudo apt install git m4 autoconf automake libtool flex
+```
+
 ### Set environment variable
 ```
 export INSTALL_DIR=/path/to/install
@@ -67,18 +72,18 @@ export OMPI_DIR=$INSTALL_DIR/ompi
 ```
 git clone https://github.com/openucx/ucx.git
 cd ucx
-git checkout v1.8.0
+git checkout v1.10.0
 ./autogen.sh
 mkdir build
 cd build
-../contrib/configure-opt --prefix=$UCX_DIR --with-rocm=/opt/rocm --without-knem --without-cuda
+../contrib/configure-opt --prefix=$UCX_DIR --with-rocm=/opt/rocm --without-knem --without-cuda --enable-gtest --enable-examples 
 make
 make install
 ```
 
 ### OpenMPI
 ```
-git clone --recursive -b v4.0.3 https://github.com/open-mpi/ompi.git
+git clone --recursive -b v4.1.x https://github.com/open-mpi/ompi.git
 cd ompi
 ./autogen.pl
 mkdir build
@@ -89,12 +94,13 @@ make install
 ```
 
 ### ROCM enabled OSU
-This is an OSU version which has been ported to ROCM stack.
+The OSU Micro Benchmarks v5.7 (12/11/2020) ([link](http://mvapich.cse.ohio-state.edu/static/media/mvapich/CHANGES-OMB.txt)) added to evaluate the performance of various primitives with AMD GPU device and ROCm support. This functionality is exposed when configured with --enable-rocm option. We can use the following steps to compile OMB:
 ```
-git clone https://github.com/yuq/osu-micro-benchmarks-5.3.2.git osu
+wget http://mvapich.cse.ohio-state.edu/download/mvapich/osu-micro-benchmarks-5.7.tar.gz
+tar xvf osu-micro-benchmarks-5.7.tar.gz
+mv osu-micro-benchmarks-5.7 osu
 cd osu
-./configure --enable-rocm --with-rocm=/opt/rocm CC=$OMPI_DIR/bin/mpic++ CXX=$OMPI_DIR/bin/mpicxx LDFLAGS="-L$OMPI_DIR/lib/ -lmpi -L/opt/rocm/lib/ -lamdhip64" CPPFLAGS="-std=c++11"
-make
+./configure --enable-rocm --with-rocm=/opt/rocm CC=$OMPI_DIR/bin/mpicc CXX=$OMPI_DIR/bin/mpicxx LDFLAGS="-L$OMPI_DIR/lib/ -lmpi -L/opt/rocm/lib/ $(hipconfig -C) -lamdhip64" CPPFLAGS="-std=c++11"
 ```
 
 ## Run
