@@ -72,7 +72,7 @@ export OMPI_DIR=$INSTALL_DIR/ompi
 ```
 git clone https://github.com/openucx/ucx.git
 cd ucx
-git checkout v1.10.0
+git checkout v1.10.x
 ./autogen.sh
 mkdir build
 cd build
