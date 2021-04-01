@@ -20,7 +20,7 @@ API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.7/ucx-v1
    [[OpenMPI and OpenSHMEM with UCX|OpenMPI-and-OpenSHMEM-installation-with-UCX]]  
    [[MPICH with UCX|MPICH-Installation-with-UCX]]
    
-   ![](https://github.com/openucx/ucx/wiki/diagrams/annual_release_schedule.png)
+  <!--- ![](https://github.com/openucx/ucx/wiki/diagrams/annual_release_schedule.png)) --->
 
 ### Major Release schedule 2021 (Tentative)
 
