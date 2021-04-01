@@ -22,14 +22,14 @@ API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.7/ucx-v1
    
    ![](https://github.com/openucx/ucx/wiki/diagrams/annual_release_schedule.png)
 
-### Major Release schedule 2020 (Tentative)
+### Major Release schedule 2021 (Tentative)
 
 | Version  | Branch    | Release     |
 |----------|-----------|-------------|
-| 1.8.0    | January   | April       |
-| 1.8.1    | January   | July       |
-| 1.9.0    | May       | September  |
-| 1.10.0   | November  | January    |
+| 1.10.0   | December  | March       |
+| 1.11.0   | June      | August      |
+
+
 
 ### Documentation
    [Slides](http://www.openucx.org/wp-content/uploads/2015/08/UCX_OpenSHMEM_2015.pdf)       
