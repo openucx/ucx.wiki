@@ -72,7 +72,7 @@ export OMPI_DIR=$INSTALL_DIR/ompi
 ```
 git clone https://github.com/openucx/ucx.git
 cd ucx
-git checkout v1.10.x
+# git checkout v1.10.x # optional to use v1.10.x branch
 ./autogen.sh
 mkdir build
 cd build
@@ -105,15 +105,17 @@ cd osu
 
 ## Run
 ### intra node
+Use UCX_RNDV_THRESH environment variable to lower the rendezvous threshold from the 8KB default to 128B to improve the midrange performance.
 ```
 cd osu
-$OMPI_DIR/bin/mpirun -np 2 -mca btl '^openib' mpi/pt2pt/osu_bw -d rocm D D
+$OMPI_DIR/bin/mpirun -np 2 -mca btl '^openib' -x UCX_RNDV_THRESH=128 mpi/pt2pt/osu_bw -d rocm D D
 ```
 
 ### inter node
+Use the UCX_RNDV_PIPELINE_SEND_THRESH and UCX_RNDV_FRAG_SIZE environment variables to improve the large messages performance between 2 nodes.
 ```
 cd osu
-$OMPI_DIR/bin/mpirun -np 2 -host <host1 ip>,<host2 ip> -mca btl '^openib' mpi/pt2pt/osu_bw -d rocm D D
+$OMPI_DIR/bin/mpirun -np 2 -host <host1 ip>,<host2 ip> -mca btl '^openib' -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m mpi/pt2pt/osu_bw -d rocm D D
 ```
 
 If you see OSU hang with error message:
