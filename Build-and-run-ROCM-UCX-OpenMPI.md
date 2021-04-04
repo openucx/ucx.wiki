@@ -1,3 +1,16 @@
+- [Preparation](##Preparation)
+  - [Device](### Device)
+  - [Sanity Check for Large BAR setting](### Sanity Check for Large BAR setting)
+  - [BIOS setting](### BIOS setting)
+  - [Install ROCM](### Install ROCM)
+- [Build](## Build)
+  - [Install Pre-requisites for Open MPI on Ubuntu](### Install Pre-requisites for Open MPI on Ubuntu)
+  - [Set environment variable](### Set environment variable)
+  - [UCX](### UCX)
+  - [Open MPI](### Open MPI)
+  - [ROCM enabled OSU](### ROCM enabled OSU)
+
+
 ## Preparation
 
 ### Device 
@@ -56,7 +69,7 @@ https://rocm.github.io/ROCmInstall.html
 
 ## Build
 
-### Install Pre-requisites for Ubuntu
+### Install Pre-requisites for Open MPI on Ubuntu
 ```
 sudo apt install git m4 autoconf automake libtool flex
 ```
@@ -81,7 +94,7 @@ make
 make install
 ```
 
-### OpenMPI
+### Open MPI
 ```
 git clone --recursive -b v4.1.x https://github.com/open-mpi/ompi.git
 cd ompi
