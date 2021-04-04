@@ -60,11 +60,21 @@ address buf 0x7efa41c00000
 Segmentation fault
 ```
 
-## BIOS setting
+## BIOS settings
 
-For example, on the Supermicro server (SYS-4029GP-TRT2), we need to change the following BIOS setting to make it work:
-- Go to the BIOS, and look for the "PCIe/PCI/PnP Configuration"
-- modify the "MMIO High Base" from "56T" to "4T"
+To resolve the BAR memory issue mentioned above, you should check the following BIOS settings.
+- For typical scenario relates to BAR, please visit [BAR Memory Overview](https://rocmdocs.amd.com/en/latest/GCN_ISA_Manuals/PCIe-features.html#bar-memory-overview) in the ROCm documentation
+- In the System BIOS, look for the "PCIe/PCI/PnP Configuration"
+  - For example on the Supermicro server (SYS-4029GP-TRT2), you should look into the following:
+```
+Advanced->PCIe/PCI/PnP configuration-> Above 4G Decoding = Enabled
+Advanced->PCIe/PCI/PnP Configuration->MMIOH Base = 512G
+Advanced->PCIe/PCI/PnP Configuration->MMIO High Size = 256G
+```
+
+For descriptions to all relevant settings, please read:
+ - "Chapter 2 BIOS Options and Their Benefits" in the [Workload Tuning Guide for AMD EPYC™ 7002 Series Processor Based Servers](https://developer.amd.com/wp-content/resources/56745_0.80.pdf)
+ - [AMD I/O Power Management Utility](https://developer.amd.com/iopm-utility/)
 
 ## Install ROCm
 Install instruction is here:
