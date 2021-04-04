@@ -2,13 +2,13 @@
   - [Device](#Device)
   - [Sanity Check for Large BAR setting](#Sanity-Check-for-Large-BAR-setting)
   - [BIOS setting](#BIOS-setting)
-  - [Install ROCM](#Install-ROCM)
+  - [Install ROCm](#Install-ROCm)
 - [Build](#Build)
   - [Install Pre-requisites for Open MPI on Ubuntu](#Install-Pre-requisites-for-Open-MPI-on-Ubuntu)
   - [Set environment variable](#Set-environment-variable)
   - [UCX](#UCX)
   - [Open MPI](#Open-MPI)
-  - [ROCM enabled OSU](#ROCM-enabled-OSU)
+  - [ROCm enabled OSU](#ROCm-enabled-OSU)
 - [Run](#Run)
   - [Run Intranode](#Run-Intranode)
   - [Run Internode](#Run-Internode)
@@ -66,7 +66,7 @@ For example, on the Supermicro server (SYS-4029GP-TRT2), we need to change the f
 - Go to the BIOS, and look for the "PCIe/PCI/PnP Configuration"
 - modify the "MMIO High Base" from "56T" to "4T"
 
-## Install ROCM
+## Install ROCm
 Install instruction is here:
 https://rocm.github.io/ROCmInstall.html
 
@@ -109,7 +109,7 @@ make
 make install
 ```
 
-## ROCM enabled OSU
+## ROCm enabled OSU
 
 The OSU Micro Benchmarks v5.7 (12/11/2020) ([link](http://mvapich.cse.ohio-state.edu/static/media/mvapich/CHANGES-OMB.txt)) added to evaluate the performance of various primitives with AMD GPU device and ROCm support. This functionality is exposed when configured with --enable-rocm option. We can use the following steps to compile OMB:
 
