@@ -72,8 +72,8 @@ Advanced->PCIe/PCI/PnP Configuration->MMIOH Base = 512G
 Advanced->PCIe/PCI/PnP Configuration->MMIO High Size = 256G
 ```
 
-For descriptions to all relevant settings, please read:
- - "Chapter 2 BIOS Options and Their Benefits" in the [Workload Tuning Guide for AMD EPYC™ 7002 Series Processor Based Servers](https://developer.amd.com/wp-content/resources/56745_0.80.pdf)
+For descriptions to all relevant BIOS settings for AMD EPYC Rome CPUs:
+ - Please read "**Chapter 3.4 HPC and Telco Settings**" on pages 23-25 of the [Workload Tuning Guide for AMD EPYC™ 7002 Series Processor Based Servers](https://developer.amd.com/wp-content/resources/56745_0.80.pdf) for the recommended BIOS settings for HPC. The non-default options in the guide are highlighted at the bottom of this wiki page.
  - [AMD I/O Power Management Utility](https://developer.amd.com/iopm-utility/)
 
 ## Install ROCm
@@ -163,3 +163,47 @@ rc_iface.c:778  UCX  ERROR error modifying QP to RTR: Invalid argument
 ```
 
 you are running on GID-based multi-host setup, try again with `UCX_IB_ADDR_TYPE=ib_global`.
+
+## BIOS options
+
+To troubleshoot performance issue, you may also want to check the system BIOS settings. As mentioned in the BIOS section above, in the "**Chapter 3.4 HPC and Telco Settings**" on pages 23-25 of the [Workload Tuning Guide for AMD EPYC™ 7002 Series Processor Based Servers](https://developer.amd.com/wp-content/resources/56745_0.80.pdf) for the recommended BIOS settings for HPC. The non-default options in the guide are highlighted here:
+
+| Infinity Fabric Settings | Options | 
+| --- | --- |
+| xGMI Link Width Control | Manual |
+| xGMI Max Link Width | 1 (x16) |
+| xGMI Max Link Width Control | Manual |
+| xGMI Force Link Width | Enable |
+| xGMI Force Link Width | x16 |
+| APBDIS | 1 |
+| Fixed SOC P-State [see ABDIS] | P0 | 
+
+| NUMA and Memory | Option |
+| --- | --- |
+| ACPI SRAT L3 Cache as NUMA Domain | default |
+| ACPI SLIT Distance Control | Manual |
+| ACPI SLIT Remote Relative Distance | 22 |
+| NUMA Nodes per Socket (NPS) | 4/2 |
+| Memory Clock Speed| 1600 MHz |
+| TSME | Disabled |
+
+| Power Efficiency Settings | Option | 
+| --- | --- |
+| Determinism Control | Enabled |
+| Determinism Slider | Power |
+| cTDP Control | Manual |
+| cTDP | OPN Max |
+| Package Power Limit Control | Manual |
+| Package Power Limit | OPN Max |
+
+| Processor Core Settings | Option |
+| --- | --- |
+| SMT Control | Disabled |
+
+| I/O Settings | Option|
+| --- | --- |
+| Local APIC Mode | X2APIC |
+| PCIe 10-Bit Tag Support | Enabled | 
+| Preferred I/O | Enabled if Only One IB NIC |
+| Preferred I/O Bus | IB NIC Bus Number |
+| IOMMU | Disabled |
