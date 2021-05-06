@@ -13,7 +13,7 @@ $ make -j8 install
 API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.10/ucx-v1.10.pdf)  [HTML](http://openucx.github.io/ucx/api/v1.10/html/index.html)  
 
 ### UCX API examples
-   https://github.com/openucx/ucx/tree/master/test/examples
+   https://github.com/openucx/ucx/tree/master/examples
   
 ### Running UCX
    [[UCX internal performance tests|Performance measurement]]  
