@@ -4,9 +4,9 @@ Planing wiki page https://github.com/openucx/ucx/wiki/UCF-Virtual-Workshop-2020
 ### Download and Install latest stable [release v1.9.0](https://github.com/openucx/ucx/releases/download/v1.9.0/ucx-1.9.0.tar.gz)
 
 ```console
-$ wget https://github.com/openucx/ucx/releases/download/v1.9.0/ucx-1.9.0.tar.gz
-$ tar xzf ucx-1.9.0.tar.gz
-$ cd ucx-1.9.0
+$ wget https://github.com/openucx/ucx/releases/download/v1.10.0/ucx-1.10.0.tar.gz
+$ tar xzf ucx-1.10.0.tar.gz
+$ cd ucx-1.10.0
 $ ./contrib/configure-release --prefix=$PWD/install
 $ make -j8 install
 ```
