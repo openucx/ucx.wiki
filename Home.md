@@ -1,11 +1,11 @@
 ### UCF Hackathon 2020
 Planing wiki page https://github.com/openucx/ucx/wiki/UCF-Virtual-Workshop-2020
 
-### Download and Install latest stable [release v1.10.0](https://github.com/openucx/ucx/releases/download/v1.10.0/ucx-1.10.0.tar.gz)
+### Download and Install latest stable [release v1.10.1](https://github.com/openucx/ucx/releases/download/v1.10.0/ucx-1.10.1.tar.gz)
 
 ```console
-$ wget https://github.com/openucx/ucx/releases/download/v1.10.0/ucx-1.10.0.tar.gz
-$ tar xzf ucx-1.10.0.tar.gz
+$ wget https://github.com/openucx/ucx/releases/download/v1.10.0/ucx-1.10.1.tar.gz
+$ tar xzf ucx-1.10.1.tar.gz
 $ cd ucx-1.10.0
 $ ./contrib/configure-release --prefix=$PWD/install
 $ make -j8 install
