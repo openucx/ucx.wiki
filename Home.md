@@ -6,7 +6,7 @@ Planing wiki page https://github.com/openucx/ucx/wiki/UCF-Virtual-Workshop-2020
 ```console
 $ wget https://github.com/openucx/ucx/releases/download/v1.10.0/ucx-1.10.1.tar.gz
 $ tar xzf ucx-1.10.1.tar.gz
-$ cd ucx-1.10.0
+$ cd ucx-1.10.1
 $ ./contrib/configure-release --prefix=$PWD/install
 $ make -j8 install
 ```
