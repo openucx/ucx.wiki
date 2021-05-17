@@ -141,7 +141,7 @@ Use `UCX_RNDV_THRESH` environment variable to lower the rendezvous threshold fro
 
 ```
 cd osu
-$OMPI_DIR/bin/mpirun -np 2 -mca btl '^openib' -x UCX_RNDV_THRESH=128 mpi/pt2pt/osu_bw -d rocm D D
+$OMPI_DIR/bin/mpirun -np 2 --mca btl '^openib' --mca pml ucx -x UCX_RNDV_THRESH=128 mpi/pt2pt/osu_bw -d rocm D D
 ```
 
 ## Run Internode
@@ -150,7 +150,7 @@ Use the `UCX_RNDV_PIPELINE_SEND_THRESH` and `UCX_RNDV_FRAG_SIZE` environment var
 
 ```
 cd osu
-$OMPI_DIR/bin/mpirun -np 2 -host <host1 ip>,<host2 ip> -mca btl '^openib' -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m mpi/pt2pt/osu_bw -d rocm D D
+$OMPI_DIR/bin/mpirun -np 2 -host <host1 ip>,<host2 ip> --mca btl '^openib' --mca pml ucx -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m mpi/pt2pt/osu_bw -d rocm D D
 ```
 
 # Troubleshooting
