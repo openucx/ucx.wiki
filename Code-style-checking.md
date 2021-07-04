@@ -1,4 +1,4 @@
-## General
+## Intro
 
 We use clang-format for automatic check of commit compliance with our [code style](https://github.com/openucx/ucx/blob/master/docs/CodeStyle.md).
 
