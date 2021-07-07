@@ -1,6 +1,8 @@
 ## Logging
 
-UCS has logging infrastructure. logging is controlled by a single level: 
+UCS has logging infrastructure. logging is controlled by a single level.
+NOTE: By default, release builds limit the log level to 'debug' for a better performance.
+In order to enable all log levels, use `./contrib/configure-devel' (instead of `./contrib/configure-release') to build UCX.
 
 * fatal - stops the program
 * error - an error which does not stop the program and can be reported back to user.
