@@ -78,7 +78,7 @@ For descriptions to all relevant BIOS settings for AMD EPYC Rome CPUs:
 
 ## Install ROCm
 Install instruction is here:
-https://rocm.github.io/ROCmInstall.html
+https://rocmdocs.amd.com/en/latest/Installation_Guide/Installation-Guide.html
 
 # Build
 
