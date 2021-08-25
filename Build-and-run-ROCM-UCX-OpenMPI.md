@@ -166,44 +166,88 @@ you are running on GID-based multi-host setup, try again with `UCX_IB_ADDR_TYPE=
 
 ## BIOS options
 
-To troubleshoot performance issue, you may also want to check the system BIOS settings. As mentioned in the BIOS section above, in the "**Chapter 3.4 HPC and Telco Settings**" on pages 23-25 of the [Workload Tuning Guide for AMD EPYC™ 7002 Series Processor Based Servers](https://developer.amd.com/wp-content/resources/56745_0.80.pdf) for the recommended BIOS settings for HPC. The non-default options in the guide are highlighted here:
+To troubleshoot performance issue, you may also want to check the system BIOS settings.
 
-| Infinity Fabric Settings | Options | 
-| --- | --- |
-| xGMI Link Width Control | Manual |
-| xGMI Max Link Width | 1 (x16) |
-| xGMI Max Link Width Control | Manual |
-| xGMI Force Link Width | Enable |
-| xGMI Force Link Width | x16 |
-| APBDIS | 1 |
-| Fixed SOC P-State [see ABDIS] | P0 | 
+For the descriptions of the BIOS settings, they can be found in the "**Chapter 3.4 HPC and Telco Settings**" on pages 23-25 of the [Workload Tuning Guide for AMD EPYC™ 7002 Series Processor Based Servers](https://developer.amd.com/wp-content/resources/56745_0.80.pdf)
 
-| NUMA and Memory | Option |
-| --- | --- |
-| ACPI SRAT L3 Cache as NUMA Domain | default |
-| ACPI SLIT Distance Control | Manual |
-| ACPI SLIT Remote Relative Distance | 22 |
-| NUMA Nodes per Socket (NPS) | 4/2 |
-| Memory Clock Speed| 1600 MHz |
-| TSME | Disabled |
+The recommended options for AMD EPYC Rome CPU with the Instinct GPUs are shown below:
 
-| Power Efficiency Settings | Option | 
+| PCIe Settings | Options | 
 | --- | --- |
-| Determinism Control | Enabled |
-| Determinism Slider | Power |
-| cTDP Control | Manual |
-| cTDP | OPN Max |
-| Package Power Limit Control | Manual |
-| Package Power Limit | OPN Max |
+| Advanced > PCIe > Above 4G Decoding | Enable |
 
-| Processor Core Settings | Option |
+| SMT Settings | Options | 
 | --- | --- |
-| SMT Control | Disabled |
+| Advanced > AMD CBS > CPU Common Options > Performance > CCD/Core/Thread Enablement | Accept |
+| Advanced > AMD CBS > CPU Common Options > Performance > CCD/Core/Thread Enablement > SMT Control | Disable |
 
-| I/O Settings | Option|
+| Global Core C-States | Options | 
 | --- | --- |
-| Local APIC Mode | X2APIC |
-| PCIe 10-Bit Tag Support | Enabled | 
-| Preferred I/O | Enabled if Only One IB NIC |
-| Preferred I/O Bus | IB NIC Bus Number |
-| IOMMU | Disabled |
+|  Advanced > AMD CBS > CPU Common Options > Global C-state Control | Auto |
+
+| NUMA Nodes (NPS) | Options |
+| --- | --- |
+| Advanced > AMD CBS > DF Common Options > Memory Addressing > NUMA nodes per socket | NPS4 |
+
+| Memory Interleaving | Options |
+| --- | --- |
+| Advanced > AMD CBS > DF Common Options > Memory Addressing > Memory Interleaving | Auto |
+
+| IOMMU | Options |
+| --- | --- |
+| Advanced > AMD CBS > NBIO Common Options > IOMMU | Disabled |
+
+| PCIe Ten Bit Tag Support | Options | 
+| --- | --- |
+| Advanced > AMD CBS > NBIO Common Options > PCIe Ten Bit Tag Support | Enable |
+
+| Determinism Slider | Options |
+| --- | --- |
+| Advanced > AMD CBS > NBIO Common Options > SMU Common Options > Determinism Control | Manual |
+| Advanced > AMD CBS > NBIO Common Options > SMU Common Options > Determinism Slider | Power  |
+
+| Set cTDP | Options |
+| --- | --- |
+| Advanced > AMD CBS > NBIO Common Options > SMU Common Options > cTDP Control | Manual |
+| Advanced > AMD CBS > NBIO Common Options > SMU Common Options > cTDP | 240 (EPYC 7742) |
+
+| Package Power Limit | Options |
+| --- | --- |
+| Advanced > AMD CBS > NBIO Common Options > SMU Common Options > Package Power Limit Control | Manual |
+| Advanced > AMD CBS > NBIO Common Options > SMU Common Options > Package Power Limit | 240 (EPYC 7742) |
+ 
+| AMD CPU xGMI  | Options |
+| --- | --- |
+| Set AMD CPU xGMI width to 16 bits and speed to 18 Gbps if CPU xGMI is supported by Chassis design | |
+| Advanced > AMD CBS > NBIO Common Options > SMU Common Options > xGMI Link Width Control | Manual |
+| Advanced > AMD CBS > NBIO Common Options > SMU Common Options > xGMI Force Link Width | 2 |
+| Advanced > AMD CBS > NBIO Common Options > SMU Common Options > xGMI Force Link Width Control | Force |
+| Advanced > AMD CBS > DF Common Options > Link > 4-Link xGMI Max Speed | 18Gbps |
+| Advanced > AMD CBS > DF Common Options > Link > 3-Link xGMI Max Speed | 18Gbps |
+
+| APBDIS | Options |
+| --- | --- |
+| Advanced > AMD CBS > NBIO Common Options > SMU Common Options > APBDIS | 1 |
+
+| DF C-States| Options |
+| --- | --- |
+| Advanced > AMD CBS > NBIO Common Options > SMU Common Options > DF Cstates | Auto |
+
+| Fixed SoC P State | Options |
+| --- | --- |
+| Advanced > AMD CBS > NBIO Common Options > SMU Common Options > Fixed SOC Pstate | P0 |
+
+| Memory Speed | Options |
+| --- | --- |
+| Set to max Memory Speed, if using 3200MHz DIMMs | 1600MHz |
+| Advanced > AMD CBS > UMC Common Options > DDR4 Common Options > DRAM Timing Configuration | Accept |
+| Advanced > AMD CBS > UMC Common Options > DDR4 Common Options > DRAM Timing Configuration > Overclock | Enabled |
+| Advanced > AMD CBS > UMC Common Options > DDR4 Common Options > DRAM Timing Configuration > Memory Clock Speed | 1600MHz (for DDR4 3200MHz) |
+
+| RAM Power Down | Options |
+| --- | --- |
+| Advanced > AMD CBS > UMC Common Options > DDR4 Common Options > DRAM Controller Configuration > DRAM Power Options > Power Down Enable | Disabled |
+
+| SME | Options |
+| --- | --- |
+| Advanced > AMD CBS > UMC Common Options > DDR4 Common Options > Security > TSME | Disabled |
