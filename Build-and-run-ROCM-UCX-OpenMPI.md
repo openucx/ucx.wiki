@@ -13,6 +13,7 @@
   - [Run Intranode](#Run-Intranode)
   - [Run Internode](#Run-Internode)
 - [Troubleshooting](#Troubleshooting)
+  - [BIOS options](#BIOS-options)
 
 # Preparation
 
