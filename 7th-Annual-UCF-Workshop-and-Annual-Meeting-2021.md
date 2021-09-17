@@ -8,7 +8,7 @@ The UCF annual meeting will covers multiple topics around the consortium’s gro
 * Unified Communication Collectives (UCC)
 * OpenSNAPI
 * RDMA user-space and kernel subsystem
-* SmartNIC APIs
+* Data Processing Units (DPUs)/SmartNIC APIs
 * Programming Models on top of UCF stack
 * Open MPI, MPICH, OpenSHMEM, Julia, UPC, OpenMP remote offload
 * Machine Learning and data sciences frameworks implemented on top of UCX
