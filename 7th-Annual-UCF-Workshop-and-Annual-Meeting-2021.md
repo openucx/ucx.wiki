@@ -47,7 +47,7 @@ See Proceedings & Video Recordings’ section below for details
 * Jeff Kuehn, LANL
 * Brad Benton, AMD
 * Yanfei Guo, ANL
-* Sameh Sharkawi, IBM
+* Perry Schmidt, IBM
 * Dhabaleswar K. (DK) Panda, OSU
 * Oscar Hernandez, NVIDIA
 
