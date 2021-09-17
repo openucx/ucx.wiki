@@ -1,5 +1,5 @@
-### UCF Hackathon 2020
-Planing wiki page https://github.com/openucx/ucx/wiki/UCF-Virtual-Workshop-2020
+### UCF 2021 annual meeting and workshop
+Call for participation and planning https://github.com/openucx/ucx/wiki/7th-Annual-UCF-Workshop-and-Annual-Meeting-2021
 
 ### Download and Install latest stable [release v1.10.1](https://github.com/openucx/ucx/releases/download/v1.10.0/ucx-1.10.1.tar.gz)
 
