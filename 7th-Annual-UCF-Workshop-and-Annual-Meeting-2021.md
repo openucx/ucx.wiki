@@ -1,4 +1,4 @@
-# 7th Annual UCF Workshop and Annual Meeting 2021 (Nov. 20-Dec. 2, 2021)
+# 7th Annual UCF Workshop and Annual Meeting 2021 (Nov. 30-Dec. 2, 2021)
 
 This is a call for participation for the UCF consortium for its 7th annual meeting and workshop (UCF 2021) which will be held virtually in December 2021. The call is aimed at researchers, network technology implementers, and users who are interested in sharing their ideas with a wider community about their state of the art developments, user experiences and research topics. The submissions can be for technical talks, posters, and tutorials. We also welcome submissions for Birds of Feather (BoF) or Panel sessions on topics of interests to the community..
 
