@@ -50,6 +50,7 @@ See Proceedings & Video Recordings’ section below for details
 * Perry Schmidt, IBM
 * Dhabaleswar K. (DK) Panda, OSU
 * Oscar Hernandez, NVIDIA
+* Pavan Balaji, Facebook
 
 ## Information for Authors:
 
