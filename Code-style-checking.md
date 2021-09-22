@@ -5,7 +5,7 @@ We use clang-format for automatic check of commit compliance with our [code styl
 The tool tokenizes the source code and re-formats it according to the defined style.  
 Unlike checkstyle.pl, it doesn't just find issues - it formats the whole code (or whatever changed by the commit/PR). Any difference from actual code is considered an issue.
 
-Since upstream clang does not support all UCX style guidelines, we forked clang in https://github.com/openucx/llvm-project and added specific tweaks to it. The fork is based on clang 11.
+Since upstream clang does not support all UCX style guidelines, we forked clang in https://github.com/openucx/llvm-project and added specific tweaks to it on the branch 'ucx-clang-format'. The fork is based on clang 11.
 
 ---
 
