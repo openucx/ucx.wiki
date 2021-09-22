@@ -23,6 +23,7 @@ Features of `ucx_perftest`:
 * Supports "batch mode" - write the lists of tests to run to a text file (see example in `contrib/perf`) and run them one after another. Every line is the list of arguments that the tool would normally read as command-line options. They are "appended" to the other command-line arguments, if such were passed.
   * "Cartesian" mode: if several batch files are specified, all possible combinations are executed!
 * Can be compiled with MPI and use it 'mpirun' as a launcher. In order to do it, need to add `--with-mpi` to UCX `./configure` command line.
+* Supports loopback mode, in this case, the process will communicate with itself, so passing server hostname is not allowed.
 
 ```
 $ ucx_perftest  -h
@@ -61,6 +62,9 @@ $ ucx_perftest  -h
      -c <cpu>       set affinity to this CPU (off)
      -O <count>     maximal number of uncompleted outstanding sends (1)
      -i <offset>    distance between consecutive scatter-gather entries (0)
+     -l <loopback>  use loopback connection, in this case,
+                    the process will communicate with itself,
+                    so passing server hostname is not allowed
      -T <threads>   number of threads in the test (1), if >1 implies "-M multi" for UCP
      -B             register memory with NONBLOCK flag
      -b <file>      read and execute tests from a batch file: every line in the
