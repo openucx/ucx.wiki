@@ -3,7 +3,7 @@ In order to make UCX stable and resilient to potential bugs, please read the fol
 
 1. 	Before submitting a Pull Request to the UCX project, please make sure to:
   -	Add a unit-test in gtest for it.   
-[gtest](https://github.com/openucx/ucx/wiki/Testing) was integrated into the UCX project and the tests there are organized according to the project’s structure. Please add your test to the relevant part – UCP/UCT/UCS. 
+[gtest](https://github.com/openucx/ucx/wiki/Testing) was integrated into the UCX project and the tests there are organized according to the project’s structure. Please add your test to the relevant part – UCP/UCT/UCS. Tests are compiled with the C++11 standard flag, meaning most of the language [features](https://en.cppreference.com/w/cpp/11) can be used in test code.
   -	Test the new code you added as much as possible:
      * If you fixed a bug, please make sure that corner cases are covered and that running the test in a loop also passes.
      * If you added a new feature, besides adding a gtest for it, please test it on the largest scale you can. Testing a new feature on a low number of processes is usually not enough to conclude that it works properly.   
