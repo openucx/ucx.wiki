@@ -52,13 +52,13 @@ GDR COPY is a fast copy library from NVIDIA, used to transfer between HOST and G
    ` UCX_RNDV_SCHEME=get_zcopy`
 ## Known Issues
 
-* **CUDA runtime memory Hooks do not work if application statically links to libcudart_static.a**
+* For versions older than v1.12: **CUDA runtime memory Hooks do not work if application statically links to libcudart_static.a**
 
   UCX intercepts CUDA memory allocation calls(cudaMalloc/Free) to populate memory cache to save the cost (around 0.2 us) of pointer type checking with cudacudaPointerGetAttributes() CUDA API.
 
   **Workaround** : Disable CUDA memory type cache with `-x UCX_MEMTYPE_CACHE=n`
 
-* **Segfault if CUDA memory allocated before MPI_Init/ucp_init is used in communication APIs.**
+* For versions older than v1.7: **Segfault if CUDA memory allocated before MPI_Init/ucp_init is used in communication APIs.**
 
   UCX memory hooks are set during the initialization UCX. CUDA memory allocations done before that are intercepted and populated in the memory type cache
 
