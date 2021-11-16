@@ -99,7 +99,7 @@ Directory `/tmp/ucx/<PID>` represents usage of UCX library by corresponding proc
 | hw_ci      | Consumer index                           |
 
 ### iface
-#### attribute/capability
+#### capability/flag
 The presence of the file means that the interface supports the feature.
 | File name              | Description                                                                                         |
 |------------------------|-----------------------------------------------------------------------------------------------------|
@@ -134,7 +134,7 @@ The presence of the file means that the interface supports the feature.
 | tag_eager_short        | Hardware tag matching short eager support                                                           |
 | tag_eager_zcopy        | Hardware tag matching zero-copy eager support                                                       |
 | tag_rndv_zcopy         | Hardware tag matching rendezvous zero-copy support                                                  |
-#### attribute/am
+#### capability/am
 | File name       | Description                                                        |
 |-----------------|--------------------------------------------------------------------|
 | align_mtu       | MTU used for alignment                                             |
@@ -145,7 +145,7 @@ The presence of the file means that the interface supports the feature.
 | max_zcopy       | Total maximum size (including header) for zero-copy active message |
 | min_zcopy       | Minimum size for zero-copy active message                          |
 | opt_zcopy_align | Optimal alignment for zero-copy buffer address                     |
-#### attribute/get
+#### capability/get
 | File name       | Description                                             |
 |-----------------|---------------------------------------------------------|
 | align_mtu       | MTU used for alignment                                  |
@@ -155,7 +155,7 @@ The presence of the file means that the interface supports the feature.
 | max_zcopy       | Total maximum size (including header) for zero-copy get |
 | min_zcopy       | Minimum size for zero-copy get                          |
 | opt_zcopy_align | Optimal alignment for zero-copy buffer address          |
-#### attribute/put
+#### capability/put
 | File name       | Description                                             |
 |-----------------|---------------------------------------------------------|
 | align_mtu       | MTU used for alignment                                  |
@@ -166,4 +166,31 @@ The presence of the file means that the interface supports the feature.
 | min_zcopy       | Minimum size for zero-copy put                          |
 | opt_zcopy_align | Optimal alignment for zero-copy buffer address          |
 
+### memory_domain
+| File name        | Description                                                                                 |
+|------------------|---------------------------------------------------------------------------------------------|
+| local_cpus       | Mask of CPUs near the resource                                                              |
+| reg_cost         | Memory registration cost estimation (time, seconds) as a linear function of the buffer size |
+| rkey_packed_size | Size of buffer needed for packed rkey                                                       |
+#### capability
+| File name        | Description                                                                   |
+|------------------|-------------------------------------------------------------------------------|
+| access_mem_types | Memory types that Memory Domain can access                                    |
+| alloc_mem_types  | Bitmap of memory types that Memory Domain can allocate memory on              |
+| detect_mem_types | Bitmap of memory types that Memory Domain can detect if address belongs to it |
+| max_alloc        | Maximum allocation size                                                       |
+| max_reg          | Maximum registration size                                                     |
+| reg_mem_types    | Bitmap of memory types that Memory Domain can be registered with              |
+#### capability/flag
+| File name  | Description                                                                   |
+|------------|-------------------------------------------------------------------------------|
+| advise     | Memory advice support                                                         |
+| alloc      | Memory allocation support                                                     |
+| fixed      | Memory allocation with fixed address support                                  |
+| invalidate | Memory invalidation support                                                   |
+| need_memh  | The transport needs a valid local memory handle for zero-copy operations      |
+| need_rkey  | The transport needs a valid remote memory key for remote memory operations    |
+| reg        | Memory registration support                                                   | 
+| rkey_ptr   | Direct access to remote memory via a pointer that is returned by uct_rkey_ptr |
+| sockaddr   | Client-server connection establishment via sockaddr support                   |
 
