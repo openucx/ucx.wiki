@@ -152,7 +152,7 @@ cd osu
 $OMPI_DIR/bin/mpirun -np 2 --mca btl '^openib' --mca pml ucx -x -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m mpi/pt2pt/osu_bw -d rocm D D
 ```
 
-osu_bw example for GPUs on PCIe:
+osu_bw example for GPUs to communicate over PCIe (non-XGMI):
 ```
 /opt/mpi/ompi/bin/mpirun -np 2 -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m -x UCX_RNDV_THRESH=128 --mca osc ucx --mca spml ucx -x LD_LIBRARY_PATH -x UCX_LOG_LEVEL=TRACE_DATA --allow-run-as-root -mca pml ucx -x UCX_TLS=sm,self,rocm_copy,rocm_ipc osu/mpi/pt2pt/osu_bw -d rocm D D
 # OSU MPI-ROCM Bandwidth Test v5.7
@@ -182,7 +182,8 @@ osu_bw example for GPUs on PCIe:
 2097152             25365.81
 4194304             25456.85
 ```
-osu_latency example for GPUs on PCIe:
+osu_latency example for GPUs to communicate over PCIe (non-XGMI):
+
 ```
 /opt/mpi/ompi/bin/mpirun -np 2 -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m -x UCX_RNDV_THRESH=128 --mca osc ucx --mca spml ucx -x LD_LIBRARY_PATH -x UCX_LOG_LEVEL=TRACE_DATA --allow-run-as-root -mca pml ucx -x UCX_TLS=sm,self,rocm_copy,rocm_ipc osu/mpi/pt2pt/osu_latency -d rocm D D
 # OSU MPI-ROCM Latency Test v5.7
