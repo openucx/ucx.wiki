@@ -145,6 +145,75 @@ cd osu
 $OMPI_DIR/bin/mpirun -np 2 --mca btl '^openib' --mca pml ucx -x UCX_RNDV_THRESH=128 mpi/pt2pt/osu_bw -d rocm D D
 ```
 
+For GPUs that are connected via PCIe (and not XGMI), use the `UCX_RNDV_PIPELINE_SEND_THRESH` and `UCX_RNDV_FRAG_SIZE` environment variables to improve the large messages performance.
+
+```
+cd osu
+$OMPI_DIR/bin/mpirun -np 2 --mca btl '^openib' --mca pml ucx -x -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m mpi/pt2pt/osu_bw -d rocm D D
+```
+
+Example for osu_bw:
+```
+/opt/mpi/ompi/bin/mpirun -np 2 -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m -x UCX_RNDV_THRESH=128 --mca osc ucx --mca spml ucx -x LD_LIBRARY_PATH -x UCX_LOG_LEVEL=TRACE_DATA --allow-run-as-root -mca pml ucx -x UCX_TLS=sm,self,rocm_copy,rocm_ipc osu/mpi/pt2pt/osu_bw -d rocm D D
+# OSU MPI-ROCM Bandwidth Test v5.7
+# Send Buffer on DEVICE (D) and Receive Buffer on DEVICE (D)
+# Size      Bandwidth (MB/s)
+1                       0.74
+2                       1.49
+4                       2.98
+8                       5.96
+16                      9.41
+32                     10.14
+64                     11.98
+128                    14.03
+256                    28.42
+512                    58.70
+1024                  117.59
+2048                  234.75
+4096                  463.15
+8192                  866.08
+16384                1575.19
+32768                3130.02
+65536                3625.22
+131072               4729.94
+262144              15873.00
+524288              20361.94
+1048576             22413.33
+2097152             25365.81
+4194304             25456.85
+```
+Example for osu_latency:
+```
+/opt/mpi/ompi/bin/mpirun -np 2 -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m -x UCX_RNDV_THRESH=128 --mca osc ucx --mca spml ucx -x LD_LIBRARY_PATH -x UCX_LOG_LEVEL=TRACE_DATA --allow-run-as-root -mca pml ucx -x UCX_TLS=sm,self,rocm_copy,rocm_ipc osu/mpi/pt2pt/osu_latency -d rocm D D
+# OSU MPI-ROCM Latency Test v5.7
+# Send Buffer on DEVICE (D) and Receive Buffer on DEVICE (D)
+# Size          Latency (us)
+0                       0.19
+1                       1.76
+2                       1.75
+4                       1.76
+8                       1.78
+16                      2.18
+32                      3.65
+64                      5.82
+128                     8.41
+256                     8.34
+512                     8.09
+1024                    8.69
+2048                    8.11
+4096                    8.17
+8192                    8.69
+16384                   8.54
+32768                   9.80
+65536                  17.43
+131072                 24.93
+262144                 16.02
+524288                 25.19
+1048576                56.21
+2097152                97.90
+4194304               173.49
+```
+
 ## Run Internode
 
 Use the `UCX_RNDV_PIPELINE_SEND_THRESH` and `UCX_RNDV_FRAG_SIZE` environment variables to improve the large messages performance between 2 nodes.
