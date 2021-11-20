@@ -1,16 +1,16 @@
 ### UCF 2021 annual meeting and workshop
 Call for participation and planning https://github.com/openucx/ucx/wiki/7th-Annual-UCF-Workshop-and-Annual-Meeting-2021
 
-### Download and Install latest stable [release v1.10.1](https://github.com/openucx/ucx/releases/download/v1.10.0/ucx-1.10.1.tar.gz)
+### Download and Install latest stable [release v1.11.2](https://github.com/openucx/ucx/releases/download/v1.11.0/ucx-1.11.2.tar.gz)
 
 ```console
-$ wget https://github.com/openucx/ucx/releases/download/v1.10.0/ucx-1.10.1.tar.gz
-$ tar xzf ucx-1.10.1.tar.gz
-$ cd ucx-1.10.1
+$ wget https://github.com/openucx/ucx/releases/download/v1.11.0/ucx-1.11.2.tar.gz
+$ tar xzf ucx-1.11.2.tar.gz
+$ cd ucx-1.12.2
 $ ./contrib/configure-release --prefix=$PWD/install
 $ make -j8 install
 ```
-API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.10/ucx-v1.10.pdf)  [HTML](http://openucx.github.io/ucx/api/v1.10/html/index.html)  
+API documentation: [PDF](https://github.com/openucx/ucx/wiki/api-doc/v1.11/ucx-v1.11.pdf)  [HTML](http://openucx.github.io/ucx/api/v1.10/html/index.html)  
 
 ### UCX API examples
    https://github.com/openucx/ucx/tree/master/examples
