@@ -28,14 +28,8 @@ API documentation: [PDF](https://openucx.github.io/ucx/api/v1.11/ucx-v1.11.pdf) 
 |----------|------------------------------------|-------------|
 | 1.12.0   | October                            | November    |
 | 1.13.0   | February                           | March 2022  |
-| 1.14.0   | June.                              | July  2022  |
+| 1.14.0   | June                               | July  2022  |
 | 1.15.0   | October                            | November 2022 |
-
-1 - 1.12.0 - November 2021 (4m after v1.11 release which was June 27)
- - 1.13.0 - March 2022 (+4m)
- - 1.14.0 - July 2022
--  1.15.0 - November 2022
- 
 
 ### Documentation
    [Slides](http://www.openucx.org/wp-content/uploads/2015/08/UCX_OpenSHMEM_2015.pdf)       
