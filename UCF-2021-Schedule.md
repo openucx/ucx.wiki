@@ -6,8 +6,8 @@
 |       | 09:00-09:30 | <details><summary>Accelerating recommendation model training using ByteCCL and UCX</summary><p><sub>Abstract </sub></p></details> | <details><summary>Haibin Lin*, Bytedance Inc.</summary><p><sub>Speaker Bio</sub></p> </details>|
 |       | 09:30-10:00 | <details><summary>MPICH + UCX: State of the Union</summary><p><sub>Abstract </sub></p></details> | <details><summary>Ken Raffenetti, ANL</summary><p><sub>Speaker Bio</sub></p></details>|
 |       | 10:00-10:30 | Break | |
-|       | 10:30-11:00 | <details><summary>Title</summary><p><sub>Abstract </sub></p></details> | <details><summary>Speaker,Institution</summary><p><sub>Speaker Bio</sub></p></details>|
-|       | 11:00-11:30 | <details><summary>Title</summary><p><sub>Abstract </sub></p></details> | <details><summary>Speaker,Institution</summary><p><sub>Speaker Bio</sub></p></details>|
+|       | 10:30-11:00 | <details><summary>UCX.jl -- Feature rich UCX bindings for Julia</summary><p><sub>Abstract </sub></p></details> | <details><summary>Valentin Churavy, MIT</summary><p><sub>Speaker Bio</sub></p></details>|
+|       | 11:00-11:30 | <details><summary>Go bindings for UCX</summary><p><sub>Abstract </sub></p></details> | <details><summary>Peter Rudenko, NVIDIA</summary><p><sub>Speaker Bio</sub></p></details>|
 |       | 11:30-12:00 | <details><summary>Title</summary><p><sub>Abstract </sub></p></details> | <details><summary>Speaker,Institution</summary><p><sub>Speaker Bio</sub></p></details>|
 |       | 12:00-12:30 | Break | |
 |       | 12:30-13:00 | <details><summary>Title</summary><p><sub>Abstract </sub></p></details> | <details><summary>Speaker,Institution</summary><p><sub>Speaker Bio</sub></p></details>|
