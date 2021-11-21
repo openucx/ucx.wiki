@@ -20,7 +20,7 @@
 |       | 10:00-10:30 | Break | |
 |       | 10:30-12:00 | <details><summary>UCX GPU support</summary><p><sub>Abstract </sub></p></details> | <details><summary>Yossi Itigin*, NVIDIA</summary><p><sub>Speaker Bio</sub></p></details> <details><summary>Akshay Venkatesh, NVIDIA</summary><p><sub>Speaker Bio</sub></p></details> <details><summary>Devendar Bureddy, NVIDIA</summary><p><sub>Speaker Bio</sub></p></details>|
 |       | 12:00-12:30 | Break | |
-|       | 12:30-13:00 | <details><summary>UCX on AWS: Adding support for Amazon EFA in UCX</summary><p><sub>Abstract </sub></p></details> | <details><summary>Hessam Mirsadeghi*, NVIDIA</summary><p><sub>Speaker Bio</sub></p></details>|
+|       | 12:30-13:00 | <details><summary>UCX on AWS: Adding support for Amazon EFA in UCX</summary><p><sub>Abstract </sub></p></details> | <details><summary>Hessam Mirsadeghi*, NVIDIA</summary><p><sub>Speaker Bio</sub></p></details> <details><summary>Akshay Venkatesh, NVIDIA</summary><p><sub>Speaker Bio</sub></p></details> <details><summary>Jim Dinan, NVIDIA</summary><p><sub>Speaker Bio</sub></p></details> <details><summary>Sreeram Potluri, NVIDIA</summary><p><sub>Speaker Bio</sub></p></details>|
 |       | 13:00-13:30 | <details><summary>rdma-core update</summary><p><sub>Abstract </sub></p></details> | <details><summary>Jason Gunthorpe, NVIDIA</summary><p><sub>Speaker Bio</sub></p></details>|
 |       | 13:30-14:00 | <details><summary>Congestion Control for Large Scale RoCEv2 Deployments</summary><p><sub>Abstract </sub></p></details> | <details><summary>Hemal Shah*, Broadcom</summary><p><sub>Speaker Bio</sub></p></details>|
 |       | 14:00-14:15 | Adjourn | |
