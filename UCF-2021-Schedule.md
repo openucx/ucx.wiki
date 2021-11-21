@@ -10,7 +10,7 @@
 |       | 11:00-11:30 | <details><summary>Go bindings for UCX</summary><p><sub>Abstract </sub></p></details> | <details><summary>Peter Rudenko, NVIDIA</summary><p><sub>Speaker Bio</sub></p></details>|
 |       | 11:30-12:00 | <details><summary>UCX-Py: Stability and Feature Updates</summary><p><sub>Abstract </sub></p></details> | <details><summary>Peter Entschev, NVIDIA</summary><p><sub>Speaker Bio</sub></p></details>|
 |       | 12:00-12:30 | Break | |
-|       | 12:30-13:00 | <details><summary>OpenSHMEM and Rust</summary><p><sub>Abstract </sub></p></details> | <details><summary>Tony Curtis*, Stony Brook University</summary><p><sub>Speaker Bio</sub></p></details>|
+|       | 12:30-13:00 | <details><summary>OpenSHMEM and Rust</summary><p><sub>Abstract </sub></p></details> | <details><summary>Tony Curtis*, Stony Brook University</summary><p><sub>Speaker Bio</sub></p></details> <details><summary>Rebecca Hassett, Stony Brook University</summary><p><sub>Speaker Bio</sub></p></details>|
 |       | 13:00-13:30 | <details><summary>Towards Cost-Effective and Elastic Cloud Database Deployment via Memory Disaggregation</summary><p><sub>Abstract </sub></p></details> | <details><summary>Cheng Li, University of Science and Technology of China</summary><p><sub>Speaker Bio</sub></p></details>|
 |       | 13:30-13:45 | Adjourn | |
 |       |              |                                                                      |             |
