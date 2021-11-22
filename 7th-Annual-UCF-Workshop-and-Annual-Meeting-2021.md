@@ -1,7 +1,13 @@
 # 7th Annual UCF Workshop and Annual Meeting 2021 (Nov. 30-Dec. 2, 2021)
 
-### [Schedule](https://github.com/openucx/ucx/wiki/UCF-2021-Schedule)
+## Free registration for the event
+Register [here](https://forms.gle/iU8U7WLDrd1LTVaD6)
+## Location
+Virtual - ZOOM (Zoom link to be provided)
+## Agenda
+Event agenda [here](https://github.com/openucx/ucx/wiki/UCF-2021-Schedule)
 
+## Call for Participation
 This is a call for participation for the UCF consortium for its 7th annual meeting and workshop (UCF 2021) which will be held virtually in December 2021. The call is aimed at researchers, network technology implementers, and users who are interested in sharing their ideas with a wider community about their state of the art developments, user experiences and research topics. The submissions can be for technical talks, posters, and tutorials. We also welcome submissions for Birds of Feather (BoF) or Panel sessions on topics of interests to the community..
 
 The UCF annual meeting will covers multiple topics around the consortium’s growing projects, such as (but not limited to):
