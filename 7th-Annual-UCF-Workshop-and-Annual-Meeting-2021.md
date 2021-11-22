@@ -59,6 +59,7 @@ See Proceedings & Video Recordings’ section below for details
 * Dhabaleswar K. (DK) Panda, OSU
 * Oscar Hernandez, NVIDIA
 * Pavan Balaji, Facebook
+* Matthew Baker, ORNL
 
 ## Information for Authors:
 
