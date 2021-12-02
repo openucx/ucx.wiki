@@ -1,0 +1,30 @@
+## Preparations
+
+1. Create release branch (v<major>.<minor>.x
+1. Bump version of master branch
+1. Update NEWS on the release branch
+
+
+## Publishing releases
+
+1. Go to **Code->Releases**
+      
+<img src="https://user-images.githubusercontent.com/2255631/144396818-35a83c5f-c36f-4839-b19c-37d065fab15c.png" width="200" height="auto"/>
+
+2. Click **Draft new release**
+
+<img src="https://user-images.githubusercontent.com/2255631/144396272-759d469c-ac47-4b67-98d5-97c31832aad0.png" width="240" height="auto"/>
+
+3. Set the **release version**, **target branch**, and mark as **pre-release** (for release candidate)
+
+<img src="https://user-images.githubusercontent.com/2255631/144398479-67fd2563-a57d-4c8d-b66d-ca08376fc636.png" width="500" height="auto"/>
+
+4. Click **Publish Release**
+
+5. An automatic Azure pipeline will start building the packages, please **Do not touch the release page while the job is running**
+
+6. When step (5) finishes, there will be a new release page with all packages attached to it
+
+7. Remove excess news from the release page
+
+8. Send email to ucx-dev mailing list to announce the release
