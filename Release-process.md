@@ -3,6 +3,10 @@
 1. Create release branch (v<major>.<minor>.x
 1. Bump version of master branch
 1. Update NEWS on the release branch
+   1. Mention items that affect user experience (feature/bugfix/enhancement), or key infrastructure changes
+   1. Go over commit titles excluding merge commits since the previous release and add relevant items
+   1. Add items from internal checklists, such as POR
+   1. Tag key community members in the new PR to add/modify missing items
 
 
 ## Publishing releases
