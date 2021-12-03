@@ -7,7 +7,13 @@
    1. Go over commit titles excluding merge commits since the previous release and add relevant items
    1. Add items from internal checklists, such as POR
    1. Tag key community members in the new PR to add/modify missing items
+1. Update Author list before release 
+   1. `git log --pretty=format:"%an%x09%ae" | sort | uniq >  AUTHORS.new`
+   1. since people use multiple email addresses and names we have to clean up the new file `vimdiff AUTHORS.new AUTHORS`
 
+
+## Original release notes (can be deleted once we close on this one)
+https://github.com/openucx/ucx/wiki/UCX-release-checklist
 
 ## Publishing releases
 
