@@ -4,12 +4,14 @@
 1. Bump version of master branch
 1. Update NEWS on the release branch
    1. Mention items that affect user experience (feature/bugfix/enhancement), or key infrastructure changes
-   1. Go over commit titles excluding merge commits since the previous release and add relevant items (`git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr)%Creset' --abbrev-commit --date=relative master..branch-X`)
-   1. Add items from internal checklists, such as POR
+   1. Go over commit titles excluding merge commits since the previous release and add relevant items   
+`git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr)%Creset' --abbrev-commit --date=relative master..branch-X`
+   1. Add items from internal checklists, such as Plan-of-Record
    1. Tag key community members in the new PR to add/modify missing items
 1. Update Author list before release 
    1. `git log --pretty=format:"%an%x09%ae" | sort | uniq >  AUTHORS.new`
-   1. since people use multiple email addresses and names we have to clean up the new file `vimdiff AUTHORS.new AUTHORS`
+   1. since people use multiple email addresses and names we have to clean up the new file  
+`vimdiff AUTHORS.new AUTHORS`
 
 
 ## Original release notes (can be deleted once we close on this one)
@@ -37,4 +39,4 @@ https://github.com/openucx/ucx/wiki/UCX-release-checklist
 
 7. Remove excess news from the release page
 
-8. Send email to ucx-dev mailing list to announce the release
+8. Send an email to ucx-dev mailing list to announce the release
