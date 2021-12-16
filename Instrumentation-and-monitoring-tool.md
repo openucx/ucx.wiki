@@ -36,27 +36,36 @@ Directory `/tmp/ucx/<PID>` represents usage of UCX library by corresponding proc
 | mem_address | Memory address of the pointer |
 
 ### endpoint
-| File name             | Description                   |
-|-----------------------|-------------------------------|
-| error_mode            | Error handling mode           |
-| mem_address           | Memory address of the pointer |
-| peer_name             | Remote worker address name    |
+| File name                 | Description                   |
+|---------------------------|-------------------------------|
+| error_mode                | Error handling mode           |
+| local_address/IPv[4\|6] *  | Local address: ip             |
+| local_address/port *      | Local address: port           |
+| mem_address               | Memory address of the pointer |
+| peer_name                 | Remote worker address name    |
+| remote_address/IPv[4\|6] * | Peer address: ip              |
+| remote_address/port *     | Peer address: port            |
+* [local|remote]_address directory is created only for endpoints created in client-server mode.
 
 ### listener
-| File name | Description                     |
-|-----------|---------------------------------|
-| ip        | Listening sockaddr: IP address  |
-| port      | Listening sockaddr: Port number |
+| File name | Description                           |
+|-----------|---------------------------------------|
+| ip        | Listening socket address: IP address  |
+| port      | Listening socket address: Port number |
 
 ### worker
-| File name             | Description                                                                         |
-|-----------------------|-------------------------------------------------------------------------------------|
-| address_name          | Worker address name composed of host name and process id                            |
-| keepalive/ep_count    | Keepalive: Number of endpoints processed in current time slot                       |
-| keepalive/round_count | Keepalive: Number of rounds done                                                    |
-| mem_address           | Memory address of the pointer                                                       |
-| num_all_eps           | Number of all endpoints (except internal endpoints)                                 |
-| thread_mode           | Thread safety mode which worker and the associated resources should be created with |
+| File name                     | Description                                                                         |
+|-------------------------------|-------------------------------------------------------------------------------------|
+| address_name                  | Worker address name composed of host name and process id                            |
+| counters/ep_closures          | Number of endpoint closures                                                         |
+| counters/ep_creations         | Number of requests to create endpoint                                               |
+| counters/ep_creation_failures | Number of failed requests to create endpoint                                        |
+| counters/ep_failures          | Number of failed endpoints                                                          |
+| keepalive/ep_count            | Keepalive: Number of endpoints processed in current time slot                       |
+| keepalive/round_count         | Keepalive: Number of rounds done                                                    |
+| mem_address                   | Memory address of the pointer                                                       |
+| num_all_eps                   | Number of all endpoints (except internal endpoints)                                 |
+| thread_mode                   | Thread safety mode which worker and the associated resources should be created with |
 
 
 ## UCS
@@ -65,6 +74,11 @@ Directory `/tmp/ucx/<PID>` represents usage of UCX library by corresponding proc
 | File name | Description                                        |
 |-----------|----------------------------------------------------|
 | log_level | Log level above which log messages will be printed |
+
+### memtrack
+| File name | Description                                                              |
+|-----------|--------------------------------------------------------------------------|
+| all       | Memory tracking output. Count and size of objects created by the library |
 
 ### rcache
 | File name      | Description                                                               |
