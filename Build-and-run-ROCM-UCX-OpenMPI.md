@@ -77,6 +77,19 @@ For descriptions to all relevant BIOS settings for AMD EPYC Rome CPUs:
  - Please read "**Chapter 3.4 HPC and Telco Settings**" on pages 23-25 of the [Workload Tuning Guide for AMD EPYC™ 7002 Series Processor Based Servers](https://developer.amd.com/wp-content/resources/56745_0.80.pdf) for the recommended BIOS settings for HPC. The non-default options in the guide are highlighted at the bottom of this wiki page.
  - [AMD I/O Power Management Utility](https://developer.amd.com/iopm-utility/)
 
+### IOMMU and AMD I/O Virtualization Technology
+
+There are occasion where we notice system hang when IOMMU is enabled. If such case happens, you can try to following workarounds:
+
+- There is a BIOS option should be called the “AMD I/O Virtualization Technology”, you can set the option to disable to disable IOMMU. 
+You may get a prompt that shows disabling AMD I/O Virtualization Technology will disable both SMT and set x2apic to auto, which is fine.
+
+- The above BIOS option is more preferred, but if you do have a use case that requires IOMMU to be enabled, the alternate approach would be the use the boot params:
+```
+    iommu=pt amd_iommu=on
+```
+Append the above to GRUB_CMDLINE_LINUX in /etc/default/grub and "update-grub2" to boot with the params, and use "cat /proc/cmdline" to verify the params were being used to boot.
+
 ## Install ROCm
 Install instruction is here:
 https://rocmdocs.amd.com/en/latest/Installation_Guide/Installation-Guide.html
