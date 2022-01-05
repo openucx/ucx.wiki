@@ -7,6 +7,7 @@
 * [[Performance measurement]]
 * [[Testing]]
 * [[UCX environment parameters]]
+* [[How to get FW syndrome when using DEVX]]
 
 ## Infrastructure library (UCS)
 
