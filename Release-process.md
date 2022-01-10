@@ -5,6 +5,7 @@
 1. Update NEWS on the release branch
    1. Mention items that affect user experience (feature/bugfix/enhancement), or key infrastructure changes
    1. Go over commit titles excluding merge commits since the previous release and add relevant items   
+   1. NEWS should be updated for every release candidate
 `git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr)%Creset' --abbrev-commit --date=relative master..branch-X`
    1. Add items from internal checklists, such as Plan-of-Record
    1. Tag key community members in the new PR to add/modify missing items
