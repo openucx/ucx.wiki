@@ -40,4 +40,28 @@ https://github.com/openucx/ucx/wiki/UCX-release-checklist
 
 7. Remove excess news from the release page
 
-8. Send an email to ucx-dev mailing list to announce the release
+8. Upload API documentation:
+   - make a clean checkout of the release branch
+   - install doxygen and texlive packages
+   - ./autogen.sh
+   - ./configure --with-docs-only
+   - make docs
+   - checkout gh-pages branch
+   - mkdir api/ucx-v{version}  # for example, 'mkdir ucx-v1.12'
+   - ln -snf v{version} api/latest   
+        ```console
+        $ ll api
+        lrwxrwxrwx 1 user group     5 Jan 13 14:54 latest -> v1.12`
+        ```
+   - cp docs/doxygen-doc/ucx.pdf v{version}/ucx-v{version}.pdf
+   - cp -ar docs/doxygen-doc/html v${version}/
+        ```console
+        $ ll api/v1.12/
+        drwxr-xr-x 3 user group       24576 Jan 13 14:38 html
+        -rw-r--r-- 1 user group     1276888 Jan 13 14:45 ucx-v1.12.pdf
+        ```
+   - git add api/ucx-v{version}
+   - git commit -m "add v{version} documentation"
+   - git push
+
+9. Send an email to ucx-dev mailing list to announce the release
