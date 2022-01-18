@@ -48,20 +48,21 @@ https://github.com/openucx/ucx/wiki/UCX-release-checklist
    - `/scrap/fedora-docs-1.tgz`
    - `make docs`
    - `git checkout gh-pages`
-   - `mkdir api/ucx-v{version}`
+   - `mkdir api/v{version}`
    - `ln -snf v{version} api/latest`
         ```console
         $ ll api
         lrwxrwxrwx 1 user group     5 Jan 13 14:54 latest -> v1.12`
         ```
-   - `cp docs/doxygen-doc/ucx.pdf v{version}/ucx-v{version}.pdf`
+   - `cp docs/doxygen-doc/ucx.pdf api/v{version}/ucx-v{version}.pdf`
+   - `ln -s ucx-v{version}.pdf api/v{version}/ucx.pdf`
    - `cp -ar docs/doxygen-doc/html v${version}/`
         ```console
         $ ll api/v1.12/
         drwxr-xr-x 3 user group       24576 Jan 13 14:38 html
         -rw-r--r-- 1 user group     1276888 Jan 13 14:45 ucx-v1.12.pdf
         ```
-   - `git add api/ucx-v{version}`
+   - `git add api/v{version}`
    - `git commit -m "add v{version} documentation"`
    - `git push ...`
 
