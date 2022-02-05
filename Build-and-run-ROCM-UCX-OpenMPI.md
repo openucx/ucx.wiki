@@ -92,7 +92,8 @@ Append the above to GRUB_CMDLINE_LINUX in /etc/default/grub and "update-grub2" t
 
 ## Install ROCm
 Install instruction is here:
-https://rocmdocs.amd.com/en/latest/Installation_Guide/Installation-Guide.html
+https://rocmdocs.amd.com/en/latest/Installation_Guide/Installation_new.html
+Note: For multi-node with InfiniBand, please install MLNX_OFED first, reboot, then install ROCm next.
 
 # Build
 
