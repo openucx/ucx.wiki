@@ -27,6 +27,7 @@ API documentation: [PDF](https://openucx.github.io/ucx/api/v1.11/ucx-v1.11.pdf) 
 | Version  | Branch (no new features accepted)  | Release     |
 |----------|------------------------------------|-------------|
 | 1.12.0   | October                            | November    |
+| 1.12.1   |                                    | February 2022 |
 | 1.13.0   | February                           | March 2022  |
 | 1.14.0   | June                               | July  2022  |
 | 1.15.0   | October                            | November 2022 |
