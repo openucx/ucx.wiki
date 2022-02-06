@@ -81,14 +81,16 @@ Directory `/tmp/ucx/<PID>` represents usage of UCX library by corresponding proc
 | all       | Memory tracking output. Count and size of objects created by the library |
 
 ### rcache
-| File name      | Description                                                               |
-|----------------|---------------------------------------------------------------------------|
-| gc_list/length | Number of regions to destroy, regions could not be destroyed from memhook |
-| inv_q/length   | Number of regions which were invalidated during memory events             |
-| max_regions    | Maximum number of regions                                                 |
-| max_size       | Maximum total size of regions                                             |
-| num_regions    | Total number of managed regions                                           |
-| total_size     | Total size of registered memory                                           |
+| File name                                   | Description                                                               |
+|---------------------------------------------|---------------------------------------------------------------------------|
+| gc_list/length                              | Number of regions to destroy, regions could not be destroyed from memhook |
+| inv_q/length                                | Number of regions which were invalidated during memory events             |
+| max_regions                                 | Maximum number of regions                                                 |
+| max_size                                    | Maximum total size of regions                                             |
+| num_regions                                 | Total number of managed regions                                           |
+| regions_distribution/_threshold_/count      | Number of regions with a size smaller than _threshold_                    |
+| regions_distribution/_threshold_/total_size | Total size of regions with a size smaller than _threshold_                |
+| total_size                                  | Total size of registered memory                                           |
 
 
 ## UCT
