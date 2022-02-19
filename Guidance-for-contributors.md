@@ -81,6 +81,7 @@ Primary reviewers per component:
 * UCP/wireup: [evgeny-leksikov](https://github.com/evgeny-leksikov), [dmitrygx](https://github.com/dmitrygx)
 * UCT/rdmacm: [evgeny-leksikov](https://github.com/evgeny-leksikov)
 * UCT/ib: [Artemy-Mellanox](https://github.com/Artemy-Mellanox), [brminich](https://github.com/brminich)
-* UCT/shm: [hoopoepg](https://github.com/hoopoepg), [dmitrygx](https://github.com/dmitrygx)
+* UCT/shm: [hoopoepg](https://github.com/hoopoepg)
+* UCT/tcp: [dmitrygx](https://github.com/dmitrygx)
 * Cuda: [Akshay-Venkatesh](https://github.com/Akshay-Venkatesh), [bureddy](https://github.com/bureddy)
 * uGNI: [MattBBaker](https://github.com/MattBBaker)
