@@ -67,23 +67,20 @@ More details here:
 
 Everybody are welcome to post comments on every PR.
 However a final approval should be given by the maintainers.
-Also, changes which affect API (especially UCP API) should be coordinated with UCX users.
+Also, changes which affect API (especially UCP API) should be coordinated with UCX users and approved by all maintainers.
 
 List of maintainers:
-* `shamisp` - Pavel Shamis, ARM
-* `yosefe` - Yossi Itigin, Mellanox
-* `bbenton` - Brad Benton, AMD (API gatekeeper)
-* `alex-mikheev` - Alex Mikheev, Mellanox
-* `alinask` - Alina Sklarevich, Mellanox
-* `manjugv` - Manjunath Gorentla Venkata, ORNL
-* `MattBBaker` - Mathew Baker, ORNL
-* `hppritcha` - Howard Pritchard, LANL
+* [shamisp](https://github.com/shamisp)
+* [tonycurtis](https://github.com/tonycurtis)
+* [yosefe](https://github.com/yosefe)
 
-Primary maintainers per component:
-* UCP: `yosefe`, `shamisp`.  
-  *Note* changes in UCP require an approval from both maintainers.  
-  *Note* API changes require an approval from `bbenton`
-* UCS, UCT: `yosefe`, `shamisp`
-* UCT/ib: `yosefe`, `alex-mikheev`
-* UCT/shm: `alinask`, `shamisp`, `manjugv`
-* UCT/uGNI: `hppritcha`, `manjugv`, `MattBBaker`
+Primary reviewers per component:
+* UCP: [brminich](https://github.com/brminich), [dmitrygx](https://github.com/dmitrygx)
+* UCS: [brminich](https://github.com/brminich), [hoopoepg](https://github.com/hoopoepg)
+* UCM: [hoopoepg](https://github.com/hoopoepg)
+* UCP/wireup: [evgeny-leksikov](https://github.com/evgeny-leksikov), [dmitrygx](https://github.com/dmitrygx)
+* UCT/rdmacm: [evgeny-leksikov](https://github.com/evgeny-leksikov)
+* UCT/ib: [Artemy-Mellanox](https://github.com/Artemy-Mellanox), [brminich](https://github.com/brminich)
+* UCT/shm: [hoopoepg](https://github.com/hoopoepg), [dmitrygx](https://github.com/dmitrygx)
+* Cuda: [Akshay-Venkatesh](https://github.com/Akshay-Venkatesh), [bureddy](https://github.com/bureddy)
+* uGNI: [MattBBaker](https://github.com/MattBBaker)
