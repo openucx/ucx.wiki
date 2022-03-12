@@ -8,7 +8,7 @@ CUDA environment support enables the use of NVIDIA’s GPU memory in UCX and HCO
 
 ## System Requirements
 
-* **CUDA v9.2 or higher** - for information on how to install CUDA, Please refer to NVIDIA documents for CUDA Toolkit 
+* **CUDA v9.2 or higher** - for information on how to install CUDA, Please refer to NVIDIA documents for [CUDA Toolkit installation](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html#choose-installation-method) 
 * **Mellanox OFED GPUDirect RDMA plugin modul**e - for information on how to install: 
   * **Mellanox OFED** - Please refer to [MLNX_OFED](https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/)
 
