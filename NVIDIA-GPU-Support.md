@@ -10,7 +10,7 @@ CUDA environment support enables the use of NVIDIA’s GPU memory in UCX and HCO
 
 * **CUDA v9.2 or higher** - for information on how to install CUDA, Please refer to NVIDIA documents for CUDA Toolkit 
 * **Mellanox OFED GPUDirect RDMA plugin modul**e - for information on how to install: 
-  * **Mellanox OFED** - Please refer to [MLNX_OFED](http://www.mellanox.com/page/products_dyn?product_family=26&mtag=linux_sw_drivers)
+  * **Mellanox OFED** - Please refer to [MLNX_OFED](https://network.nvidia.com/products/infiniband-drivers/linux/mlnx_ofed/)
 
   * **GPUDirect RDMA** - Please refer to [Mellanox OFED GPUDirect RDMA ](https://network.nvidia.com/products/GPUDirect-RDMA/)
 
