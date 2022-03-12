@@ -12,7 +12,7 @@ CUDA environment support enables the use of NVIDIA’s GPU memory in UCX and HCO
 * **Mellanox OFED GPUDirect RDMA plugin modul**e - for information on how to install: 
   * **Mellanox OFED** - Please refer to [MLNX_OFED](http://www.mellanox.com/page/products_dyn?product_family=26&mtag=linux_sw_drivers)
 
-  * **GPUDirect RDMA** - Please refer to [Mellanox OFED GPUDirect RDMA ](http://www.mellanox.com/page/products_dyn?product_family=295&mtag=gpudirect)
+  * **GPUDirect RDMA** - Please refer to [Mellanox OFED GPUDirect RDMA ](https://network.nvidia.com/products/GPUDirect-RDMA/)
 
 Once the NVIDIA software components are installed, it is important to verify that the GPUDirect RDMA kernel module is properly loaded on each of the computing systems where you plan to run the job that requires the GPUDirect RDMA.
 
