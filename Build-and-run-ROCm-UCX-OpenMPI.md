@@ -161,14 +161,16 @@ $OMPI_DIR/bin/mpirun -np 2 --mca btl '^openib' --mca pml ucx -x UCX_RNDV_THRESH=
 
 For GPUs that are connected via PCIe (and not XGMI), use the `UCX_RNDV_PIPELINE_SEND_THRESH` and `UCX_RNDV_FRAG_SIZE` environment variables to improve the large messages performance.
 
+Note: UCX v1.12 introduced some new rendezvous protocols that may cause some issues for PCIe (non-XGMI) systems. Setting this UCX rendezvous scheme to put_zcopy with this environment variable to mpirun with `-x UCX_RNDV_SCHEME=put_zcopy` would avoid such issue.
+
 ```
 cd osu
-$OMPI_DIR/bin/mpirun -np 2 --mca btl '^openib' --mca pml ucx -x -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m mpi/pt2pt/osu_bw -d rocm D D
+$OMPI_DIR/bin/mpirun -np 2 --mca btl '^openib' --mca pml ucx -x UCX_RNDV_SCHEME=put_zcopy -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m mpi/pt2pt/osu_bw -d rocm D D
 ```
 
 osu_bw example for GPUs to communicate over PCIe (non-XGMI):
 ```
-/opt/mpi/ompi/bin/mpirun -np 2 -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m -x UCX_RNDV_THRESH=128 --mca osc ucx --mca spml ucx -x LD_LIBRARY_PATH -x UCX_LOG_LEVEL=TRACE_DATA --allow-run-as-root -mca pml ucx -x UCX_TLS=sm,self,rocm_copy,rocm_ipc osu/mpi/pt2pt/osu_bw -d rocm D D
+/opt/mpi/ompi/bin/mpirun -np 2 -x UCX_RNDV_SCHEME=put_zcopy -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m -x UCX_RNDV_THRESH=128 --mca osc ucx --mca spml ucx -x LD_LIBRARY_PATH -x UCX_LOG_LEVEL=TRACE_DATA --allow-run-as-root -mca pml ucx -x UCX_TLS=sm,self,rocm_copy,rocm_ipc osu/mpi/pt2pt/osu_bw -d rocm D D
 # OSU MPI-ROCM Bandwidth Test v5.7
 # Send Buffer on DEVICE (D) and Receive Buffer on DEVICE (D)
 # Size      Bandwidth (MB/s)
@@ -199,7 +201,7 @@ osu_bw example for GPUs to communicate over PCIe (non-XGMI):
 osu_latency example for GPUs to communicate over PCIe (non-XGMI):
 
 ```
-/opt/mpi/ompi/bin/mpirun -np 2 -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m -x UCX_RNDV_THRESH=128 --mca osc ucx --mca spml ucx -x LD_LIBRARY_PATH -x UCX_LOG_LEVEL=TRACE_DATA --allow-run-as-root -mca pml ucx -x UCX_TLS=sm,self,rocm_copy,rocm_ipc osu/mpi/pt2pt/osu_latency -d rocm D D
+/opt/mpi/ompi/bin/mpirun -np 2 -x UCX_RNDV_SCHEME=put_zcopy -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m -x UCX_RNDV_THRESH=128 --mca osc ucx --mca spml ucx -x LD_LIBRARY_PATH -x UCX_LOG_LEVEL=TRACE_DATA --allow-run-as-root -mca pml ucx -x UCX_TLS=sm,self,rocm_copy,rocm_ipc osu/mpi/pt2pt/osu_latency -d rocm D D
 # OSU MPI-ROCM Latency Test v5.7
 # Send Buffer on DEVICE (D) and Receive Buffer on DEVICE (D)
 # Size          Latency (us)
