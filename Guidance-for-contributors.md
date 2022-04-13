@@ -1,4 +1,5 @@
-UCX uses Git for source code management, Jenkins for continuous integration, and Google’s C++ test framework  for unit testing.
+UCX uses Git for source code management, Azure CI for continuous integration, and Google’s C++ test framework  for unit testing.
+Before you make any contributions to the projects, please signe a copy of our CLA https://openucx.org/license/ and email the CLA to `admin at ucfconsortium.org'
 
 ## General guidelines ##
 
