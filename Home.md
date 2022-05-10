@@ -24,12 +24,12 @@ API documentation: [PDF](https://openucx.github.io/ucx/api/v1.11/ucx-v1.11.pdf) 
 
 ### Major Release schedule 2021 (Tentative)
 
-| Version  | Branch (no new features accepted)  | Release     |
-|----------|------------------------------------|-------------|
-| 1.12.0   | October                            | November    |
-| 1.12.1   |                                    | February 2022 |
-| 1.13.0   | February                           | March 2022  |
-| 1.14.0   | June                               | July  2022  |
+| Version  | Branch (no new features accepted)  | Release       | Release Managers | 
+|----------|------------------------------------|---------------|------------------|
+| 1.12.0   | October                            | November      | [@tonycurtis](https://github.com/tonycurtis) [@brminich](https://github.com/brminich) |
+| 1.12.1   |                                    | March 2022    | [@tonycurtis](https://github.com/tonycurtis) [@brminich](https://github.com/brminich) |
+| 1.13.0   | April                              | May 2022      | [@edgargabriel](https://github.com/edgargabriel) [@evgeny-leksikov](https://github.com/evgeny-leksikov) |
+| 1.14.0   | June                               | July  2022    |
 | 1.15.0   | October                            | November 2022 |
 
 ### Documentation
