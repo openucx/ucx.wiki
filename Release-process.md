@@ -6,15 +6,21 @@
    1. Mention items that affect user experience (feature/bugfix/enhancement), or key infrastructure changes
    1. Go over commit titles excluding merge commits since the previous release and add relevant items   
    1. NEWS should be updated for every release candidate
-`git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr)%Creset' --abbrev-commit --date=relative master..branch-X`
+`git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr)%Creset' --abbrev-commit --date=relative fork<X-1>commit..branch<X>`
    1. Add items from internal checklists, such as Plan-of-Record
    1. Tag key community members in the new PR to add/modify missing items
 1. Update Author list before release 
    1. `git log --pretty=format:"%an%x09%ae" | sort | uniq >  AUTHORS.new`
    1. since people use multiple email addresses and names we have to clean up the new file  
 `vimdiff AUTHORS.new AUTHORS`
-
-
+   1. or
+```
+git log --no-merges --pretty=format:"%an%x09%ae" fork<X-1>commit..HEAD | sort -u > AUTHORS.tmp
+cat AUTHORS | grep @ >> AUTHORS.tmp
+cat ./AUTHORS.tmp | sort -u > ./AUTHORS.new
+cat ./AUTHORS | grep -v @ >> ./AUTHORS.new
+vimdiff AUTHORS.new AUTHORS # <- remote duplicates 
+```
 ## Original release notes (can be deleted once we close on this one)
 https://github.com/openucx/ucx/wiki/UCX-release-checklist
 
