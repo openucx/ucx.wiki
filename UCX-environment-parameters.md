@@ -20,8 +20,6 @@ More than one transport can be specified, for example: `UCX_TLS=rc,self,sm`.
 <tr><td>ud_x</td><td>Same as "ud", but using accelerated transports only</td></tr>
 <tr><td>ud_v</td><td>Same as "ud", but using Verbs-based transports only</td></tr>
 <tr><td>tcp</td><td>TCP over SOCK_STREAM sockets</td></tr>
-<tr><td>rdmacm</td><td>Use RDMACM connection management for client-server API</td></tr>
-<tr><td>sockcm</td><td>Use sockets-based connection management for client-server API</td></tr>
 <tr><td>cuda_copy</td><td>Use cu\*Memcpy for host<->cuda device self transfers but also to detect cuda memory</td></tr>
 <tr><td>gdr_copy</td><td>Use GDRcopy library for host<->cuda device self transfers</td></tr>
 <tr><td>cuda_ipc</td><td>Use CUDA-IPC for cuda device<->device transfers over PCIe/NVLINK</td></tr>
