@@ -60,7 +60,7 @@ libucm has a standalone logger which support minimal set of formatting specifier
 ### External references
 
 * [Glibc malloc hooks](http://stackoverflow.com/questions/17803456/an-alternative-for-the-deprecated-malloc-hook-functionality-of-glibc)  
-* [Valgrind malloc hooks](http://code.google.com/p/valgrind-variant/source/browse/trunk/valgrind/coregrind/m_replacemalloc/vg_replace_malloc.c#1175)  
+* [Valgrind malloc hooks](https://sourceware.org/git/?p=valgrind.git;a=blob;f=coregrind/m_replacemalloc/vg_replace_malloc.c;h=eb087676ca112f139c6c97e85d5a2fe50fbee34a;hb=HEAD)  
 
 ---
 \* We also install relocation table hook for `dlopen()` to install all existing relocation patches to objects loaded in the future.
