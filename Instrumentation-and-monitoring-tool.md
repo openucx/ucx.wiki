@@ -181,6 +181,7 @@ The presence of the file means that the interface supports the feature.
 | max_zcopy       | Total maximum size (including header) for zero-copy put |
 | min_zcopy       | Minimum size for zero-copy put                          |
 | opt_zcopy_align | Optimal alignment for zero-copy buffer address          |
+#### rx_available - Available credit for RX
 
 ### memory_domain
 | File name        | Description                                                                                 |
