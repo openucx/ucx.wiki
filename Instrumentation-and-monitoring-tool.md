@@ -115,6 +115,13 @@ Directory `/tmp/ucx/<PID>` represents usage of UCX library by corresponding proc
 | hw_ci      | Consumer index                           |
 
 ### iface
+| File name    | Description                             |
+|--------------|-----------------------------------------|
+| rx_available | Available credit for rx queue (UD only) |
+| rx_qp_len    | Length of qp rx queue                   |
+| tx_available | Available credit for tx queue (UD only) |
+| tx_qp_len    | Length of qp tx queue                   |
+
 #### capability/flag
 The presence of the file means that the interface supports the feature.
 | File name              | Description                                                                                         |
