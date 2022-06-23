@@ -118,9 +118,9 @@ Directory `/tmp/ucx/<PID>` represents usage of UCX library by corresponding proc
 | File name    | Description                             |
 |--------------|-----------------------------------------|
 | rx_available | Available credit for rx queue (UD only) |
-| rx_qp_len    | Length of qp rx queue                   |
+| rx_qp_len    | Length of qp rx queue (UD only)         |
 | tx_available | Available credit for tx queue (UD only) |
-| tx_qp_len    | Length of qp tx queue                   |
+| tx_qp_len    | Length of qp tx queue (UD only)         |
 
 #### capability/flag
 The presence of the file means that the interface supports the feature.
