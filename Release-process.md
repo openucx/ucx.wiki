@@ -73,3 +73,29 @@ https://github.com/openucx/ucx/wiki/UCX-release-checklist
    - `git push ...`
 
 9. Send an email to ucx-dev mailing list to announce the release
+
+## Release candidates
+ - NEWS file should contain separated section for every drop:
+```
+## 1.13.0-rc2 (DATE)
+#### Bugfixes
+* Bugfix 3
+## 1.13.0-rc1 (DATE)
+#### Features
+* Feature 1
+* Feature 2
+#### Bugfixes
+* Bugfix 1
+* Bugfix 2
+```
+ - GA release drop should cointain single section, which is merge of all release candidates
+```
+## 1.13.0 (DATE)
+#### Features
+* Feature 1
+* Feature 2
+#### Bugfixes
+* Bugfix 1
+* Bugfix 2
+* Bugfix 3
+```
