@@ -3,7 +3,9 @@
 Register [here](https://www.openucx.org)
   
 ## Location
-Hybrid/Virtual - ZOOM (Zoom link to be provided)
+Hybrid/Virtual
+* ZOOM (Zoom link to be provided)
+* AMD Austin TX
   
 ## Agenda (TBD)
 Event agenda [here](https://github.com/openucx/ucx/wiki/xxx) 
