@@ -4,7 +4,7 @@ Link previous events:
 * 2021 - https://github.com/openucx/ucx/wiki/7th-Annual-UCF-Workshop-and-Annual-Meeting-2021
 * 2020 - https://github.com/openucx/ucx/wiki/UCF-Virtual-Workshop-2020
 * 2018 - https://github.com/openucx/ucx/wiki/UCF-Workshop-2018
-* 2015
+* 2015 - https://github.com/openucx/ucx/wiki/UCX-F2F-Meeting---August-2015
 
 ### Download and Install latest stable [release v1.11.2](https://github.com/openucx/ucx/releases/download/v1.11.2/ucx-1.11.2.tar.gz)
 
