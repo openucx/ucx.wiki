@@ -1,6 +1,6 @@
 ### UCF 2022 annual meeting and workshop
 Call for participation and planning https://github.com/openucx/ucx/wiki/8th-Annual-UCF-Workshop-and-Annual-Meeting-2022    
-Link previous events:
+Links to previous events:
 * 2021 - https://github.com/openucx/ucx/wiki/7th-Annual-UCF-Workshop-and-Annual-Meeting-2021
 * 2020 - https://github.com/openucx/ucx/wiki/UCF-Virtual-Workshop-2020
 * 2019 - https://github.com/openucx/ucx/wiki/UCF-Hackathon-2019
