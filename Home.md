@@ -3,6 +3,7 @@ Call for participation and planning https://github.com/openucx/ucx/wiki/8th-Annu
 Link previous events:
 * 2021 - https://github.com/openucx/ucx/wiki/7th-Annual-UCF-Workshop-and-Annual-Meeting-2021
 * 2020 - https://github.com/openucx/ucx/wiki/UCF-Virtual-Workshop-2020
+* 2019 - https://github.com/openucx/ucx/wiki/UCF-Hackathon-2019
 * 2018 - https://github.com/openucx/ucx/wiki/UCF-Workshop-2018
 * 2015 - https://github.com/openucx/ucx/wiki/UCX-F2F-Meeting---August-2015
 
