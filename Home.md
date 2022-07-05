@@ -1,13 +1,13 @@
 ### UCF 2022 annual meeting and workshop
 Call for participation and planning https://github.com/openucx/ucx/wiki/8th-Annual-UCF-Workshop-and-Annual-Meeting-2022    
 Links to previous events:
-* 2021 - [7th annual meeting](https://github.com/openucx/ucx/wiki/7th-Annual-UCF-Workshop-and-Annual-Meeting-2021)
-* 2020 - [6th annual meeting](https://github.com/openucx/ucx/wiki/UCF-Virtual-Workshop-2020)
-* 2019 - [5th annual meeting](https://github.com/openucx/ucx/wiki/UCF-Hackathon-2019)
-* 2018 - [4th annual meeting](https://github.com/openucx/ucx/wiki/UCF-Workshop-2018)
-* 2017 - [3rd annual meeting](https://github.com/openucx/ucx/wiki/UCX-Hackathon-2017)
-* 2016 - [2nd annual meeting](https://github.com/openucx/ucx/wiki/UCX-Hackton-2016)
-* 2015 - [1st annual meeting](https://github.com/openucx/ucx/wiki/UCX-F2F-Meeting---August-2015)
+* [2021/7th annual meeting](https://github.com/openucx/ucx/wiki/7th-Annual-UCF-Workshop-and-Annual-Meeting-2021),
+[2020/6th annual meeting](https://github.com/openucx/ucx/wiki/UCF-Virtual-Workshop-2020),
+[2019/5th annual meeting](https://github.com/openucx/ucx/wiki/UCF-Hackathon-2019),
+[2018/4th annual meeting](https://github.com/openucx/ucx/wiki/UCF-Workshop-2018),
+[2017/3rd annual meeting](https://github.com/openucx/ucx/wiki/UCX-Hackathon-2017),
+[2016/2nd annual meeting](https://github.com/openucx/ucx/wiki/UCX-Hackton-2016),
+[2015/1st annual meeting](https://github.com/openucx/ucx/wiki/UCX-F2F-Meeting---August-2015).
 
 ### Download and Install latest stable [release v1.11.2](https://github.com/openucx/ucx/releases/download/v1.11.2/ucx-1.11.2.tar.gz)
 
