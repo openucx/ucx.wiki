@@ -36,7 +36,7 @@ Invitation to Participate Submissions are in the form of a 500-word abstract, wh
 * Lightning talks
 * Birds of a Feather (BoF) or Panel discussions
 
-All the submissions will be peer-reviewed by the UCF 2021 program committee.
+All the submissions will be peer-reviewed by the UCF 2022 program committee.
 Important Dates
 * Deadline for submissions August 15th, 2022
 * Acceptance notifications September 1st, 2022
