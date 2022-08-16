@@ -28,8 +28,6 @@ It is also possible to run the check on a particular commits diff, see `git-clan
 
 Example usage:
 ```bash
-# load latest gcc as a dependency of clang
-module load dev/gcc-latest
 # load binary module for forked clang
 module load dev/llvm-ucx
 # check style errors on 2 last commits
