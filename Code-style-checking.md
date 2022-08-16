@@ -31,7 +31,7 @@ Example usage:
 # load latest gcc as a dependency of clang
 module load dev/gcc-latest
 # load binary module for forked clang
-module load dev/clang-latest 
+module load dev/llvm-ucx
 # check style errors on 2 last commits
 git-clang-format --diff HEAD^^ HEAD
 ```
