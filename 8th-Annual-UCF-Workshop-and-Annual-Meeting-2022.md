@@ -1,6 +1,6 @@
 # 8th Annual UCF Workshop and Annual Meeting 2022 (Sep 20-22, 2022) 
 ## Free registration for the event
-Register [here](https://www.openucx.org)
+Register [here](https://forms.gle/1rxfPAHRneEQ8xdd6)
   
 ## Location
 Hybrid/Virtual
