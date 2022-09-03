@@ -8,7 +8,7 @@ Hybrid/Virtual
 * AMD Austin TX
   
 ## Agenda (TBD)
-Event agenda [here](https://github.com/openucx/ucx/wiki/xxx) 
+Event agenda [here](https://github.com/openucx/ucx/wiki/UCF-2022-Schedule) 
 ## Call for Participation
 This is a call for participation for the UCF consortium for its 8th annual meeting and workshop (UCF 2022) which will be held virtual/hybrid 2022. The call is aimed at researchers, network technology implementers, and users who are interested in sharing their ideas with a wider community about their state-of-the-art developments, user experiences and research topics. The submissions can be for technical talks, posters, and tutorials. We also welcome submissions for Birds of Feather (BoF) or Panel sessions on topics of interests to the community.
   
