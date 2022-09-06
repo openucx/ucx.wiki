@@ -22,5 +22,6 @@
 | 09/22 | 08:00-08:15 | <details><summary> Opening Remarks for OpenSHMEM session </summary><p><sub> OpenSHMEM update </sub></p></details> | <details><summary> Steve Poole </summary><p><sub> BIO </sub></p></details> |
 |  | 08:15-08:45 | <details><summary> Using Spaces as an Abstraction for Small Message Aggreggation with Conveyors in OpenSHMEM </summary><p><sub> OpenSHMEM update </sub></p></details> | <details><summary> Aaron Welch </summary><p><sub> BIO </sub></p></details> |
 |  | 08:45-09:15 | <details><summary> QoS-based Interfaces for Taming Tail Latency </summary><p><sub> OpenSHMEM update </sub></p></details> | <details><summary> Vishwanath Venkatesan and Manjunath Gorentla Venkata </summary><p><sub> BIO </sub></p></details> |
+|  | 09:15-09:45 | <details><summary> Maintaining Communication at Scale With OpenSHMEM </summary><p><sub> OpenSHMEM update </sub></p></details> | <details><summary> Collin Abidi and Alan George </summary><p><sub> BIO </sub></p></details> |
 |       | 08:15-08:45 | Adjourn | |
 |       | |                                                     |   |
