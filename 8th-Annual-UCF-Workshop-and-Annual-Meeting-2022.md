@@ -1,14 +1,19 @@
 # 8th Annual UCF Workshop and Annual Meeting 2022 (Sep 20-22, 2022) 
 ## Free registration for the event
-Register [here](https://forms.gle/5Agzm6WVmK2SW7P67)
+### In person event registration [here](https://forms.gle/5Agzm6WVmK2SW7P67)
+### Zoom / Virtual event registration
+* Register: [Tuesday](https://nvidia.zoom.us/webinar/register/WN_Me2IxUC6SZW56FcOkkucbg), Sep 20, 2022
+* Register: [Wednesday](https://nvidia.zoom.us/webinar/register/WN_Ge20giFlTRWBghzg5wUVrw), Sep 21, 2022
+* Register: [Thursday](https://nvidia.zoom.us/webinar/register/WN_NQBAHhFNSluHjl34ACVpOg), Sep 22, 2022
   
 ## Location
 Hybrid/Virtual
-* ZOOM (Zoom link to be provided)
-* AMD Austin TX
+* ZOOM link will be provided through zoom registration
+* AMD Austin TX - For a map of the AMD Austin Campus please go [here](https://drive.google.com/file/d/1PEMIY3O8OnI0jOfc68s0r3pk4fKZQAO6/view)
   
-## Agenda (TBD)
+## Agenda 
 Event agenda [here](https://github.com/openucx/ucx/wiki/UCF-2022-Schedule) 
+
 ## Call for Participation
 This is a call for participation for the UCF consortium for its 8th annual meeting and workshop (UCF 2022) which will be held virtual/hybrid 2022. The call is aimed at researchers, network technology implementers, and users who are interested in sharing their ideas with a wider community about their state-of-the-art developments, user experiences and research topics. The submissions can be for technical talks, posters, and tutorials. We also welcome submissions for Birds of Feather (BoF) or Panel sessions on topics of interests to the community.
   
