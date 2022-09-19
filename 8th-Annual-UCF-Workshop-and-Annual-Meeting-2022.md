@@ -7,9 +7,9 @@
 * Register: [Thursday](https://nvidia.zoom.us/webinar/register/WN_NQBAHhFNSluHjl34ACVpOg), Sep 22, 2022
   
 ## Location
-Hybrid/Virtual
-* ZOOM link will be provided through zoom registration
-* AMD Austin TX - For a map of the AMD Austin Campus please go [here](https://drive.google.com/file/d/1PEMIY3O8OnI0jOfc68s0r3pk4fKZQAO6/view)
+Virtual
+<!--- * ZOOM link will be provided through zoom registration
+* AMD Austin TX - For a map of the AMD Austin Campus please go [here](https://drive.google.com/file/d/1PEMIY3O8OnI0jOfc68s0r3pk4fKZQAO6/view)--->
   
 ## Agenda 
 Event agenda [here](https://github.com/openucx/ucx/wiki/UCF-2022-Schedule) 
