@@ -26,8 +26,7 @@ Invoking `git-clang-format` will check and fix files that were changed between `
 
 It is also possible to run the check on a particular commits diff, see `git-clang-format -h` for options.
 
-It is recommended to add the following git config option in order to add *.inl files to clang check:
-
+It is recommended to add the following git config option in order to add *.inl files to git-clang-format check:
 `git config clangFormat.extensions c,cc,inl,h`
 
 Example usage:
