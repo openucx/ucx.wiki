@@ -28,5 +28,5 @@
 |  | 08:45-09:15 | <details><summary> QoS-based Interfaces for Taming Tail Latency </summary><p><sub> OpenSHMEM update </sub></p></details> | <details><summary> Vishwanath Venkatesan, NVIDIA and Manjunath Gorentla Venkata, NVIDIA </summary><p><sub> BIO </sub></p></details> |
 |  | 09:15-10:00 | Break | |
 |  | 10:00-11:00 | <details><summary> Panel: Future Direction of OpenSHMEM and Related Technologies </summary><p><sub> Community discussion </sub></p></details> | <details><summary> Steve Poole, LANL and Pavel Shamis, NVIDIA and Oscar Hernandez, NVIDIA and Tony Curtis, Stony Brook University and Jim Dinan, NVIDIA and Manjunath Gorentla Venkata, NVIDIA and Matthew Baker, Voltron Data</summary><p><sub> BIO </sub></p></details> |
-|       | 11:30-11:35 | Adjourn | |
+|       | 11:00-11:05 | Adjourn | |
 |       | |                                                     |   |
