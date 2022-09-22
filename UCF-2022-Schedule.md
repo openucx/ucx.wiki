@@ -24,7 +24,7 @@
 |       | 14:00 | Adjourn | |
 |       | |                                                     |   |
 | 09/22 | 08:00-08:15 | <details><summary> Opening Remarks for OpenSHMEM session </summary><p><sub> OpenSHMEM update </sub></p></details> | <details><summary> Steve Poole, LANL </summary><p><sub> BIO </sub></p></details> |
-|  | 08:15-08:45 | <details><summary> Using Spaces as an Abstraction for Small Message Aggreggation with Conveyors in OpenSHMEM </summary><p><sub> OpenSHMEM update </sub></p></details> | <details><summary> Aaron Welch, University of Houston </summary><p><sub> BIO </sub></p></details> |
+|  | 08:15-08:45 | <details><summary> Rethinking OpenSHMEM Concepts for Better Small Message Performance </summary><p><sub> OpenSHMEM update </sub></p></details> | <details><summary> Aaron Welch, University of Houston </summary><p><sub> BIO </sub></p></details> |
 |  | 08:45-09:15 | <details><summary> QoS-based Interfaces for Taming Tail Latency </summary><p><sub> OpenSHMEM update </sub></p></details> | <details><summary> Vishwanath Venkatesan, NVIDIA and Manjunath Gorentla Venkata, NVIDIA </summary><p><sub> BIO </sub></p></details> |
 |  | 09:15-10:00 | Break | |
 |  | 10:00-10:30 | <details><summary> DS-SHMEM: Exploring Staging-enabled PGAS Programming for Data-intensive Workflows </summary><p><sub> Work update </sub></p></details> | <details><summary> Daihou Wang, Rutgers University </summary><p><sub> BIO </sub></p></details> |
