@@ -156,7 +156,7 @@ Use `UCX_RNDV_THRESH` environment variable to lower the rendezvous threshold fro
 
 ```
 cd osu
-$OMPI_DIR/bin/mpirun -np 2 --mca btl '^openib' --mca pml ucx -x UCX_RNDV_THRESH=128 mpi/pt2pt/osu_bw -d rocm D D
+$OMPI_DIR/bin/mpirun -np 2 --mca btl '^openib' -x UCX_TLS=sm,self,rocm_copy,rocm_ipc --mca pml ucx -x UCX_RNDV_THRESH=128 osu_bw -d rocm D D
 ```
 
 For GPUs that are connected via PCIe (and not XGMI), use the `UCX_RNDV_PIPELINE_SEND_THRESH` and `UCX_RNDV_FRAG_SIZE` environment variables to improve the large messages performance.
@@ -170,7 +170,50 @@ cd osu
 $OMPI_DIR/bin/mpirun -np 2 -mca btl '^openib' --mca pml ucx -x UCX_RNDV_SCHEME=put_zcopy -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m mpi/pt2pt/osu_bw -d rocm D D
 ```
 
+osu_bw example for GPUs to communicate over XGMI:
+
+The environment variable `HSA_ENABLE_SDMA=0` is used for XGMI interconnect to show the effective transfer bandwidth for inter-die data transfer between GPU device 2 and 3 (same MI250/MI250X OAM). For messages larger than 64MB, an effective utilization of about 150GB/s is achieved, which corresponds to 75% of the peak transfer bandwidth of 200GB/s for that connection. See [GPU-Enabled MPI](https://docs.amd.com/bundle/AMD-Instinct-MI250-High-Performance-Computing-and-Tuning-Guide-v5.3/page/GPU-Enabled_MPI.html) in ROCm docs for reference.
+```
+mpirun -np 2 \
+--mca osc ucx -mca pml ucx -x UCX_TLS=sm,self,rocm_copy,rocm_ipc \
+-x HSA_ENABLE_SDMA=0 -x UCX_RNDV_THRESH=256k -x LD_LIBRARY_PATH \
+-x ROCR_VISIBLE_DEVICES=0,1 \
+osu_bw -m 2:268435456 -d rocm D D
+# OSU MPI-ROCM Bandwidth Test v6.1
+# Send Buffer on DEVICE (D) and Receive Buffer on DEVICE (D)
+# Size      Bandwidth (MB/s)
+2                       0.97
+4                       1.96
+8                       3.93
+16                      7.92
+32                     15.78
+64                     26.90
+128                    61.11
+256                    92.35
+512                   160.11
+1024                  167.99
+2048                  217.86
+4096                  240.78
+8192                  317.69
+16384                1472.15
+32768                2824.13
+65536                5545.13
+131072              10417.34
+262144              19003.88
+524288              31896.64
+1048576             51322.15
+2097152             75204.86
+4194304            114297.43
+8388608            129588.08
+16777216           140224.55
+33554432           142330.08
+67108864           149904.54
+134217728          151245.19
+268435456          151106.14
+```
+
 osu_bw example for GPUs to communicate over PCIe (non-XGMI):
+
 ```
 /opt/mpi/ompi/bin/mpirun -np 2 -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m -x UCX_RNDV_THRESH=128 --mca osc ucx --mca spml ucx -x LD_LIBRARY_PATH -x UCX_LOG_LEVEL=TRACE_DATA --allow-run-as-root -mca pml ucx -x UCX_TLS=sm,self,rocm_copy,rocm_ipc osu/mpi/pt2pt/osu_bw -d rocm D D
 # OSU MPI-ROCM Bandwidth Test v5.7
@@ -201,7 +244,6 @@ osu_bw example for GPUs to communicate over PCIe (non-XGMI):
 4194304             25456.85
 ```
 osu_latency example for GPUs to communicate over PCIe (non-XGMI):
-
 ```
 /opt/mpi/ompi/bin/mpirun -np 2 -x UCX_RNDV_PIPELINE_SEND_THRESH=256k -x UCX_RNDV_FRAG_SIZE=4m -x UCX_RNDV_THRESH=128 --mca osc ucx --mca spml ucx -x LD_LIBRARY_PATH -x UCX_LOG_LEVEL=TRACE_DATA --allow-run-as-root -mca pml ucx -x UCX_TLS=sm,self,rocm_copy,rocm_ipc osu/mpi/pt2pt/osu_latency -d rocm D D
 # OSU MPI-ROCM Latency Test v5.7
@@ -232,6 +274,8 @@ osu_latency example for GPUs to communicate over PCIe (non-XGMI):
 2097152                97.90
 4194304               173.49
 ```
+
+
 
 ## Run Internode
 
