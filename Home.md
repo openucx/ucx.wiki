@@ -10,7 +10,7 @@ Links to previous events:
 [2016/2nd annual meeting](https://github.com/openucx/ucx/wiki/UCX-Hackton-2016),
 [2015/1st annual meeting](https://github.com/openucx/ucx/wiki/UCX-F2F-Meeting---August-2015).
 
-### Download and Install latest stable [release v1.11.2](https://github.com/openucx/ucx/releases/download/v1.11.2/ucx-1.11.2.tar.gz)
+### Download and Install latest stable [release v1.13.1](https://github.com/openucx/ucx/releases/download/v1.11.2/ucx-1.13.1.tar.gz)
 
 ```console
 $ wget https://github.com/openucx/ucx/releases/download/v1.11.2/ucx-1.11.2.tar.gz
