@@ -13,13 +13,13 @@ Links to previous events:
 ### Download and Install latest stable [release v1.13.1](https://github.com/openucx/ucx/releases/download/v1.11.2/ucx-1.13.1.tar.gz)
 
 ```console
-$ wget https://github.com/openucx/ucx/releases/download/v1.11.2/ucx-1.11.2.tar.gz
-$ tar xzf ucx-1.11.2.tar.gz
-$ cd ucx-1.11.2
+$ wget https://github.com/openucx/ucx/releases/download/v1.11.2/ucx-1.13.1.tar.gz
+$ tar xzf ucx-1.13.1.tar.gz
+$ cd ucx-1.13.1
 $ ./contrib/configure-release --prefix=$PWD/install
 $ make -j8 install
 ```
-API documentation: [PDF](https://openucx.github.io/ucx/api/v1.11/ucx-v1.11.pdf)  [HTML](http://openucx.github.io/ucx/api/v1.11/html/index.html)  
+API documentation: [PDF](https://openucx.github.io/ucx/api/v1.13/ucx-v1.13.pdf)  [HTML](http://openucx.github.io/ucx/api/v1.13/html/index.html)  
 
 ### UCX API examples
    https://github.com/openucx/ucx/tree/master/examples
