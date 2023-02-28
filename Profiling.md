@@ -37,6 +37,12 @@ UCS_PROFILE_FUNC_VOID(my_func, ()) {
 }
 ```
 
+Configure and compile again, it is recommended to use `configure-prof` which is just like configure-release except profiling is enabled:
+```
+$ ./contrib/configure-prof --enable-profiling --prefix=$PWD/install # etc
+$ make -j 32 && make install
+```
+
 Run an application and collect profile:
 ```
 $ UCX_PROFILE_MODE=log,accum UCX_PROFILE_FILE=ucx.prof ./app
