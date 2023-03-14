@@ -71,8 +71,10 @@ https://github.com/openucx/ucx/wiki/UCX-release-checklist
    - `git add api/v{version}`
    - `git commit -m "add v{version} documentation"`
    - `git push ...`
+   - documentation needs to be rebuilt on readthedocsio
 
 9. Send an email to ucx-dev mailing list to announce the release
+10. Bump release version in `configure.ac` and `ucx.spec.in` (if another minor release is planned on this release branch)
 
 ## Release candidates
  - NEWS file should contain separated section for every drop:
