@@ -1,4 +1,4 @@
-# 9th Annual UCF Workshop and Annual Meeting 2023 (Dec 5-7, 2023), Austin, TX, USA 
+# 9th Annual UCF Workshop and Meeting 2023 (Dec 5-7, 2023), Austin, TX, USA 
 ## Hybrid Event (In person and virtual)
 <!--- ### In person event registration [here](https://forms.gle/5Agzm6WVmK2SW7P67) -->
 <!--- ### Zoom / Virtual event registration -->
