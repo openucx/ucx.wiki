@@ -60,21 +60,21 @@ Deadlines:
 
 ## Program Committee Members
 
-* DK Panda (OSU)
-* Yong Chen (Texas Tech)
-* John Liedel (Tactical labs)
-* Steve Poole (LANL) 
-* Matthew Baker (Voltron Data)
-* Oscar Hernandez (ORNL)
-* Manjunath Gorentla (NVIDIA)
-* Christopher Zimmer (ORNL)
-* Jacques Pienaar (Google) 
-* Tony Pena (Barcelona Supercomputing Center)
-* Edgar Gabriel (AMD)
-* Pavel Shamis (NVIDIA)
-* Christopher Taylor (Tactical Computing Lab)
-* Luis Pena (Arm)
-* DK Panda (Ohio State University)
+<!--- * DK Panda (OSU) -->
+<!--- * Yong Chen (Texas Tech) -->
+<!--- * John Liedel (Tactical labs) -->
+<!--- * Steve Poole (LANL) --> 
+<!--- * Matthew Baker (Voltron Data) -->
+<!--- * Oscar Hernandez (ORNL) -->
+<!--- * Manjunath Gorentla (NVIDIA) -->
+<!--- * Christopher Zimmer (ORNL) -->
+<!--- * Jacques Pienaar (Google) --> 
+<!--- * Tony Pena (Barcelona Supercomputing Center) -->
+<!--- * Edgar Gabriel (AMD) -->
+<!--- * Pavel Shamis (NVIDIA) -->
+<!--- * Christopher Taylor (Tactical Computing Lab) -->
+<!--- * Luis Pena (Arm) -->
+<!--- * DK Panda (Ohio State University) -->
 
 ## Information for technical talks:
 All technical talks submissions will be selected based on the submitted short abstract where the topic is appropriate for a technical audience. The program committee will review submissions based on the following criteria:
