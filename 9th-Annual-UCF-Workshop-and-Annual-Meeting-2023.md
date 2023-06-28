@@ -104,16 +104,15 @@ Program Committee Members:
 * Pavan Balaji, Facebook
 * Matthew Baker, Voltron Data
 
-## Information for Authors:
-All submissions will be selected based on the submitted short abstract where the topic is appropriate for a technical audience. The program committee will review submissions based on the following criteria:
+## Information for technical talks:
+All technical talks submissions will be selected based on the submitted short abstract where the topic is appropriate for a technical audience. The program committee will review submissions based on the following criteria:
 * Concept of the submission and its relevance technical depth and clarity
 * Findings and results of your work 
 * Credentials and expertise in the subject matter 
 
 Technical Talks require a 500-word abstract and the duration of the presentation can be 30mins or 60mins total (including Q&A). The final presentation slides are required to be provided to the organizers at the event.
-Tutorials can include half-day format tutorials on a topic that provides developers an opportunity to spend more time exploring a specific UCF topic. Tutorial submissions are asked to submit a 500 to 1,000-word abstract, an agenda and the preferred length of the tutorial (hours). The tutorials will be presented live.
+
 Lightning talks require a 200-word abstract and the duration of the presentation is 5mins (2 slides). The goal of a lightning talk is to make the community aware of a given topic of the community. Lightning talks can be work in progress or new project announcements.
-BoFs and Panel Discussions require a 500-1,000 word abstract and should include the session’s goal, topic, moderator information, panelists or presenter information, the expected outcome and how you plan to organize the session. These are scheduled to last 60 mins.
 
 ## Video Recording (optional):
 Speakers can submit a video recording for their talks. We recommend using Zoom record the talk. Information on how to record a Zoom talk can be found here: https://www.youtube.com/watch?v=wXgJWxGpl3o
