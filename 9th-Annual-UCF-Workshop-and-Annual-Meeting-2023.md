@@ -58,7 +58,7 @@ Deadlines:
 * Conference presentation: December 5-7, 2023
 * Camera-ready paper submission: January 31, 2024
 
-Program Committee Members
+## Program Committee Members
 
 * DK Panda (OSU)
 * Yong Chen (Texas Tech)
@@ -82,9 +82,9 @@ All technical talks submissions will be selected based on the submitted short ab
 * Findings and results of your work 
 * Credentials and expertise in the subject matter 
 
-Technical Talks require a 500-word abstract and the duration of the presentation can be 30mins or 60mins total (including Q&A). The final presentation slides are required to be provided to the organizers at the event.
+Technical Talks require a 250-word abstract and the duration of the presentation can be 30mins or 60mins total (including Q&A). The final presentation slides are required to be provided to the organizers at the event.
 
-Lightning talks require a 200-word abstract and the duration of the presentation is 5mins (2 slides). The goal of a lightning talk is to make the community aware of a given topic of the community. Lightning talks can be work in progress or new project announcements.
+Lightning talks require a 150-word abstract and the duration of the presentation is 5mins (2 slides). The goal of a lightning talk is to make the community aware of a given topic of the community. Lightning talks can be work in progress or new project announcements.
 
 ## Video Recording (optional):
 Speakers can submit a video recording for their talks. We recommend using Zoom record the talk. Information on how to record a Zoom talk can be found here: https://www.youtube.com/watch?v=wXgJWxGpl3o
