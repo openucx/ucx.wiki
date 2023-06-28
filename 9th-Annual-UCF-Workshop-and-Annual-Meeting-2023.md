@@ -50,13 +50,13 @@ This year, we are especially interested in delving deeper into the consortium's 
 
 Deadlines:
 
-Abstract submission for a talk and paper due date: August 11, 2023
-Author notification for abstract acceptance for talk and paper: August 18, 2023
-Paper submission for review: October 6, 2023
-Author notification for paper acceptance: November 10, 2023
-Slides for presentations: November 27, 2023
-Conference presentation: December 5-7, 2023
-Camera-ready paper submission: January 31, 2024
+* Abstract submission for a talk and paper due date: August 11, 2023
+* Author notification for abstract acceptance for talk and paper: August 18, 2023
+* Paper submission for review: October 6, 2023
+* Author notification for paper acceptance: November 10, 2023
+* Slides for presentations: November 27, 2023
+* Conference presentation: December 5-7, 2023
+* Camera-ready paper submission: January 31, 2024
 
 Program Committee Members
 
@@ -75,34 +75,6 @@ Program Committee Members
 * Christopher Taylor (Tactical Computing Lab)
 * Luis Pena (Arm)
 * DK Panda (Ohio State University)
-...
-  
-Invitation to Participate Submissions are in the form of a 500-word abstract, where the participant proposes a topic and a type of submission. The submission types are:
-* Technical presentations
-* Tutorials
-* Lightning talks
-* Birds of a Feather (BoF) or Panel discussions
-
-All the submissions will be peer-reviewed by the UCF 2022 program committee.
-Important Dates
-* Deadline for submissions August 15th, 2022
-* Acceptance notifications September 1st, 2022
-* Presentation materials at the event
-* Video Recordings September 9th, 2022
-. See Video Recordings’ section below for details
-
-Program Committee Members:
-* Pavel Shamis, Arm
-* Gilad Shainer, NVIDIA
-* Steve Poole, LANL
-* Jeff Kuehn, AMD
-
-* Yanfei Guo, ANL
-* Perry Schmidt, IBM
-* Dhabaleswar K. (DK) Panda, OSU
-* Oscar Hernandez, NVIDIA
-* Pavan Balaji, Facebook
-* Matthew Baker, Voltron Data
 
 ## Information for technical talks:
 All technical talks submissions will be selected based on the submitted short abstract where the topic is appropriate for a technical audience. The program committee will review submissions based on the following criteria:
