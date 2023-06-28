@@ -33,20 +33,20 @@ This year, we are especially interested in delving deeper into the consortium's 
 > * RDMA user-space and kernel subsystem
 > * Data Processing Units (DPUs) / SmartNIC APIs
 * Programming and Computational Models:
-Programming Models on top of UCF stack
-Open MPI, MPICH, OpenSHMEM, Julia, UPC, OpenMP remote offload
+* Programming Models on top of UCF stack
+> * Open MPI, MPICH, OpenSHMEM, Julia, UPC, OpenMP remote offload
 * Machine Learning, Data Science, and Libraries:
-Machine Learning and data science frameworks implemented on top of UCX and UCC
-Spark, Dask/RAPIDS, Apache Arrow on top of UCX, etc.
-Network offloading of scientific libraries, FFTs, etc.
+> * Machine Learning and data science frameworks implemented on top of UCX and UCC
+> * Spark, Dask/RAPIDS, Apache Arrow on top of UCX, etc.
+> * Network offloading of scientific libraries, FFTs, etc.
 * Emerging Technologies and Applications:
-Edge Computing and Scientific Instruments leveraging UCF technologies, etc.
-Cloud-native supercomputing networking technologies
-Application experiences with network offload
+> * Edge Computing and Scientific Instruments leveraging UCF technologies, etc.
+> * Cloud-native supercomputing networking technologies
+> * Application experiences with network offload
 * Future of UCF and Evaluation Tools:
-UCF: the latest developments, usage, and future prospects of its software stack
-Benchmarks for in-network computing (e.g. DPUs)
-Cost-models and simulation tools for understanding trade-offs in network offloading
+> * UCF: the latest developments, usage, and future prospects of its software stack
+> * Benchmarks for in-network computing (e.g. DPUs)
+> * Cost-models and simulation tools for understanding trade-offs in network offloading
 
 Deadlines:
 
@@ -58,24 +58,23 @@ Slides for presentations: November 27, 2023
 Conference presentation: December 5-7, 2023
 Camera-ready paper submission: January 31, 2024
 
-
 Program Committee Members
 
-DK Panda (OSU)
-Yong Chen (Texas Tech)
-John Liedel (Tactical labs)
-Steve Poole (LANL) 
-Matthew Baker (Voltron Data)
-Oscar Hernandez (ORNL)
-Manjunath Gorentla (NVIDIA)
-Christopher Zimmer (ORNL)
-Jacques Pienaar (Google) 
-Tony Pena (Barcelona Supercomputing Center)
-Edgar Gabriel (AMD)
-Pavel Shamis (NVIDIA)
-Christopher Taylor (Tactical Computing Lab)
-Luis Pena (Arm)
-DK Panda (Ohio State University)
+* DK Panda (OSU)
+* Yong Chen (Texas Tech)
+* John Liedel (Tactical labs)
+* Steve Poole (LANL) 
+* Matthew Baker (Voltron Data)
+* Oscar Hernandez (ORNL)
+* Manjunath Gorentla (NVIDIA)
+* Christopher Zimmer (ORNL)
+* Jacques Pienaar (Google) 
+* Tony Pena (Barcelona Supercomputing Center)
+* Edgar Gabriel (AMD)
+* Pavel Shamis (NVIDIA)
+* Christopher Taylor (Tactical Computing Lab)
+* Luis Pena (Arm)
+* DK Panda (Ohio State University)
 ...
   
 Invitation to Participate Submissions are in the form of a 500-word abstract, where the participant proposes a topic and a type of submission. The submission types are:
