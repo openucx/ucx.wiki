@@ -2,9 +2,9 @@
 ## Free registration for the event
 <!--- ### In person event registration [here](https://forms.gle/5Agzm6WVmK2SW7P67) --->
 ### Zoom / Virtual event registration
-* Register: [Tuesday](https://nvidia.zoom.us/webinar/register/WN_Me2IxUC6SZW56FcOkkucbg), Sep 20, 2022
-* Register: [Wednesday](https://nvidia.zoom.us/webinar/register/WN_Ge20giFlTRWBghzg5wUVrw), Sep 21, 2022
-* Register: [Thursday](https://nvidia.zoom.us/webinar/register/WN_NQBAHhFNSluHjl34ACVpOg), Sep 22, 2022
+* Register: [Tuesday](https://nvidia.zoom.us/webinar/register/WN_Me2IxUC6SZW56FcOkkucbg), Dec 5, 2023
+* Register: [Wednesday](https://nvidia.zoom.us/webinar/register/WN_Ge20giFlTRWBghzg5wUVrw), Dec 6, 2023
+* Register: [Thursday](https://nvidia.zoom.us/webinar/register/WN_NQBAHhFNSluHjl34ACVpOg), Dec 7, 2023
   
 ## Location
 Arm Headquarters
