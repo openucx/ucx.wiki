@@ -33,7 +33,7 @@ This year, we are especially interested in delving deeper into the consortium's 
 > * RDMA user-space and kernel subsystem
 > * Data Processing Units (DPUs) / SmartNIC APIs
 * Programming and Computational Models:
-* Programming Models on top of UCF stack
+> * Programming Models on top of UCF stack
 > * Open MPI, MPICH, OpenSHMEM, Julia, UPC, OpenMP remote offload
 * Machine Learning, Data Science, and Libraries:
 > * Machine Learning and data science frameworks implemented on top of UCX and UCC
