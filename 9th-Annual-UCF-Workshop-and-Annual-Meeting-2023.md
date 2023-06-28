@@ -59,7 +59,7 @@ Deadlines:
 * Camera-ready paper submission: January 31, 2024
 
 ## Program Committee Members
-
+To be announced (TBA)
 <!--- * DK Panda (OSU) -->
 <!--- * Yong Chen (Texas Tech) -->
 <!--- * John Liedel (Tactical labs) -->
