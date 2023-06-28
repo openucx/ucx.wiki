@@ -1,10 +1,10 @@
 # 9th Annual UCF Workshop and Annual Meeting 2023 (Dec 5-7, 2023), Austin, TX, USA 
 ## Hybrid Event (In person and virtual)
-### In person event registration [here](https://forms.gle/5Agzm6WVmK2SW7P67)
-### Zoom / Virtual event registration
-* Register: [Tuesday](https://nvidia.zoom.us/webinar/register/WN_Me2IxUC6SZW56FcOkkucbg), Dec 5, 2023
-* Register: [Wednesday](https://nvidia.zoom.us/webinar/register/WN_Ge20giFlTRWBghzg5wUVrw), Dec 6, 2023
-* Register: [Thursday](https://nvidia.zoom.us/webinar/register/WN_NQBAHhFNSluHjl34ACVpOg), Dec 7, 2023
+<!--- ### In person event registration [here](https://forms.gle/5Agzm6WVmK2SW7P67) -->
+<!--- ### Zoom / Virtual event registration -->
+<!--- * Register: [Tuesday](https://nvidia.zoom.us/webinar/register/WN_Me2IxUC6SZW56FcOkkucbg), Dec 5, 2023 -->
+<!--- * Register: [Wednesday](https://nvidia.zoom.us/webinar/register/WN_Ge20giFlTRWBghzg5wUVrw), Dec 6, 2023 -->
+<!--- * Register: [Thursday](https://nvidia.zoom.us/webinar/register/WN_NQBAHhFNSluHjl34ACVpOg), Dec 7, 2023 -->
   
 ## Location
 Arm Headquarters
@@ -13,8 +13,8 @@ Building 1, 5707 Southwest Pkwy #100, Austin, TX
 <!--- * ZOOM link will be provided through zoom registration
 * Arm Austin TX - For a map of the Arm Austin Campus please go [here](https://drive.google.com/file/d/1PEMIY3O8OnI0jOfc68s0r3pk4fKZQAO6/view)--->
   
-## Agenda 
-Event agenda [here](https://github.com/openucx/ucx/wiki/UCF-2023-Schedule) 
+<!--- ## Agenda -->
+<!--- Event agenda [here](https://github.com/openucx/ucx/wiki/UCF-2023-Schedule) -->
 
 ## Call for Participation
 We are delighted to invite researchers, network technology implementers, and users to participate in the Annual Unified Communication Framework (UCF) Workshop and Consortium Meeting 2023. The aim of this gathering is to facilitate the exchange of innovative ideas, state-of-the-art developments, and user experiences, while providing an event to have a dialogue within our growing community. Registration information will become available in September.
@@ -86,5 +86,5 @@ Technical Talks require a 250-word abstract and the duration of the presentation
 
 Lightning talks require a 150-word abstract and the duration of the presentation is 5mins (2 slides). The goal of a lightning talk is to make the community aware of a given topic of the community. Lightning talks can be work in progress or new project announcements.
 
-## Video Recording (optional):
-Speakers can submit a video recording for their talks. We recommend using Zoom record the talk. Information on how to record a Zoom talk can be found here: https://www.youtube.com/watch?v=wXgJWxGpl3o
+<!--- ## Video Recording (optional): -->
+<!--- Speakers can submit a video recording for their talks. We recommend using Zoom record the talk. Information on how to record a Zoom talk can be found here: https://www.youtube.com/watch?v=wXgJWxGpl3o -->
