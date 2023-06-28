@@ -1,6 +1,6 @@
 # 9th Annual UCF Workshop and Annual Meeting 2023 (Dec 5-7, 2023) 
 ## Hybrid Event (In person and virtual)
-<!--- ### In person event registration [here](https://forms.gle/5Agzm6WVmK2SW7P67) --->
+### In person event registration [here](https://forms.gle/5Agzm6WVmK2SW7P67)
 ### Zoom / Virtual event registration
 * Register: [Tuesday](https://nvidia.zoom.us/webinar/register/WN_Me2IxUC6SZW56FcOkkucbg), Dec 5, 2023
 * Register: [Wednesday](https://nvidia.zoom.us/webinar/register/WN_Ge20giFlTRWBghzg5wUVrw), Dec 6, 2023
