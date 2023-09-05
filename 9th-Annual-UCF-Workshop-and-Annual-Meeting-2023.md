@@ -50,8 +50,8 @@ This year, we are especially interested in delving deeper into the consortium's 
 
 Deadlines:
 
-* Abstract submission for a talk and paper due date: August 31st (extended)
-* Author notification for abstract acceptance for talk and paper: September 5, 2023
+* Abstract submission for a talk and paper due date: September 15th (extended)
+* Author notification for abstract acceptance for talk and paper: September 29th, 2023 (extended)
 * Paper submission for review: October 6, 2023
 * Author notification for paper acceptance: November 10, 2023
 * Slides for presentations: November 27, 2023
