@@ -48,13 +48,13 @@ This year, we are especially interested in delving deeper into the consortium's 
 > * Benchmarks for in-network computing (e.g. DPUs)
 > * Cost-models and simulation tools for understanding trade-offs in network offloading
 
-Deadlines:
+## Deadlines:
 
-* Abstract submission for a talk and paper due date: September 15th (extended)
-* Author notification for abstract acceptance for talk and paper: September 29th, 2023 (extended)
-* Paper submission for review: October 6, 2023
-* Author notification for paper acceptance: November 10, 2023
-* Slides for presentations: November 27, 2023
+* Abstract submission for a talk and paper due date: October 2, 2023 (extended)
+* Author notification for abstract acceptance for talk and paper: October 13, 2023 (extended)
+* Paper submission for review: November 3, 2023 (extended)
+* Author notification for paper acceptance: November 22, 2023 (extended)
+* Slides for presentations: December 1, 2023 (extended)
 * Conference presentation: December 5-7, 2023
 * Camera-ready paper submission: January 31, 2024
 
