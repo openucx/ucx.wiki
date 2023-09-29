@@ -68,7 +68,7 @@ https://github.com/openucx/ucx/wiki/UCX-release-checklist
         drwxr-xr-x 3 user group       24576 Jan 13 14:38 html
         -rw-r--r-- 1 user group     1276888 Jan 13 14:45 ucx-v1.12.pdf
         ```
-   - `git add api/v{version}`
+   - `git add api/latest api/v{version}`
    - `git commit -m "add v{version} documentation"`
    - `git push ...`
    - documentation needs to be rebuilt on readthedocsio
