@@ -48,6 +48,37 @@ merge the changes.
 
 8. Delete the branch: ```git push origin :topic/bugfix_123```
 
+### Squashing PR with merge commits in git history ###
+Let's say we have a PR that conflicts with `master` and we've merged with `master` in order to resolve,
+then, we've added a few more commits. 
+Now, the PR has been approved and we need to squash our commits, we have some commits coming from the merge we did earlier in our git history making it a non-trivial squash.
+The git tree would probably look like this:
+```mermaid
+  graph TD;
+      A-->B;
+      Merge_Parent_From_Master-->Merge;
+      B-->Merge;
+      Merge-->C;
+      C-->D;
+```
+
+What we want is to have a single commit containing all of our changes as a child of `Merge_Parent_From_Master`:
+```mermaid
+  graph TD;
+      Merge_Parent_From_Master-->id2([A with changes from B,C and D squashed]);
+```
+
+
+1. `git reset --hard <A - first commit in PR>`
+1. `git checkout <D - last commit in branch> -- .`
+1. `git status # should show all the files that have been modified between your first commit A and last commit D`
+1. `git commit --amend # Add the changes to A` 
+1. Find the parent of the merge commit, you can use:
+`git log --graph --oneline <D - last commit>`
+1. `git rebase <parent of the merge commit> # commit A should be the child of the merge commit parent`
+1. `git checkout <D - last commit> -- .`
+1. `git log --graph --oneline # should show A as the child of the merge commit`
+
 More details here:
 * http://scottchacon.com/2011/08/31/github-flow.html 
 * https://github.com/blog/1124-how-we-use-pull-requests-to-build-github 
@@ -69,6 +100,7 @@ More details here:
 Everybody are welcome to post comments on every PR.
 However a final approval should be given by the maintainers.
 Also, changes which affect API (especially UCP API) should be coordinated with UCX users and approved by all maintainers.
+
 
 List of maintainers:
 * [shamisp](https://github.com/shamisp)
