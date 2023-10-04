@@ -48,7 +48,7 @@ merge the changes.
 
 8. Delete the branch: ```git push origin :topic/bugfix_123```
 
-### Squashing PR with merge commits in git history ###
+### Squashing PR with Merge Commits in Git History ###
 Let's say we have a PR that conflicts with `master` and we've merged with `master` in order to resolve,
 then, we've added a few more commits. 
 Now, the PR has been approved and we need to squash our commits, we have some commits coming from the merge we did earlier in our git history making it a non-trivial squash.
