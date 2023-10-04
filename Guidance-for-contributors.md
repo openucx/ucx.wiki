@@ -76,10 +76,11 @@ What we want is to have a single commit containing all of our changes as a child
 1. Find the parent of the merge commit, you can use:
 `git log --graph --oneline <D - last commit>`
 1. `git rebase <parent of the merge commit> # commit A should be the child of the merge commit parent`
-1. You might need to resolve conflicts here
+1.  resolve conflicts if there are any  and then `git add <files which had conflicts>`
 1. `git checkout <D - last commit> -- .`
+1. rebase --continue
 1. `git log --graph --oneline # should show A as the child of the merge commit`
-1. if everything is as it should be, you can `git push -f`
+1. if everything is as it should be, and approved, you can `git push -f`
 
 More details here:
 * http://scottchacon.com/2011/08/31/github-flow.html 
