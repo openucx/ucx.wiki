@@ -48,41 +48,41 @@ merge the changes.
 
 8. Delete the branch: ```git push origin :topic/bugfix_123```
 
-### Squashing PR with Merge Commits in Git History ###
-Let's say we have a PR that conflicts with `master` and we've merged with `master` in order to resolve,
-then, we've added a few more commits. 
-Now, the PR has been approved and we need to squash our commits, we have some commits coming from the merge we did earlier in our git history making it a non-trivial squash.
-The git tree would probably look like this:
+### Squashing a PR with merge commits in history ###
+Consider a branch that had conflicts with `master`, which were resolved by merging from it, and then more commits were added.
+As the git history contains some commits from that merge, its squash will be a **non-trivial** one.
+The git tree will look somewhat like:
 ```mermaid
   graph TD;
       A-->B;
-      Merge_Parent_From_Master-->Merge;
-      B-->Merge;
-      Merge-->C;
+      parent_master-->merge;
+      B-->merge;
+      merge-->C;
       C-->D;
 ```
 
-What we want is to have a single commit containing all of our changes as a child of `Merge_Parent_From_Master`:
+The goal is to have a **single commit** containing the whole PR changes, as a child of `parent_master`:
 ```mermaid
   graph TD;
-      Merge_Parent_From_Master-->id2([A with changes from B,C and D squashed]);
+      parent_master-->id2([A with changes from B,C and D squashed]);
 ```
 
 
 1. `git reset --hard <A - first commit in PR>`
 1. `git checkout <D - last commit in branch> -- .`
-1. `git status # should show all the files that have been modified between your first commit A and last commit D`
+1. `git status # should show all the files that have been modified between A and D`
 1. `git commit --amend # Add the changes to A` 
 1. Find the parent of the merge commit, you can use:
-`git log --graph --oneline <D - last commit>`
-1. `git rebase <parent of the merge commit> # commit A should be the child of the merge commit parent`
-1.  resolve conflicts if there are any  and then `git add <files which had conflicts>`
-1. `git checkout <D - last commit> -- .`
-1. rebase --continue
+`git log --graph --oneline <D>`
+1. `git rebase <parent_master> # commit A should be the child of the merge commit parent`
+1.  Resolve conflicts if there are any  and then `git add <files which had conflicts>`
+1. `git checkout <D> -- .`
+1. `git rebase --continue`
 1. `git log --graph --oneline # should show A as the child of the merge commit`
-1. if everything is as it should be, and approved, you can `git push -f`
+1. If everything looks OK & approved, finally run `git push -f`
+1. In case something goes wrong, consider using `git rebase --abort`. Also, `git reflog` might provide some insights.
 
-More details here:
+See also:
 * http://scottchacon.com/2011/08/31/github-flow.html 
 * https://github.com/blog/1124-how-we-use-pull-requests-to-build-github 
 
