@@ -13,8 +13,8 @@ Building 1, 5707 Southwest Pkwy #100, Austin, TX
 <!--- * ZOOM link will be provided through zoom registration
 * Arm Austin TX - For a map of the Arm Austin Campus please go [here](https://drive.google.com/file/d/1PEMIY3O8OnI0jOfc68s0r3pk4fKZQAO6/view)--->
   
-<!--- ## Agenda -->
-<!--- Event agenda [here](https://github.com/openucx/ucx/wiki/UCF-2023-Schedule) -->
+## Agenda
+Event agenda [here](https://github.com/openucx/ucx/wiki/UCF-2023-Schedule)
 
 ## Call for Participation
 We are delighted to invite researchers, network technology implementers, and users to participate in the Annual Unified Communication Framework (UCF) Workshop and Consortium Meeting 2023. The aim of this gathering is to facilitate the exchange of innovative ideas, state-of-the-art developments, and user experiences, while providing an event to have a dialogue within our growing community. Registration information will become available in September.
