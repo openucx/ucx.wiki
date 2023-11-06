@@ -1,5 +1,5 @@
 ### UCF 2023 annual meeting and workshop
-Stay tuned !
+[9th Annual UCF workshop](https://github.com/openucx/ucx/wiki/9th-Annual-UCF-Workshop-and-Annual-Meeting-2023)
 
 Links to previous events:  
 [2022/8th annual meeting](https://ucfconsortium.org/annual-meeting/annual-meeting-2022/),
