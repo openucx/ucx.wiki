@@ -60,6 +60,7 @@ This year, we are especially interested in delving deeper into the consortium's 
 * Conference presentation: December 5-7, 2023
 <!--- * ZOOM link will be provided through zoom registration
 * Camera-ready paper submission: January 31, 2024 --->
+<!--- 
 ## Program Committee Members
 To be announced (TBA)
 <!--- * DK Panda (OSU) -->
