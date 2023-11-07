@@ -19,8 +19,7 @@ Please register using this [form](https://docs.google.com/forms/d/e/1FAIpQLSdfOk
 The event agenda can be found [here](https://github.com/openucx/ucx/wiki/UCF-2023-Schedule)
 
 ## Overview
-We are delighted to invite researchers, network technology implementers, and users to participate in the Annual Unified Communication Framework (UCF) Workshop and Consortium Meeting 2023. The aim of this gathering is to facilitate the exchange of innovative ideas, state-of-the-art developments, and user experiences, while providing an event to have a dialogue within our growing community. Registration information will become available in November.
-
+Held annually, the UCF Workshop and Consortium Meeting is aimed at researchers, network technology implementers, and users who are interested in sharing their ideas with a wider community about their state-of-the-art developments, user experiences and research topics. The workshop provides insights and discussions on a range of topics of interests around the consortium’s growing projects.
 <!--- * ZOOM link will be provided through zoom registration
 This year, we're pleased to announce that we will be accepting abstracts for talks and papers for UCF 2023. We aim to encourage a broad cross-section of the community to contribute to the workshop, enhancing the diversity and depth of our discussions. Following a review of abstracts, we will invite the selected authors to expand their abstract contributions into either a talk or a paper. All contributions are intended to be published in the UCF2023 proceedings within an CCIS Springer volume, subject to a peer-review process conducted by our program committee.
 
