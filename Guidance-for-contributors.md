@@ -78,7 +78,7 @@ After PR is approved:
 1. `git commit`
 1. `git diff HEAD..origin/pr_name # should be empty`
 1. Finally run `git push -f`
-1. In case something goes wrong: `git reset --hard $backup` or consider using `git rebase --abort`. Also, `git reflog` might provide some insights.
+1. In case something goes wrong: `git reset --hard $backup`. Also, `git reflog` might provide some insights.
 
 See also:
 * http://scottchacon.com/2011/08/31/github-flow.html 
