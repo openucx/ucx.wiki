@@ -75,7 +75,7 @@ After PR is approved:
 1. `git clean -fdx`
 1. `git reset <parent_master>`
 1. `git add --all # also add newly added files`
-1. `git commit --amend # Add the changes to A`
+1. `git commit`
 1. `git diff HEAD..origin/pr_name # should be empty`
 1. Finally run `git push -f`
 1. In case something goes wrong: `git reset --hard $backup` or consider using `git rebase --abort`. Also, `git reflog` might provide some insights.
