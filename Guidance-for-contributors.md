@@ -67,20 +67,18 @@ The goal is to have a **single commit** containing the whole PR changes, as a ch
       parent_master-->id2([A with changes from B,C and D squashed]);
 ```
 
-
-1. `git reset --hard <A - first commit in PR>`
-1. `git checkout <D - last commit in branch> -- .`
-1. `git status # should show all the files that have been modified between A and D`
-1. `git commit --amend # Add the changes to A` 
-1. Find the parent of the merge commit, you can use:
+After PR is approved:
+1. `backup=$(git rev-parse HEAD)`
+1. Find the parent of the most recent merge commit, you can use:
 `git log --graph --oneline <D>`
-1. `git rebase <parent_master> # commit A should be the child of the merge commit parent`
-1.  Resolve conflicts if there are any  and then `git add <files which had conflicts>`
-1. `git checkout <D> -- .`
-1. `git rebase --continue`
-1. `git log --graph --oneline # should show A as the child of the merge commit`
-1. If everything looks OK & approved, finally run `git push -f`
-1. In case something goes wrong, consider using `git rebase --abort`. Also, `git reflog` might provide some insights.
+1. `git reset --hard # making sure checkout matches approved PR`
+1. `git clean -fdx`
+1. `git reset <parent_master>`
+1. `git add --all # also add newly added files`
+1. `git commit --amend # Add the changes to A`
+1. `git diff HEAD..origin/pr_name # should be empty`
+1. Finally run `git push -f`
+1. In case something goes wrong: `git reset --hard $backup` or consider using `git rebase --abort`. Also, `git reflog` might provide some insights.
 
 See also:
 * http://scottchacon.com/2011/08/31/github-flow.html 
