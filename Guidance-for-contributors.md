@@ -67,7 +67,11 @@ The goal is to have a **single commit** containing the whole PR changes, as a ch
       parent_master-->id2([A with changes from B,C and D squashed]);
 ```
 
-After PR is approved:
+After PR is approved either use script below:
+1. `./contrib/squash_commit.sh -m "Commit message" -r upstream/master"`
+2. `git push -f`
+
+Or use the steps:
 1. `backup=$(git rev-parse HEAD)`
 1. Find the parent of the most recent merge commit, you can use:
 `git log --graph --oneline <D>`
