@@ -6,7 +6,13 @@
 <!--- * Register: [Wednesday](https://nvidia.zoom.us/webinar/register/WN_Ge20giFlTRWBghzg5wUVrw), Dec 6, 2023 -->
 <!--- * Register: [Thursday](https://nvidia.zoom.us/webinar/register/WN_NQBAHhFNSluHjl34ACVpOg), Dec 7, 2023 -->
 
-
+## Registration
+Please register using this [form](https://docs.google.com/forms/d/e/1FAIpQLSdfOkqjMhw0Q2pkTvb0mYcI2aXGRKEzsPNLpsk_yPk328mvdg/viewform)
+<!--- * ZOOM link will be provided through zoom registration
+* Arm Austin TX - For a map of the Arm Austin Campus please go [here](https://drive.google.com/file/d/1PEMIY3O8OnI0jOfc68s0r3pk4fKZQAO6/view)--->
+  
+## Agenda
+The event agenda can be found [here](https://github.com/openucx/ucx/wiki/UCF-2023-Schedule)
 ## Location 
 * ARM, Austin 
 * Address: 1, 5707 Southwest Pkwy #100, Austin, TX 78735
@@ -20,14 +26,6 @@
 <!--- * ## Location
 Arm Headquarters
 Building 1, 5707 Southwest Pkwy #100, Austin, TX -->
-
-## Registration
-Please register using this [form](https://docs.google.com/forms/d/e/1FAIpQLSdfOkqjMhw0Q2pkTvb0mYcI2aXGRKEzsPNLpsk_yPk328mvdg/viewform)
-<!--- * ZOOM link will be provided through zoom registration
-* Arm Austin TX - For a map of the Arm Austin Campus please go [here](https://drive.google.com/file/d/1PEMIY3O8OnI0jOfc68s0r3pk4fKZQAO6/view)--->
-  
-## Agenda
-The event agenda can be found [here](https://github.com/openucx/ucx/wiki/UCF-2023-Schedule)
 
 ## Overview
 Held annually, the UCF Workshop and Consortium Meeting is aimed at researchers, network technology implementers, and users who are interested in sharing their ideas with a wider community about their state-of-the-art developments, user experiences and research topics. The workshop provides insights and discussions on a range of topics of interests around the consortium’s growing projects.
