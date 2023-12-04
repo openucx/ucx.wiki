@@ -68,7 +68,7 @@ The goal is to have a **single commit** containing the whole PR changes, as a ch
 ```
 
 After PR is approved either use script below:
-1. `./contrib/squash_commit.sh -m "Commit message" -r upstream/master"`
+1. `./contrib/squash_commit.sh -m "Commit message" -r upstream/master`
 2. `git push -f`
 
 Or use the steps:
