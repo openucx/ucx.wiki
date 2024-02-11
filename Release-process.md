@@ -19,7 +19,7 @@ git log --no-merges --pretty=format:"%an%x09%ae" fork<X-1>commit..HEAD | sort -u
 cat AUTHORS | grep @ >> AUTHORS.tmp
 cat ./AUTHORS.tmp | sort -u > ./AUTHORS.new
 cat ./AUTHORS | grep -v @ >> ./AUTHORS.new
-vimdiff AUTHORS.new AUTHORS # <- remote duplicates 
+vimdiff AUTHORS.new AUTHORS # <- remove duplicates 
 ```
 ## Original release notes (can be deleted once we close on this one)
 https://github.com/openucx/ucx/wiki/UCX-release-checklist
