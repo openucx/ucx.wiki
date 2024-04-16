@@ -51,7 +51,6 @@ https://github.com/openucx/ucx/wiki/UCX-release-checklist
    - Make a clean checkout of the release branch
    - Install the packages doxygen and doxygen-latex. It's recommended to use fedora 30 or above.
    - `./autogen.sh`
-   - `/scrap/fedora-docs-1.tgz`
    - `make docs`
    - `git checkout gh-pages`
    - `mkdir api/v{version}`
