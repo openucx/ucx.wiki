@@ -61,7 +61,7 @@ https://github.com/openucx/ucx/wiki/UCX-release-checklist
         ```
    - `cp docs/doxygen-doc/ucx.pdf api/v{version}/ucx-v{version}.pdf`
    - `ln -s ucx-v{version}.pdf api/v{version}/ucx.pdf`
-   - `cp -ar docs/doxygen-doc/html v${version}/`
+   - `cp -ar docs/doxygen-doc/html api/v{version}/`
         ```console
         $ ll api/v1.12/
         drwxr-xr-x 3 user group       24576 Jan 13 14:38 html
