@@ -26,7 +26,7 @@ ENV LIBRARY_PATH="${LIBRARY_PATH}:/ucx/install/lib"
 WORKDIR /ucx
 RUN gcc examples/ucp_client_server.c -lucp -lucs -o /ucx/install/bin/ucp_client_server
 ```
-We will use the image based on this dockerfile, with tag `images/centos7-ucp-client-server`. And this is the command line to build the image.
+We will use the image based on this dockerfile, with tag `images/centos7-ucp-client-server`. This is the command line to build the image.
 ```
 $ docker build -t images/centos7-ucp-client-server - < centos7-ucp-client-server.dockerfile
 ```
@@ -66,8 +66,26 @@ We use the image created in the previous section: `image: images/centos7-ucp-cli
 The deployment can be created using the following command.
 ```
 $ kubectl apply -f ucp-server-deployment.yml
+deployment.apps/ucp-server-deployment created
 ```
-
+Run the following command to check the deployment is ready.
+```
+$ kubectl get deployment ucp-server-deployment
+NAME                    READY   UP-TO-DATE   AVAILABLE   AGE
+ucp-server-deployment   1/1     1            1           15s
+```
+The output can be checked using Kubernetes command-line tool. We need to get Pod name created by the deployment.
+```
+$ kubectl get pods -l app=ucp-server
+NAME                                    READY   STATUS    RESTARTS   AGE
+ucp-server-deployment-6d668586c-cbh2n   1/1     Running   0          6m17s
+```
+We can use the name to dump the logs.
+```
+$ kubectl logs ucp-server-deployment-6d668586c-cbh2n
+server is listening on IP 0.0.0.0 port 13579
+```
+Note that the server is listening on the port set in the deployment configuration.
 # UCP Server Service
 The deployment can create and destroy Pods dynamically to run your application. We need to create a [service](https://kubernetes.io/docs/concepts/services-networking/service/) to have a permanent address to the server side.
 ```
