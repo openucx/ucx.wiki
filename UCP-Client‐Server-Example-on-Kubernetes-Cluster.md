@@ -170,7 +170,4 @@ The rest is the same as `ucp-client-pod.yml`. The command line is also almost th
 ```
 kubectl apply -f ucp-client-debug-pod.yml
 ```
-Use the command from the previous sections to check that the output of the application contains UCX library debug information.
-```
-$ kubectl logs ucp-client-pod
-```
+Use the commands from the previous sections to check that the output of the application contains UCX library debug information.
