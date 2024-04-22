@@ -62,8 +62,7 @@ spec:
         args: ["-p", "13579"]
       restartPolicy: Always
 ```
-We use the image created in the previous section: `image: images/centos7-ucp-client-server`. The `imagePullPolicy: Never` should be used only if the image is presented locally. See this [page](https://kubernetes.io/docs/concepts/containers/images/#image-pull-policy) for more details.<br>
-The deployment can be created using the following command.
+We use the image created in the previous section: `image: images/centos7-ucp-client-server`. The `imagePullPolicy: Never` should be used only if the image is presented locally. See this [page](https://kubernetes.io/docs/concepts/containers/images/#image-pull-policy) for more details. The deployment can be created using the following command.
 ```
 $ kubectl apply -f ucp-server-deployment.yml
 deployment.apps/ucp-server-deployment created
@@ -74,20 +73,20 @@ $ kubectl get deployment ucp-server-deployment
 NAME                    READY   UP-TO-DATE   AVAILABLE   AGE
 ucp-server-deployment   1/1     1            1           15s
 ```
-The output can be checked using Kubernetes command-line tool. We need to get Pod name created by the deployment.
+The output can be checked using Kubernetes command-line tool. We need to get [Pod](https://kubernetes.io/docs/concepts/workloads/pods/) name created by the deployment.
 ```
 $ kubectl get pods -l app=ucp-server
 NAME                                    READY   STATUS    RESTARTS   AGE
 ucp-server-deployment-6d668586c-cbh2n   1/1     Running   0          6m17s
 ```
-We can use the name to dump the logs.
+We use selector `app=ucp-server` to get information only about the pod created by the deployment. We can use the name to dump the logs.
 ```
 $ kubectl logs ucp-server-deployment-6d668586c-cbh2n
 server is listening on IP 0.0.0.0 port 13579
 ```
 Note that the server is listening on the port set in the deployment configuration.
 # UCP Server Service
-The deployment can create and destroy Pods dynamically to run your application. We need to create a [service](https://kubernetes.io/docs/concepts/services-networking/service/) to have a permanent address to the server side.
+The deployment can create and destroy Pods dynamically to run your application. We need to create a [service](https://kubernetes.io/docs/concepts/services-networking/service/) to have a permanent address to the server side, so that clients can interact with it.
 ```
 apiVersion: v1
 kind: Service
@@ -100,8 +99,9 @@ spec:
     - port: 13579
       targetPort: 13579
 ```
+We use the selector `app: ucp-server` to set the service to the our previously created deployment. The port is the same as we set in the `ucp-server-deployment.yml`. The service can be created with the same command as we use for the deployment creation. 
 ```
-kubectl apply -f ucp-server-svc.yml
+$ kubectl apply -f ucp-server-svc.yml
 ```
 # UCP Client Job
 We can start the client part as a [job](https://kubernetes.io/docs/concepts/workloads/controllers/job/).
