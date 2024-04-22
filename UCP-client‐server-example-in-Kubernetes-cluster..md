@@ -1,0 +1,108 @@
+The page describes a deployment of [UCP client-server example](https://github.com/openucx/ucx/blob/master/examples/ucp_client_server.c) on a Kubernetes cluster.<br>
+You need to setup Kubernetes first. The setup guide can be found [here](https://kubernetes.io/docs/setup/).
+
+## UCP client-server example image
+We will need an image to make the deployment. This is an example of the dockerfile to create the image with UCX library and UCP client-server example.<br>`centos7-ucp-client-server.dockerfile`
+```
+FROM centos:7
+RUN yum install -y \
+    autoconf \
+    automake \
+    gcc-c++ \
+    git \
+    libtool \
+    make
+ENV UCX_VERSION v1.16.0
+RUN git clone --depth 1 --branch ${UCX_VERSION} https://github.com/openucx/ucx.git
+WORKDIR /ucx/
+RUN ./autogen.sh
+WORKDIR /ucx/build
+RUN ../contrib/configure-release --prefix=$PWD/../install
+RUN make -j install
+ENV PATH="${PATH}:/ucx/install/bin"
+ENV LD_LIBRARY_PATH="${LD_LIBRARY_PATH}:/ucx/install/lib"
+ENV C_INCLUDE_PATH="${C_INCLUDE_PATH}:/ucx/install/include"
+ENV LIBRARY_PATH="${LIBRARY_PATH}:/ucx/install/lib"
+WORKDIR /ucx
+RUN gcc examples/ucp_client_server.c -lucp -lucs -o /ucx/install/bin/ucp_client_server
+```
+We will use the image based on this dockerfile, with tag `images/centos7-ucp-client-server`. And this is the command line to build the image.
+```
+$ docker build -t images/centos7-ucp-client-server - < centos7-ucp-client-server.dockerfile
+```
+Please do not forget to push the image to the registry you are using if you want to use the image. E.g. if you use minikube, you can load image locally using the following command.
+```
+$ minikube image load images/centos7-ucp-client-server
+```
+## UCP Server Deployment
+The server part is created as a [deployment](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/).<br>
+`ucp-server-deployment.yml`
+```
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: ucp-server-deployment
+  labels:
+    app: ucp-server
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: ucp-server
+  template:
+    metadata:
+      labels:
+        app: ucp-server
+    spec:
+      containers:
+      - name: centos7-ucp-client-server
+        image: images/centos7-ucp-client-server
+        imagePullPolicy: Never
+        command: ["ucp_client_server"]
+        args: ["-p", "13579"]
+      restartPolicy: Always
+```
+We use the image created in the previous section: `image: images/centos7-ucp-client-server`. The `imagePullPolicy: Never` should be used only if the image is presented locally. See this [page](https://kubernetes.io/docs/concepts/containers/images/#image-pull-policy) for more details.<br>
+The deployment can be created using the following command.
+```
+$ kubectl apply -f ucp-server-deployment.yml
+```
+
+# UCP Server Service
+The deployment can create and destroy Pods dynamically to run your application. We need to create a [service](https://kubernetes.io/docs/concepts/services-networking/service/) to have a permanent address to the server side.
+```
+apiVersion: v1
+kind: Service
+metadata:
+  name: ucp-server-svc
+spec:
+  selector:
+    app: ucp-server
+  ports:
+    - port: 13579
+      targetPort: 13579
+```
+```
+kubectl apply -f ucp-server-svc.yml
+```
+# UCP Client Job
+We can start the client part as a [job](https://kubernetes.io/docs/concepts/workloads/controllers/job/).
+```
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: ucp-client-job
+spec:
+  template:
+    spec:
+      containers:
+      - name: centos7-ucp-client-server
+        image: images/centos7-ucp-client-server
+        imagePullPolicy: Never
+        command: ["ucp_client_server"]
+        args: ["-a", "10.102.4.200", "-p", "13579"]
+      restartPolicy: Never
+```
+```
+$ kubectl apply -f ucp-client-job.yml
+```
