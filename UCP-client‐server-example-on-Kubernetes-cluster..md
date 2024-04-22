@@ -12,8 +12,7 @@ RUN yum install -y \
     git \
     libtool \
     make
-ENV UCX_VERSION v1.16.0
-RUN git clone --depth 1 --branch ${UCX_VERSION} https://github.com/openucx/ucx.git
+RUN git clone --depth 1 --branch v1.16.0 https://github.com/openucx/ucx.git
 WORKDIR /ucx/
 RUN ./autogen.sh
 WORKDIR /ucx/build
@@ -79,12 +78,12 @@ $ kubectl get pods -l app=ucp-server
 NAME                                    READY   STATUS    RESTARTS   AGE
 ucp-server-deployment-6d668586c-cbh2n   1/1     Running   0          6m17s
 ```
-We use selector `app=ucp-server` to get information only about the pod created by the deployment. We can use the name to dump the logs.
+We use selector `app=ucp-server` to dump the information only about the pod created by the deployment. We can use the name to dump the logs.
 ```
 $ kubectl logs ucp-server-deployment-6d668586c-cbh2n
 server is listening on IP 0.0.0.0 port 13579
 ```
-Note that the server is listening on the port set in the deployment configuration.
+Note that the server is listening on the port set in the deployment `ucp-server-deployment.yml`.
 # UCP Server Service
 The deployment can create and destroy Pods dynamically to run your application. We need to create a [service](https://kubernetes.io/docs/concepts/services-networking/service/) to have a permanent address to the server side, so that clients can interact with it.
 ```
@@ -103,24 +102,44 @@ We use the selector `app: ucp-server` to set the service to the our previously c
 ```
 $ kubectl apply -f ucp-server-svc.yml
 ```
-# UCP Client Job
-We can start the client part as a [job](https://kubernetes.io/docs/concepts/workloads/controllers/job/).
+The address can be found using the following command.
 ```
-apiVersion: batch/v1
-kind: Job
+$ kubectl get svc ucp-server-svc
+NAME             TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)     AGE
+ucp-server-svc   ClusterIP   10.103.162.136   <none>        13579/TCP   3m47s
+```
+# UCP Client Pod
+We can start the client part as a pod. We use the address and the port of the service `ucp-server-svc.yml`. The container configuration is the same as for the deployment.
+`ucp-client-pod.yml`
+```
+apiVersion: v1
+kind: Pod
 metadata:
-  name: ucp-client-job
+  name: ucp-client-pod
 spec:
-  template:
-    spec:
-      containers:
-      - name: centos7-ucp-client-server
-        image: images/centos7-ucp-client-server
-        imagePullPolicy: Never
-        command: ["ucp_client_server"]
-        args: ["-a", "10.102.4.200", "-p", "13579"]
-      restartPolicy: Never
+  containers:
+  - name: centos7-ucp-client-server
+    image: images/centos7-ucp-client-server
+    imagePullPolicy: Never
+    command: ["ucp_client_server"]
+    args: ["-a", "10.103.162.136", "-p", "13579"]
 ```
+Use the following command to create the pod.
 ```
-$ kubectl apply -f ucp-client-job.yml
+$ kubectl apply -f ucp-client-pod.yml
 ```
+Check the output of the application.
+```
+$ kubectl logs ucp-client-pod
+Client: iteration #1
+
+
+------------------------------
+
+ABCDEFGHIJKLMNO.
+
+
+------------------------------
+
+received FIN message
+``` 
