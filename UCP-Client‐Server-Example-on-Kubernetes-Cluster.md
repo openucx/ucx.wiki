@@ -1,7 +1,7 @@
 The page describes a deployment of [UCP client-server example](https://github.com/openucx/ucx/blob/master/examples/ucp_client_server.c) on a Kubernetes cluster.<br>
 You need to setup Kubernetes first. The setup guide can be found [here](https://kubernetes.io/docs/setup/).
 
-## UCP client-server example image
+## UCP Client-Server Example Image
 We will need an image to make the deployment. This is an example of the dockerfile to create the image with UCX library and UCP client-server example.<br>`centos7-ucp-client-server.dockerfile`
 ```
 FROM centos:7
@@ -84,7 +84,7 @@ $ kubectl logs ucp-server-deployment-6d668586c-cbh2n
 server is listening on IP 0.0.0.0 port 13579
 ```
 Note that the server is listening on the port set in the deployment `ucp-server-deployment.yml`.
-# UCP Server Service
+## UCP Server Service
 The deployment can create and destroy Pods dynamically to run your application. We need to create a [service](https://kubernetes.io/docs/concepts/services-networking/service/) to have a permanent address to the server side, so that clients can interact with it.
 ```
 apiVersion: v1
@@ -108,7 +108,7 @@ $ kubectl get svc ucp-server-svc
 NAME             TYPE        CLUSTER-IP       EXTERNAL-IP   PORT(S)     AGE
 ucp-server-svc   ClusterIP   10.103.162.136   <none>        13579/TCP   3m47s
 ```
-# UCP Client Pod
+## UCP Client Pod
 We can start the client part as a pod. We use the address and the port of the service `ucp-server-svc.yml`. The container configuration is the same as for the deployment.
 `ucp-client-pod.yml`
 ```
@@ -142,4 +142,35 @@ ABCDEFGHIJKLMNO.
 ------------------------------
 
 received FIN message
-``` 
+```
+## Debug UCX Library
+We can set environment variable to debug UCX library.
+```
+$ kubectl set env deployment/ucp-server-deployment UCX_LOG_LEVEL=debug
+```
+The command will terminate existing pod, and create the new one. We use `env` to set the environment variable for the client side.
+`ucp-client-debug-pod.yml`
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: ucp-client-debug-pod
+spec:
+  containers:
+  - name: centos7-ucp-client-server
+    image: images/centos7-ucp-client-server
+    imagePullPolicy: Never
+    command: ["ucp_client_server"]
+    args: ["-a", "10.103.162.136", "-p", "13579"]
+    env:
+    - name: UCX_LOG_LEVEL
+      value: debug
+```
+The rest is the same as `ucp-client-pod.yml`. The command line is also almost the same.
+```
+kubectl apply -f ucp-client-debug-pod.yml
+```
+Use the command from the previous sections to check that the output of the application contains UCX library debug information.
+```
+$ kubectl logs ucp-client-pod
+```
