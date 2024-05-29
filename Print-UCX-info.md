@@ -9,16 +9,82 @@ Full options list:
 ```
 $ ucx_info -h
 Usage: ucx_info [options]
-Options are:
-  -v         Version
-  -d         Devices
-  -c         Configuration
-  -a         Show also hidden configuration
-  -b         Build configuration
-  -y         Type information
-  -f         Fully decorated output
-  -t <name>  Print information for a specific transport
-......
+At least one of the following options has to be set:
+  -v              Show version information
+  -d              Show devices and transports
+  -b              Show build configuration
+  -y              Show type and structures information
+  -s              Show system information
+  -c              Show UCX configuration
+  -C              Comment-out default configuration values
+  -a              Show also hidden configuration
+  -f              Display fully decorated output
+
+UCP information (-u is required):
+  -p              Show UCP context information
+  -w              Show UCP worker information
+  -e              Show UCP endpoint configuration
+  -m <size>       Show UCP memory allocation method for a given size
+  -u <features>   UCP context features to use. String of one or more of:
+                    'a' : atomic operations
+                    'r' : remote memory access
+                    't' : tag matching 
+                    'm' : active messages 
+                    'w' : wakeup
+                  Modifiers to use in combination with above features:
+                    'e' : error handling
+
+Other settings:
+  -t <name>       Filter devices information using specified transport (requires -d)
+  -n <count>      Estimated UCP endpoint count (for ucp_init)
+  -N <count>      Estimated UCP endpoint count per node (for ucp_init)
+  -D <type>       Set which device types to use when creating UCP context:
+                    'all'  : all possible devices (default)
+                    'shm'  : shared memory devices only
+                    'net'  : network devices only
+                    'self' : self transport only
+  -A <ipv4>       Local IPv4 device address to use for creating
+                  endpoint in client/server mode  -h              Show this help message
+
+[mshalev@hpchead ucx]$ ucx_info -h
+Usage: ucx_info [options]
+At least one of the following options has to be set:
+  -v              Show version information
+  -d              Show devices and transports
+  -b              Show build configuration
+  -y              Show type and structures information
+  -s              Show system information
+  -c              Show UCX configuration
+  -C              Comment-out default configuration values
+  -a              Show also hidden configuration
+  -f              Display fully decorated output
+
+UCP information (-u is required):
+  -p              Show UCP context information
+  -w              Show UCP worker information
+  -e              Show UCP endpoint configuration
+  -m <size>       Show UCP memory allocation method for a given size
+  -u <features>   UCP context features to use. String of one or more of:
+                    'a' : atomic operations
+                    'r' : remote memory access
+                    't' : tag matching 
+                    'm' : active messages 
+                    'w' : wakeup
+                  Modifiers to use in combination with above features:
+                    'e' : error handling
+
+Other settings:
+  -t <name>       Filter devices information using specified transport (requires -d)
+  -n <count>      Estimated UCP endpoint count (for ucp_init)
+  -N <count>      Estimated UCP endpoint count per node (for ucp_init)
+  -D <type>       Set which device types to use when creating UCP context:
+                    'all'  : all possible devices (default)
+                    'shm'  : shared memory devices only
+                    'net'  : network devices only
+                    'self' : self transport only
+  -A <ipv4>       Local IPv4 device address to use for creating
+                  endpoint in client/server mode
+  -h              Show this help message
 ```
 
 Sample output:
