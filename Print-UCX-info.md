@@ -9,82 +9,55 @@ Full options list:
 ```
 $ ucx_info -h
 Usage: ucx_info [options]
-At least one of the following options has to be set:
-  -v              Show version information
-  -d              Show devices and transports
-  -b              Show build configuration
-  -y              Show type and structures information
-  -s              Show system information
-  -c              Show UCX configuration
-  -C              Comment-out default configuration values
-  -a              Show also hidden configuration
-  -f              Display fully decorated output
+At least one of the following options must be set:
+  -v                   Show version information
+  -d                   Show devices and transports
+  -b                   Show build configuration
+  -y                   Show type and structures information
+  -s                   Show system information
+  -c                   Show UCX configuration
+  -C                   Comment-out default configuration values
+  -a                   Show also hidden configuration
+  -f                   Display fully decorated output
 
 UCP information (-u is required):
-  -p              Show UCP context information
-  -w              Show UCP worker information
-  -e              Show UCP endpoint configuration
-  -m <size>       Show UCP memory allocation method for a given size
-  -u <features>   UCP context features to use. String of one or more of:
-                    'a' : atomic operations
-                    'r' : remote memory access
-                    't' : tag matching 
-                    'm' : active messages 
-                    'w' : wakeup
-                  Modifiers to use in combination with above features:
-                    'e' : error handling
+  -p                   Show UCP context information
+  -w                   Show UCP worker information
+  -e                   Show UCP endpoint configuration
+  -m <size>[,<type>]   Show UCP memory allocation info for a given size and type
+                       Supported memory types are: host
+  -u <features>        UCP context features to use. String of one or more of:
+                        'a' : atomic operations
+                        'r' : remote memory access
+                        't' : tag matching 
+                        's' : stream 
+                        'm' : active messages 
+                        'x' : exported memory handle 
+                       Modifiers to use in combination with above features:
+                        'w' : wakeup
+                        'e' : error handling
 
 Other settings:
-  -t <name>       Filter devices information using specified transport (requires -d)
-  -n <count>      Estimated UCP endpoint count (for ucp_init)
-  -N <count>      Estimated UCP endpoint count per node (for ucp_init)
-  -D <type>       Set which device types to use when creating UCP context:
-                    'all'  : all possible devices (default)
-                    'shm'  : shared memory devices only
-                    'net'  : network devices only
-                    'self' : self transport only
-  -A <ipv4>       Local IPv4 device address to use for creating
-                  endpoint in client/server mode  -h              Show this help message
+  -t <name>            Show devices of the specified transport (requires -d)
+  -n <count>           Estimated UCP endpoint count (for ucp_init)
+  -N <count>           Estimated UCP endpoint count per node (for ucp_init)
+  -D <type>            Set which device types to use when creating UCP context:
+                         'all'  : all possible devices (default)
+                         'shm'  : shared memory devices only
+                         'net'  : network devices only
+                         'self' : self transport only
+  -P <type>            Set peer process placement for printing UCP endpoint
+                       configuration:
+                         'self'  : same process (default)
+                         'intra' : same node
+                         'inter' : different node
+  -A <ip>              Local IP device address to use for creating
+                       endpoint in client/server mode
+  -6                   IPv6 address specified with option -A
+  -T                   Print system topology
+  -M                   Print memory copy bandwidth
+  -h                   Show this help message
 
-[mshalev@hpchead ucx]$ ucx_info -h
-Usage: ucx_info [options]
-At least one of the following options has to be set:
-  -v              Show version information
-  -d              Show devices and transports
-  -b              Show build configuration
-  -y              Show type and structures information
-  -s              Show system information
-  -c              Show UCX configuration
-  -C              Comment-out default configuration values
-  -a              Show also hidden configuration
-  -f              Display fully decorated output
-
-UCP information (-u is required):
-  -p              Show UCP context information
-  -w              Show UCP worker information
-  -e              Show UCP endpoint configuration
-  -m <size>       Show UCP memory allocation method for a given size
-  -u <features>   UCP context features to use. String of one or more of:
-                    'a' : atomic operations
-                    'r' : remote memory access
-                    't' : tag matching 
-                    'm' : active messages 
-                    'w' : wakeup
-                  Modifiers to use in combination with above features:
-                    'e' : error handling
-
-Other settings:
-  -t <name>       Filter devices information using specified transport (requires -d)
-  -n <count>      Estimated UCP endpoint count (for ucp_init)
-  -N <count>      Estimated UCP endpoint count per node (for ucp_init)
-  -D <type>       Set which device types to use when creating UCP context:
-                    'all'  : all possible devices (default)
-                    'shm'  : shared memory devices only
-                    'net'  : network devices only
-                    'self' : self transport only
-  -A <ipv4>       Local IPv4 device address to use for creating
-                  endpoint in client/server mode
-  -h              Show this help message
 ```
 
 Sample output:
