@@ -1,4 +1,4 @@
-# 10th Annual UCF Workshop and Meeting 2023 (Dec 3-6, 2024), Austin, TX, USA 
+# 10th Annual UCF Workshop and Meeting 2024 (Dec 3-6, 2024), Austin, TX, USA 
 ## Hybrid Event (In-Person and Virtual via Zoom)
 <!--- ### In person event registration [here](xxx) -->
 <!--- ### Zoom / Virtual event registration -->
