@@ -62,24 +62,20 @@ This year, we are especially interested in delving deeper into the consortium's 
 * Conference presentation: December 3-6, 2024
 <!--- * ZOOM link will be provided through zoom registration
 * Camera-ready paper submission: January 31, 2025 --->
-<!--- 
+
 ## Program Committee Members
-To be announced (TBA)
-<!--- * DK Panda (OSU) -->
-<!--- * Yong Chen (Texas Tech) -->
-<!--- * John Liedel (Tactical labs) -->
-<!--- * Steve Poole (LANL) --> 
-<!--- * Matthew Baker (Voltron Data) -->
-<!--- * Oscar Hernandez (ORNL) -->
-<!--- * Manjunath Gorentla (NVIDIA) -->
-<!--- * Christopher Zimmer (ORNL) -->
-<!--- * Jacques Pienaar (Google) --> 
-<!--- * Tony Pena (Barcelona Supercomputing Center) -->
-<!--- * Edgar Gabriel (AMD) -->
-<!--- * Pavel Shamis (NVIDIA) -->
-<!--- * Christopher Taylor (Tactical Computing Lab) -->
-<!--- * Luis Pena (Arm) -->
-<!--- * DK Panda (Ohio State University) -->
+* DK Panda (Ohio State University)
+* Yong Chen (Texas Tech)
+* John Liedel (Tactical Computing labs)
+* Steve Poole (LANL)
+* Matthew Baker (Voltron Data)
+* Oscar Hernandez (ORNL)
+* Manjunath Gorentla (NVIDIA)
+* Tony Pena (Barcelona Supercomputing Center)
+* Edgar Gabriel (AMD)
+* Pavel Shamis (NVIDIA)
+* Christopher Taylor (Tactical Computing Lab)
+
 
 ## Information for technical talks:
 <!---
