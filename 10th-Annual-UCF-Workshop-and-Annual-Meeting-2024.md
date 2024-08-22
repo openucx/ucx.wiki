@@ -57,7 +57,7 @@ This year, we are especially interested in delving deeper into the consortium's 
 * Abstract submission for a talk due date: October 2, 2024
 * Author notification for abstract acceptance for talk: October 13, 2024
 * Slides for presentations: December 1, 2024
-* Conference presentation: December 3-6, 2024
+* Conference presentation: December 3-5, 2024
 <!--- * ZOOM link will be provided through zoom registration --->
 <!--- * Camera-ready paper submission: January 31, 2025 ---> 
 
