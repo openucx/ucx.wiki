@@ -22,13 +22,11 @@ Austin
 
 ## Overview
 Held annually, the UCF Workshop and Consortium Meeting is aimed at researchers, network technology implementers, and users who are interested in sharing their ideas with a wider community about their state-of-the-art developments, user experiences and research topics. The workshop provides insights and discussions on a range of topics of interests around the consortium’s growing projects.
-<!--- * ZOOM link will be provided through zoom registration
-This year, we're pleased to announce that we will be accepting abstracts for talks and papers for UCF 2024. We aim to encourage a broad cross-section of the community to contribute to the workshop, enhancing the diversity and depth of our discussions. Following a review of abstracts, we will invite the selected authors to expand their abstract contributions into either a talk or a paper. All contributions are intended to be published in the UCF2024 proceedings within an CCIS Springer volume, subject to a peer-review process conducted by our program committee.
 
-Interested authors should initially submit a 250-word abstract to register their papers. Once the abstract is accepted, authors will be encouraged to submit a talk, or a paper. Papers can be full papers (12 pages) or short papers (6-8 pages). All submissions should be formatted according to Springer’s single column style. Paper templates for LaTeX and Word are available at the following link: Springer Conference Proceedings Guidelines.
+This year, we're pleased to announce that we will be accepting abstracts for talks. Following a review of abstracts, we will invite the selected authors to expand their abstract contributions into a talk. All contributions are subject to a peer-review process conducted by our program committee. Interested authors should initially submit a 250-word abstract of their talks. Once the abstract is accepted, authors will be encouraged to submit slides and present at UCF 2024. 
 
-Submit your abstracts and papers here: [UCF 2024 Submissions (easychair)](xxx)
---->
+Submit the abstract for your talk here: [UCF 2024 Submissions (easychair)](https://easychair.org/conferences/?conf=ucf2024)
+
 This year, we are especially interested in delving deeper into the consortium's expanding projects and related themes such as:
 
 * Unified Communication Framework Tools and Technologies:
