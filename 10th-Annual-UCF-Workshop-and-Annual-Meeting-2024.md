@@ -66,6 +66,7 @@ This year, we are especially interested in delving deeper into the consortium's 
 * Steve Poole (LANL)
 * Matthew Baker (Voltron Data)
 * Oscar Hernandez (ORNL)
+* Aaron Welch (ORNL)
 * Manjunath Gorentla (NVIDIA)
 * Tony Pena (Barcelona Supercomputing Center)
 * Edgar Gabriel (AMD)
