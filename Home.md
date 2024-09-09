@@ -1,7 +1,9 @@
 ### UCF 2023 annual meeting and workshop
-[9th Annual UCF workshop](https://github.com/openucx/ucx/wiki/9th-Annual-UCF-Workshop-and-Annual-Meeting-2023)
+[10th Annual UCF workshop](https://github.com/openucx/ucx/wiki/10th-Annual-UCF-Workshop-and-Annual-Meeting-2024)
+
 
 Links to previous events:  
+[2023/9th annual meeting](https://github.com/openucx/ucx/wiki/9th-Annual-UCF-Workshop-and-Annual-Meeting-2023)
 [2022/8th annual meeting](https://ucfconsortium.org/annual-meeting/annual-meeting-2022/),
 [2021/7th annual meeting](https://github.com/openucx/ucx/wiki/7th-Annual-UCF-Workshop-and-Annual-Meeting-2021),
 [2020/6th annual meeting](https://github.com/openucx/ucx/wiki/UCF-Virtual-Workshop-2020),
