@@ -14,7 +14,7 @@ Please register using this [form](https://forms.gle/HdtRLGQyw8NuesUz9)
 ## Agenda
 The event agenda can be found [TBD](xxx)
 ## Location 
-* Austin TX
+* 7171 Southwest Pkwy, Austin, TX 78735
   
 <!--- * ## Location
 Austin
