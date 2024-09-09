@@ -7,7 +7,7 @@
 <!--- * Register: [Thursday](xxx), Dec 5, 2024 -->
 
 ## Registration
-Please register using this [form](xxx )
+Please register using this [form](https://forms.gle/HdtRLGQyw8NuesUz9)
 <!--- * ZOOM link will be provided through zoom registration
 * Austin TX - For a map of the Austin Campus please go [here]()--->
   
