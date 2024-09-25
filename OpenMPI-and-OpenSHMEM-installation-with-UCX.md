@@ -36,9 +36,9 @@ Requirements: Autoconf 2.63 and above.
   $ make install
   ```
 
-# OpenMPI and OpenSHMEM installation  
+# Open MPI and OpenSHMEM installation  
 
-1. Get latest-and-greatest OpenMPI version:  
+1. Get latest-and-greatest Open MPI version:  
   ```bash
   $ git clone https://github.com/open-mpi/ompi.git
   ```
@@ -56,7 +56,7 @@ Requirements: Autoconf 2.63 and above.
   $ ../configure --prefix=/your_install_path/ --with-ucx=/path_to_ucx_installation
   ```
 
-> **NOTE** With OpenMPI 4.0 and above, there could be compilation errors from "btl_uct" component.
+> **NOTE** With Open MPI 4.0 and above, there could be compilation errors from "btl_uct" component.
 > This component is not critical for using UCX; so it could be disabled this way:
 > ```
 > $ ./configure ... --enable-mca-no-build=btl-uct ...
@@ -73,10 +73,10 @@ Example of the command line (with optional flag to select IB device mlx5_0 port 
 ```
 $ mpirun -np 2 -mca pml ucx -x UCX_NET_DEVICES=mlx5_0:1 ./app
 ```
-> **IMPORTANT NOTE**: Recent OpenMPI versions contain a BTL component called 'uct', which can cause data corruption when enabled, due to conflict on malloc hooks between OPAL and UCM. 
+> **IMPORTANT NOTE**: Recent Open MPI versions contain a BTL component called 'uct', which can cause data corruption when enabled, due to conflict on malloc hooks between OPAL and UCM. 
 > In order to work-around this, use one of the following alternatives:
 > 
-> <u>Alternative 1</u>: Disable btl/uct in OpenMPI build configuration:
+> <u>Alternative 1</u>: Disable btl/uct in Open MPI build configuration:
 > ```
 > $ ./configure ... --enable-mca-no-build=btl-uct ...
 > ```
@@ -87,7 +87,7 @@ $ mpirun -np 2 -mca pml ucx -x UCX_NET_DEVICES=mlx5_0:1 ./app
 > ```
 
 # Open MPI runtime optimizations for UCX
-* By default OpenMPI enables build-in transports (BTLs), which may result in additional software overheads in the OpenMPI progress function. In order to workaround this issue you may try to disable certain BTLs.
+* By default Open MPI enables build-in transports (BTLs), which may result in additional software overheads in the Open MPI progress function. In order to workaround this issue you may try to disable certain BTLs.
 ```
 $ mpirun -np 2 -mca pml ucx --mca btl ^vader,tcp,openib,uct -x UCX_NET_DEVICES=mlx5_0:1 ./app
 ```
@@ -101,7 +101,7 @@ master
 
 |MPI/OpenSHMEM project   	|   	|
 |---			|---		|
-|OpenMPI/OSHMEM   	| [4.0](https://www.open-mpi.org/software/ompi/v4.0/) and above 	|
+|Open MPI/OSHMEM   	| [4.0](https://www.open-mpi.org/software/ompi/v4.0/) and above 	|
 |MPICH   		| [Latest](https://github.com/pmodels/mpich/archive/master.zip)  		|
 
 # Running on Cray systems with Aries and Gemini interconnect
