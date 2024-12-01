@@ -1,4 +1,3 @@
-# Agenda - UCF Annual Meeting and Workshop 2024
 ## 12/3-12/4 2024
 
 |                                      |                                                                          |                                                                                                                                  |
