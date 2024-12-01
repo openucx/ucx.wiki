@@ -12,7 +12,7 @@ Please register using this [form](https://forms.gle/HdtRLGQyw8NuesUz9)
 * Austin TX - For a map of the Austin Campus please go [here]()--->
   
 ## Agenda
-The event agenda can be found [TBD](xxx)
+The event agenda can be found [here](https://github.com/openucx/ucx/wiki/Agenda-%E2%80%90-UCF-Annual-Meeting-and-Workshop-2024)
 ## Location 
 * AMD Offices at 7171 Southwest Pkwy, Austin, TX 78735
   
