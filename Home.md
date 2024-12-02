@@ -13,16 +13,16 @@ Links to previous events:
 [2016/2nd annual meeting](https://github.com/openucx/ucx/wiki/UCX-Hackton-2016),
 [2015/1st annual meeting](https://github.com/openucx/ucx/wiki/UCX-F2F-Meeting---August-2015).
 
-### Download and Install latest stable [release v1.15.0](https://github.com/openucx/ucx/releases/download/v1.15.0/ucx-1.15.0.tar.gz)
+### Download and Install latest stable [release v1.17.0](https://github.com/openucx/ucx/releases/download/v1.17.0/ucx-1.17.0.tar.gz)
 
 ```console
-$ wget https://github.com/openucx/ucx/releases/download/v1.15.0/ucx-1.15.0.tar.gz
-$ tar xzf ucx-1.15.0.tar.gz
-$ cd ucx-1.15.0
+$ wget https://github.com/openucx/ucx/releases/download/v1.17.0/ucx-1.17.0.tar.gz
+$ tar xzf ucx-1.17.0.tar.gz
+$ cd ucx-1.17.0
 $ ./contrib/configure-release --prefix=$PWD/install
 $ make -j8 install
 ```
-API documentation: [PDF](https://openucx.github.io/ucx/api/v1.15/ucx-v1.15.pdf)  [HTML](https://openucx.github.io/ucx/api/latest/html/index.html)  
+API documentation: [PDF](https://openucx.github.io/ucx/api/v1.17/ucx-v1.17.pdf)  [HTML](https://openucx.github.io/ucx/api/latest/html/index.html)  
 
 ### UCX API examples
    https://github.com/openucx/ucx/tree/master/examples
