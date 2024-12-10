@@ -35,7 +35,7 @@ https://github.com/openucx/ucx/wiki/UCX-release-checklist
 
 6. When step (5) finishes, there will be a new release page with all packages (21 Assets) attached to it
 
-7. Remove excess news from the release page
+7. Remove excess news from the release page, tick/untick Pre-release box and click Publish to convert Draft into Pre-release/Latest-release
 
 8. Upload API documentation:
    (In the commands below replace {version} by 1.12 for example)
