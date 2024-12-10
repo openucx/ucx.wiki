@@ -9,18 +9,9 @@
 `git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr)%Creset' --abbrev-commit --date=relative fork<X-1>commit..branch<X>`
    1. Add items from internal checklists, such as Plan-of-Record
    1. Tag key community members in the new PR to add/modify missing items
-1. Update Author list before release 
-   1. `git log --pretty=format:"%an%x09%ae" | sort | uniq >  AUTHORS.new`
-   1. since people use multiple email addresses and names we have to clean up the new file  
-`vimdiff AUTHORS.new AUTHORS`
-   1. or
-```
-git log --no-merges --pretty=format:"%an%x09%ae" fork<X-1>commit..HEAD | sort -u > AUTHORS.tmp
-cat AUTHORS | grep @ >> AUTHORS.tmp
-cat ./AUTHORS.tmp | sort -u > ./AUTHORS.new
-cat ./AUTHORS | grep -v @ >> ./AUTHORS.new
-vimdiff AUTHORS.new AUTHORS # <- remove duplicates 
-```
+1. Author list file is maintained by CI with script `contrib/authors_update.sh` that contains for instance:
+   1. `git log --no-merges --pretty=format:"%an%x09%ae" origin/v1.17.x..origin/v1.18.x | sort -u`
+
 ## Original release notes (can be deleted once we close on this one)
 https://github.com/openucx/ucx/wiki/UCX-release-checklist
 
@@ -42,7 +33,7 @@ https://github.com/openucx/ucx/wiki/UCX-release-checklist
 
 5. An automatic Azure pipeline will start building the packages (https://dev.azure.com/ucfconsort/ucx/_build?definitionId=5&_a=summary), please **Do not touch the release page while the job is running**. If CI has not been started it maybe needed to re-create tag.
 
-6. When step (5) finishes, there will be a new release page with all packages (9 Assets) attached to it
+6. When step (5) finishes, there will be a new release page with all packages (21 Assets) attached to it
 
 7. Remove excess news from the release page
 
