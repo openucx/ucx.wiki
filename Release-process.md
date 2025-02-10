@@ -38,32 +38,23 @@ https://github.com/openucx/ucx/wiki/UCX-release-checklist
 7. Remove excess news from the release page, tick/untick Pre-release box and click Publish to convert Draft into Pre-release/Latest-release
 
 8. Upload API documentation:
-   (In the commands below replace {version} by 1.12 for example)
-   - Make a clean checkout of the release branch
-   - Install the packages doxygen and doxygen-latex. It's recommended to use fedora 30 or above.
-   - `./autogen.sh`
-   - `make docs`
-   - `git checkout gh-pages`
-   - `mkdir api/v{version}`
-   - `ln -snf v{version} api/latest`
-        ```console
-        $ ll api
-        lrwxrwxrwx 1 user group     5 Jan 13 14:54 latest -> v1.12`
-        ```
-   - `cp docs/doxygen-doc/ucx.pdf api/v{version}/ucx-v{version}.pdf`
-   - `ln -s ucx-v{version}.pdf api/v{version}/ucx.pdf`
-   - `cp -ar docs/doxygen-doc/html api/v{version}/`
-        ```console
-        $ ll api/v1.12/
-        drwxr-xr-x 3 user group       24576 Jan 13 14:38 html
-        -rw-r--r-- 1 user group     1276888 Jan 13 14:45 ucx-v1.12.pdf
-        ```
-   - `git add api/latest api/v{version}`
-   - `git commit -m "add v{version} documentation"`
-   - `git push ...`
-   - documentation needs to be rebuilt on readthedocsio
+      1. Generate documentation commit like below
+          1. Check the content of the commit, and the files below
+          1. Push on `openucx/gh-pages` using output command from script
+      1. Confirm that documentation on readthedocsio is up to date
+```
+$ ./contrib/api_update.sh upstream/v1.18.x
+Proceed with documentation generation for upstream/v1.18.x (v1.18)?
+...
+Push commit with: git push upstream 84c9c077425f4879d9df004a49597d9452dd3964:gh-pages
+$ ls -1 ./ucx_docs/api/latest/{*pdf,html/index.html}
+./ucx_docs/api/latest/html/index.html
+./ucx_docs/api/latest/ucx.pdf
+./ucx_docs/api/latest/ucx-v1.18.pdf
+```
 
 9. Send an email to ucx-dev mailing list to announce the release
+
 10. Bump release version in `configure.ac` and `ucx.spec.in` (if another minor release is planned on this release branch)
 
 ## Release candidates
