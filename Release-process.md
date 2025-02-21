@@ -33,7 +33,7 @@ https://github.com/openucx/ucx/wiki/UCX-release-checklist
 
 5. An automatic Azure pipeline will start building the packages (https://dev.azure.com/ucfconsort/ucx/_build?definitionId=5&_a=summary), please **Do not touch the release page while the job is running**. If CI has not been started it maybe needed to re-create tag.
 
-6. When step (5) finishes, there will be a new release page with all packages (21 Assets) attached to it
+6. When step (5) finishes, there will be a new release page with all packages (23 Assets) attached to it
 
 7. Remove excess news from the release page, tick/untick Pre-release box and click Publish to convert Draft into Pre-release/Latest-release
 
