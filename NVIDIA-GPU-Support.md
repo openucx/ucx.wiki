@@ -68,5 +68,5 @@ GDR COPY is a fast copy library from NVIDIA, used to transfer between HOST and G
 
 * **GPUDirect RDMA/P2P might fail or get unexpected performance**
 
-    Enabling ACS(access control services) on PLX PCI-e switches might be a reason for this. Please refer [this](https://ftpw.supermicro.com.tw/support/faqs/faq.cfm?faq=20732) for more details
+    Enabling ACS(access control services) on PLX PCI-e switches might be a reason for this. Please refer [this](https://www.supermicro.com.tw/support/faqs/faq.cfm?faq=20732) for more details
 
