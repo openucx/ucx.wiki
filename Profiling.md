@@ -37,9 +37,9 @@ UCS_PROFILE_FUNC_VOID(my_func, ()) {
 }
 ```
 
-Configure and compile again, it is recommended to use `configure-prof` which is just like configure-release except profiling is enabled:
+Configure with `--enable-profiling` and compile again, it is recommended to use `configure-prof` which is just like configure-release except profiling is enabled:
 ```
-$ ./contrib/configure-prof --enable-profiling --prefix=$PWD/install # etc
+$ ./contrib/configure-prof --prefix=$PWD/install # etc
 $ make -j 32 && make install
 ```
 
