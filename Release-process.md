@@ -53,7 +53,13 @@ $ ls -1 ./ucx_docs/api/latest/{*pdf,html/index.html}
 ./ucx_docs/api/latest/ucx-v1.18.pdf
 ```
 
-9. Send an email to ucx-dev mailing list to announce the release
+9. Send an email to ucx-dev mailing list to announce the release -
+- Send an email for **each** Release Candidate (RC) and for the **official release**.  
+- Each email should include:
+  1. **Type of release** — RC or official.  
+  2. **Planned schedule** — expected date for the next RC or official release.  
+  3. **Link** to the corresponding release or pre-release on GitHub.  
+- Ensure that all relevant **review groups approve the final RC** before publishing the official release.
 
 10. Bump release version in `configure.ac` and `ucx.spec.in` (if another minor release is planned on this release branch)
 
