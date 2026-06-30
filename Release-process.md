@@ -1,6 +1,6 @@
 ## Preparations
 
-1. Create release branch `v<major>.<minor>.x`
+1. Create release branch `v<major>.<minor>.x` and send a mail to ucx-dev group informing the creation.
 1. Bump version of master branch
 1. Update NEWS on the release branch
    1. Mention items that affect user experience (feature/bugfix/enhancement), or key infrastructure changes
