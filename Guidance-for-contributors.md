@@ -1,5 +1,7 @@
 UCX uses Git for source code management, Azure CI for continuous integration, and Google’s C++ test framework  for unit testing.
-Before you make any contributions to the projects, please sign a copy of our CLA https://openucx.org/license/ and email the CLA to `rcrips at vtmgroup.com`
+Before you make any contributions to the projects, please sign a copy of the appropriate Contributor License Agreement (CLA) and email it to `rcrips at vtmgroup.com`:
+* [Individual CLA](CLA/UCF_Individual_CLA_v2.0.pdf), if you are contributing on your own behalf.
+* [Corporate CLA](CLA/UCF_Corporate_CLA_v2.0.pdf), if you are contributing on behalf of a company or another organization.
 
 ## General guidelines ##
 
